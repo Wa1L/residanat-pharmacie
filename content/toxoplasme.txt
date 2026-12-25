@@ -1,0 +1,172 @@
+? Toxoplasma gondii :
++ Est un protozoaire du groupe des Apicomplexa
++ Est un parasite intracellulaire
+- Appartient à la famille des Trypanosomatidae :: famille des Sarcocystidés
++ Est cosmopolite
++ Est une coccidie
+! Apicomplexa > Coccidia > Eimeridea > Sarcocystidés. #2
+? Le tachyzoïte :
++ A une forme arquée
++ Mesure 5 à 8 µm sur 2 à 3 µm
++ Est responsable de la phase aiguë septicémique
++ Est responsable de la contamination fœtale
+- Est la forme de résistance dans le milieu extérieur :: c'est l'oocyste
+! Toxon = arc en grec. Forme de multiplication rapide. #2
+? À l'ultrastructure, le tachyzoïte possède {toxo_tachy} :
++ Un conoïde
++ Des rhoptries
++ Un apicoplaste
+- Un kinétoplaste :: caractère des Leishmania et trypanosomes
++ Un noyau unique volumineux
+! Le complexe apical (conoïde + rhoptries) sert à la pénétration dans la cellule. #2
+? Le kyste toxoplasmique {toxo_kyste} :
++ Contient des bradyzoïtes
++ Se localise dans le tissu nerveux et musculaire
++ Persiste toute la vie de l'hôte intermédiaire
+- Est éliminé dans les selles du chat :: c'est l'oocyste
+- Contient des sporozoïtes :: ils sont dans l'oocyste mûr
+! Forme de latence, à métabolisme ralenti. #3
+? L'oocyste mûr de Toxoplasma gondii contient {toxo_oocyste} :
+- 4 sporocystes de 2 sporozoïtes :: c'est l'inverse
++ 2 sporocystes de 4 sporozoïtes
+- 8 bradyzoïtes :: les bradyzoïtes sont dans le kyste
++ 8 sporozoïtes au total
++ Une paroi à double couche
+! 2 × 4 = 8 sporozoïtes. Taille : 10 à 12 µm. #3
+? Concernant le cycle évolutif du toxoplasme {toxo_cycle} :
++ L'hôte définitif est le chat (félidés)
++ La phase sexuée se déroule chez l'hôte définitif
+- La phase sexuée se déroule chez l'homme :: l'homme est hôte intermédiaire
++ Le toxoplasme se multiplie par endodyogénèse
++ Les hôtes intermédiaires sont homéothermes
+! La gamogonie a lieu uniquement dans l'intestin du chat. #3
+? La maturation des oocystes dans le milieu extérieur nécessite :
++ De l'oxygène
++ De l'humidité
+- Une température de –20 °C :: le froid intense est défavorable
+- Le passage chez un mollusque :: pas de mollusque dans ce cycle
+- Le passage chez un arthropode :: pas de vecteur
+! L'oocyste est émis non sporulé avec les selles du chat. #4
+? L'homme peut se contaminer par :
++ Ingestion de viande mal cuite contenant des kystes
++ Ingestion de crudités souillées par des oocystes
++ Voie transplacentaire par les tachyzoïtes
++ Greffe d'un organe contenant des kystes
+- Piqûre de moustique :: aucun vecteur
+! L'homme peut être contaminé par les trois formes parasitaires. #4
+? Concernant la résistance des formes parasitaires :
++ Les kystes restent vivants plusieurs mois à +4 °C
++ La cuisson à 70 °C détruit les kystes
+- L'oocyste est détruit immédiatement par l'alcool :: il survit une heure dans l'alcool absolu
++ L'oocyste est sensible à la chaleur et à la dessiccation
+- La réfrigération suffit à assainir la viande :: +4 °C conserve les kystes
+! Congélation et cuisson à cœur protègent, le réfrigérateur non. #5
+? Concernant la cinétique des anticorps {toxo_cinet} :
++ Les IgM apparaissent précocement
++ Les IgG apparaissent vers la 2ᵉ semaine
+- Les IgM traversent le placenta :: poids moléculaire trop élevé
++ Les IgG traversent le placenta
+- La présence d'IgM signe toujours une infection récente :: elles peuvent persister des années
+! D'où l'intérêt de l'avidité des IgG pour dater l'infection. #5
+? La présence d'IgM ou d'IgA spécifiques chez un nouveau-né signifie :
+- Un simple transfert d'anticorps maternels :: les IgM et IgA ne passent pas le placenta
++ Une synthèse par l'enfant
++ Une toxoplasmose congénitale probable
+- Une immunité ancienne de la mère :: cela donnerait seulement des IgG transmises
+- Une vaccination de la mère :: il n'existe pas de vaccin humain
+! Le Western blot comparatif mère-enfant montre des bandes propres à l'enfant. #9
+? La toxoplasmose acquise de l'immunocompétent :
++ Est le plus souvent bénigne ou asymptomatique
++ Peut donner des adénopathies cervicales
++ Peut donner un syndrome mononucléosique
+- Est habituellement mortelle :: bénigne dans la grande majorité des cas
++ Peut s'accompagner d'une asthénie
+! Adénopathies fermes, indolores, mobiles. #6
+? La toxoplasmose chez l'immunodéprimé {toxo_irm} :
++ Peut être cérébrale
++ Peut prendre une forme pseudo-tumorale
++ Met en jeu le pronostic vital
++ Résulte souvent d'une réactivation endogène de kystes
+- Est toujours asymptomatique :: formes graves
+! IRM ou TDM cérébrale : examens clés dans la localisation cérébrale. #6
+? La toxoplasmose congénitale :
++ Suppose une primo-infection maternelle pendant la grossesse
++ Est d'autant plus grave que la contamination est précoce
+- Est obligatoire en cas de séroconversion maternelle :: la transmission n'est pas systématique
++ Peut se révéler par des complications tardives
+- Est exclue si l'enfant paraît sain à la naissance :: les formes latentes existent
+! Le risque de transmission augmente avec l'âge de la grossesse, la gravité diminue. #6
+? Chez une femme enceinte, un profil IgG négatives / IgM négatives signifie :
+- Une immunité ancienne :: IgG+ / IgM–
++ Une absence d'immunité
++ La nécessité d'une surveillance sérologique régulière
++ L'indication de mesures hygiéno-diététiques
+- L'indication d'un traitement immédiat par spiramycine :: seulement si séroconversion
+! Séronégative = à surveiller chaque mois jusqu'à l'accouchement. #10
+? Face au profil IgG positives / IgM positives {toxo_algo} :
++ L'infection peut être récente
++ L'infection peut être ancienne avec IgM résiduelles
++ La mesure de l'avidité des IgG est utile
+- La patiente est non immunisée :: ce serait IgG– / IgM–
++ Un contrôle à 3 semaines est utile
+! Une avidité élevée oriente vers une infection ancienne. #9
+? Le diagnostic biologique de la toxoplasmose :
++ Est presque toujours indirect
++ Utilise l'ELISA en routine
++ Peut faire appel à la PCR
+- Repose surtout sur l'examen parasitologique des selles humaines :: l'homme n'élimine pas d'oocystes
++ Peut utiliser le Western blot
+! La mise en évidence directe du parasite reste exceptionnelle. #7
+? Une PCR toxoplasmique :
++ Détecte l'ADN parasitaire
++ Est une technique très sensible
+- Détecte les IgG :: c'est la sérologie
+- Mesure l'avidité des anticorps :: technique sérologique
+- Permet de vérifier l'immunité ancienne de la mère :: ce sont les IgG
+! Utile sur liquides biologiques quand la réponse humorale est insuffisante. #7
+? En cas de séroconversion pendant la grossesse, le traitement cité par le cours est :
+- Le métronidazole :: amœbose, trichomonose
++ La spiramycine
++ À la dose de 3 g/j
++ Sans interruption jusqu'à l'accouchement
+- L'albendazole :: antihelminthique
+! Spiramycine 3 g/j ; la pyriméthamine fait partie des autres molécules antitoxoplasmiques. #9
+? La prévention chez la femme enceinte séronégative comporte :
++ Une viande bien cuite
++ Le lavage soigneux des crudités
++ L'évitement de la litière du chat
++ Une sérologie mensuelle
+- Une vaccination avant la grossesse :: il n'existe pas de vaccin humain
+! Éviter aussi le jardinage, se laver les mains. #10
+@ Quelle est cette forme, dans quels tissus, et que contient-elle ? {f:toxo_kyste}
+= **Kyste** : **bradyzoïtes**, tissu **nerveux** et **musculaire**, persiste à vie.
+@ Quelle est cette forme et sa formule ? {f:toxo_oocyste}
+= **Oocyste** mûr : **2 sporocystes × 4 sporozoïtes**, 10–12 µm. Émis par le **chat**.
+@ Quel est l'organite propre aux Apicomplexa, utile à la pénétration ? {b:toxo_tachy}
+= Le **complexe apical** : conoïde + rhoptries.
+@ Les 3 formes de T. gondii et leur rôle ?
+= **Tachyzoïte** : phase aiguë, passage placentaire.
+**Bradyzoïte** (kyste) : latence, viande.
+**Sporozoïte** (oocyste) : milieu extérieur, crudités.
+@ Hôte définitif et hôtes intermédiaires ? {b:toxo_cycle}
+= HD : **chat** (cycle sexué).
+HI : tous les **homéothermes**, dont l'homme.
+@ Quels anticorps traversent le placenta ? Quelle conséquence chez le nouveau-né ? {b:toxo_wb}
+= Seules les **IgG**. Donc **IgM ou IgA chez le nouveau-né = infection congénitale**.
+@ Dans quel ordre apparaissent les anticorps ? {b:toxo_cinet}
+= **IgM et IgA** (vers J10) puis **IgG** (vers la 2ᵉ semaine), qui persistent à vie.
+@ IgG– / IgM– chez une femme enceinte : conduite ? {b:toxo_algo}
+= **Non immunisée** : règles hygiéno-diététiques + **sérologie mensuelle** jusqu'à l'accouchement.
+@ IgG+ / IgM– : interprétation ?
+= **Immunité ancienne** (contrôle à 3 semaines selon le cours).
+@ IgG+ / IgM+ : quel examen pour dater ?
+= L'**avidité des IgG** : forte = infection **ancienne** ; faible = infection **possiblement récente**.
+@ Terme de la grossesse : comment varient la transmission et la gravité ?
+= Contamination **précoce** : transmission rare mais atteinte **grave**.
+**Tardive** : transmission fréquente mais atteinte souvent modérée.
+@ Quelle atteinte grave évoque cette image chez un sidéen ? {f:toxo_irm}
+= Une **toxoplasmose cérébrale** (réactivation de kystes).
+@ Séroconversion pendant la grossesse : traitement ?
+= **Spiramycine 3 g/j** sans interruption jusqu'à l'accouchement.
+@ La contamination humaine : cite les 4 voies. {b:toxo_conta}
+= **Kystes** (viande) · **oocystes** (crudités, litière) · **transplacentaire** · **greffe**

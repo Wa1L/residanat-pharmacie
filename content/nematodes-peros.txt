@@ -1,0 +1,171 @@
+? Concernant les nématodes :
++ Ce sont des vers ronds non segmentés
++ Leur tube digestif est complet
++ Ils sont à sexes séparés
+- Les mâles sont plus grands que les femelles :: les mâles sont plus petits
+- Ils possèdent un appareil circulatoire :: ni respiratoire, ni circulatoire
+! Némathelminthes : cylindriques, dimorphisme sexuel. #2
+? Parmi les nématodes suivants, lequel (lesquels) est (sont) transmis par voie orale ?
++ Ascaris lumbricoides
++ Trichuris trichiura
++ Trichinella spiralis
+- Necator americanus :: voie transcutanée active
++ Dracunculus medinensis
+! Per os : ascaris, oxyure, trichocéphale, trichinelle, dracunculus. #2
+? Ascaris lumbricoides adulte {asc_adulte} :
++ Est un ver rond blanc rosé de grande taille
++ La femelle mesure 20 à 25 cm
++ Le mâle a une extrémité caudale recourbée en crosse
+- Vit dans le cæcum :: vit dans l'intestin grêle
+- Est hématophage :: caractère des ankylostomes
+! C'est le plus grand nématode intestinal de l'homme. #3
+? L'œuf typique d'Ascaris {asc_oeuf} :
++ Est ellipsoïde
++ Possède une coque externe mamelonnée
++ N'est pas embryonné à l'émission
+- Est directement infestant à l'émission :: il doit s'embryonner dans le milieu extérieur
+- Possède deux bouchons polaires :: œuf de trichocéphale
+! Pas d'autoinfestation, à la différence de l'oxyure. #3
+? Dans le cycle d'Ascaris lumbricoides {asc_cycle} :
++ La larve passe par le foie
++ La larve passe par le poumon
++ La larve est déglutie au carrefour aérodigestif
+- La contamination est transcutanée :: orale
++ La ponte débute environ 2 mois après l'ingestion de l'œuf
+! Intestin → foie → poumon → pharynx → jéjunum. #4
+? Le syndrome de Löffler :
++ Correspond à la migration pulmonaire larvaire
++ Associe toux et dyspnée
++ S'accompagne d'opacités radiologiques labiles
++ S'accompagne d'une hyperéosinophilie
+- Laisse des séquelles radiologiques définitives :: il disparaît sans séquelle
+! L'éosinophilie suit la courbe de Lavier. #4
+? Les complications de l'ascaridiose peuvent être :
++ Une occlusion intestinale
++ Une angiocholite
++ Une pancréatite aiguë
++ Une appendicite
+- Une anémie macrocytaire :: bothriocéphalose
+! Les vers migrent volontiers dans les orifices et s'agglomèrent. #4
+? Pendant les 60 premiers jours d'une ascaridiose, l'examen des selles :
+- Est constamment positif :: les femelles ne pondent pas encore
++ Est négatif
+- Montre des larves rhabditoïdes :: anguillulose
+- Montre des œufs embryonnés :: absents
+- Montre des kystes :: les nématodes n'en forment pas dans les selles
+! Il peut aussi rester négatif si seuls des vers mâles sont présents. #4
+? Enterobius vermicularis :
++ Est l'agent de l'oxyurose
++ Vit dans le cæcum
++ Est strictement humain
+- A un cycle comportant un passage pulmonaire :: cycle direct sans migration
++ Pond sur la marge anale
+! Les œufs sont embryonnés, donc directement infestants : autoinfestation. #5
+? L'œuf d'oxyure {oxy_oeuf} :
++ Est asymétrique
++ A une coque lisse et transparente
++ Est embryonné à la ponte
+- A une coque mamelonnée brune :: ascaris
+- A un éperon latéral :: S. mansoni
+! Œuf ovoïde, une face plane et une face bombée, 50 × 30 µm. #6
+? Une fillette de 6 ans présente un prurit anal nocturne et une vulvo-vaginite. Quelle(s) proposition(s) est (sont) juste(s) ?
++ Le diagnostic d'oxyurose est probable
++ Le scotch-test (test de Graham) est l'examen de choix
++ Le prélèvement se fait le matin avant la toilette
++ Toute la famille doit être traitée
+- Un traitement unique sans renouvellement suffit toujours :: à renouveler, 21 jours après selon le cours
+! Le renouvellement élimine les vers issus de la réinfestation. #6
+? Trichuris trichiura {tricho_oeuf} :
++ A une partie antérieure filiforme
++ Vit dans le cæcum
++ A des œufs en forme de citron à deux bouchons muqueux
+- A un cycle avec passage pulmonaire :: pas de migration
++ Peut provoquer un prolapsus rectal en cas d'infestation massive
+! Infestation légère : asymptomatique. #7
+? La trichinellose :
++ Est contractée par ingestion de viande crue ou mal cuite
++ Est due à un nématode vivipare
+- Est contractée par ingestion d'œufs :: ingestion de larves enkystées
++ Peut être liée à la viande de sanglier ou de cheval
++ A un cycle auto-hétéroxène
+! Le même animal est hôte définitif puis hôte intermédiaire. #8
+? La phase aiguë de la trichinellose associe :
++ Fièvre élevée
++ Œdème de la face
++ Myalgies
++ Hyperéosinophilie importante
+- Prurit anal nocturne :: oxyurose
+! « Maladie des grosses têtes ». #9
+? Le diagnostic biologique de la trichinellose repose sur :
++ L'élévation des enzymes musculaires
++ La sérologie (ELISA, IFI)
++ La biopsie musculaire à partir de la 3ᵉ semaine
+- La recherche d'œufs dans les selles :: femelle vivipare, pas d'œufs
++ Une confirmation par Western blot
+! CPK et LDH augmentées. #9
+? La toxocarose (larva migrans viscérale) :
++ Est due surtout à Toxocara canis
++ Est une impasse parasitaire chez l'homme
++ Est contractée par ingestion d'œufs embryonnés
+- Se diagnostique par la recherche d'œufs dans les selles humaines :: la larve n'atteint pas le stade adulte
++ Peut toucher l'œil
+! Bacs à sable, géophagie, chiots. ELISA puis Western blot. #11
+? L'anisakiase :
++ Est liée à la consommation de poisson cru
++ Peut donner une douleur épigastrique aiguë
++ Peut être traitée par extraction endoscopique de la larve
+- A l'homme pour hôte définitif :: hôte définitif : mammifères marins
++ Peut être prévenue par la congélation du poisson
+! « Maladie du ver de baleine », granulome éosinophile. #13
+? Dracunculus medinensis :
++ Est transmis par ingestion de cyclops
+- Est transmis par la piqûre d'un simulie :: onchocercose
++ La femelle peut mesurer de 75 à 125 cm
++ La femelle siège surtout aux membres inférieurs
++ L'extraction se fait lentement en enroulant le ver sur un bâtonnet
+! Cyclops = crustacé d'eau douce, hôte intermédiaire. #14
+? Concernant le traitement des nématodoses intestinales :
++ Les benzimidazolés sont actifs sur l'ascaris
++ L'albendazole est un benzimidazolé
++ Le pamoate de pyrantel est utilisé dans l'ascaridiose de la femme enceinte
+- Le praziquantel est le traitement de référence de l'ascaridiose :: actif sur trématodes et cestodes
++ Le flubendazole est utilisable dans la trichocéphalose
+! Mébendazole, flubendazole, albendazole. #5
+? Quelle(s) mesure(s) prophylactique(s) est (sont) adaptée(s) à la parasitose citée ?
++ Trichinellose – cuisson à cœur de la viande
++ Dracunculose – filtration de l'eau de boisson
++ Toxocarose – vermifugation des chiots
++ Ascaridiose – lutte contre le péril fécal
+- Oxyurose – port de bottes :: concerne les ankylostomes
+! T. nativa résiste à la congélation. #10
+@ Quel est cet œuf ? {f:asc_oeuf}
+= ***Ascaris lumbricoides*** : coque externe brune **mamelonnée**, interne lisse, non embryonné.
+@ Quel est cet œuf ? {f:oxy_oeuf}
+= **Oxyure** (*Enterobius vermicularis*) : **asymétrique**, coque lisse, **embryonné**, donc directement infestant.
+@ Quel est cet œuf ? {f:tricho_oeuf}
+= ***Trichuris trichiura*** : en **citron**, deux **bouchons muqueux** polaires.
+@ Que vois-tu dans ce muscle ? {f:trichi_larve}
+= Des **larves de *Trichinella*** enkystées dans le muscle strié.
+@ Trajet de la larve d'Ascaris ? {b:asc_cycle}
+= Intestin → **foie** (3–4 j) → **poumon** (J10) → carrefour aérodigestif → jéjunum. Ponte vers **2 mois**.
+@ Syndrome de Löffler : définition ?
+= Toux, dyspnée, **opacités pulmonaires labiles** + **hyperéosinophilie**, au passage pulmonaire des larves.
+@ Ascaris mâle ou femelle : comment les distinguer ? {b:asc_adulte}
+= **Mâle** : 15–17 cm, queue **en crosse** + 2 spicules.
+**Femelle** : 20–25 cm, queue droite.
+@ Prurit anal nocturne chez un enfant : examen et conditions ? {b:oxy_femelle}
+= **Scotch-test de Graham**, le **matin**, avant toilette et défécation.
+@ Pourquoi l'oxyurose récidive-t-elle ? Quelle conséquence sur le traitement ?
+= Œufs **embryonnés dès la ponte** → autoinfestation. Traiter **toute la famille** et **renouveler** (J21 selon le cours).
+@ Triade de la trichinellose à la phase aiguë ? {b:trichi_cycle}
+= **Fièvre** + **œdème de la face** + **myalgies**, avec éosinophilie majeure et CPK élevées.
+@ Trichocéphalose massive chez l'enfant : complication évocatrice ? {b:tricho_adulte}
+= Le **prolapsus rectal** (et l'anémie hypochrome microcytaire).
+@ Bac à sable, chiot, éosinophilie en plateau : diagnostic ? {b:toxoc_oeuf}
+= **Toxocarose** (*Toxocara canis*). ELISA puis Western blot. Impasse parasitaire.
+@ Douleur épigastrique aiguë après du poisson cru : diagnostic ? {b:anis_larve}
+= **Anisakiase**. Extraction endoscopique. Prévention : cuisson ou **congélation à –20 °C**.
+@ Quel est cet hôte intermédiaire, et de quel ver ? {f:drac_cyclops}
+= Le ***Cyclops***, hôte intermédiaire de ***Dracunculus medinensis***.
+@ Quelle est cette technique d'extraction ? {f:drac_extr}
+= L'**enroulement progressif sur un bâtonnet** (≈ 1 cm/jour) de la filaire de Médine.

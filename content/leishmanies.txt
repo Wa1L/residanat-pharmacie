@@ -1,0 +1,171 @@
+? Concernant les généralités sur les leishmanioses :
++ Ce sont des parasitoses dues à des protozoaires flagellés
++ Elles sont transmises par la piqûre d'un phlébotome femelle
+- Elles sont transmises par la piqûre d'un anophèle :: l'anophèle transmet le paludisme
++ Le parasite infecte les cellules du système monocyte-macrophage
++ La forme viscérale peut être mortelle sans traitement
+! Vecteur : phlébotome femelle ; cellule cible : macrophage. #2
+? Dans la classification, le genre Leishmania appartient :
++ À la famille des Trypanosomatidae
++ À l'ordre des Kinetoplastida
+- À l'embranchement des Apicomplexa :: c'est celui de Plasmodium et de Toxoplasma
++ Aux flagellés
+- À la classe des Rhizopodea :: ce sont les amibes
+! Le sous-genre Leishmania domine dans l'Ancien Monde ; Viannia caractérise le Nouveau Monde. #2
+? La forme amastigote {leish_amast} :
++ Est intracellulaire
++ Mesure 2 à 6 µm
++ Contient un noyau et un kinétoplaste
+- Est mobile grâce à un flagelle antérieur libre :: c'est le promastigote
+- Est la forme inoculée par le vecteur :: le vecteur inocule le promastigote métacyclique
+! Amastigote = forme de l'hôte vertébré, dans le macrophage. #3
+? La forme promastigote {leish_promast} :
++ Se trouve chez le phlébotome
++ Se trouve en culture
++ Est allongée et mobile
+- Se trouve dans les macrophages humains au frottis :: on y voit des amastigotes
++ Mesure 10 à 25 µm
+! Promastigote = extracellulaire, flagellé ; sa forme métacyclique est infestante. #3
+? Le phlébotome {leish_phleb} :
++ Est un diptère de 2 à 3 mm
+- Est hématophage dans les deux sexes :: seule la femelle l'est
++ A une activité surtout crépusculaire et nocturne
++ Peut traverser les moustiquaires à mailles larges
+- Pond ses œufs exclusivement dans l'eau :: ses gîtes sont terrestres : fissures des murs, terriers
+! D'où l'intérêt de moustiquaires à mailles fines imprégnées. #4
+? Concernant le cycle évolutif de Leishmania {leish_cycle} :
++ Les promastigotes métacycliques sont phagocytés par les macrophages
++ Les amastigotes se multiplient par division binaire
++ Les amastigotes ingérés se transforment en promastigotes dans l'intestin du phlébotome
+- La multiplication chez l'homme est sexuée :: division binaire asexuée
+- Les promastigotes métacycliques migrent vers l'anus du vecteur :: vers les pièces buccales
+! Inoculé : promastigote métacyclique. Ingéré par le vecteur : amastigote. #4
+? La leishmaniose viscérale en Algérie {leish_table} :
++ Est due à Leishmania infantum MON-1
++ A pour réservoir le chien
++ A pour vecteur Phlebotomus perniciosus
+- A pour réservoir Psammomys obesus :: réservoir de L. major
+- Est due à Leishmania major :: agent de la LC zoonotique
+! LV : L. infantum MON-1 – chien – P. perniciosus. #3
+? La leishmaniose cutanée zoonotique (« clou de Biskra ») :
++ Est due à Leishmania major MON-25
++ A pour réservoirs Psammomys obesus et Meriones shawi
++ A pour vecteur Phlebotomus papatasi
+- Sévit surtout dans les zones humides du littoral :: régions arides et semi-arides
++ A des foyers à M'Sila et Béchar
+! LCZ : L. major – rongeurs sauvages – P. papatasi – steppe et Sahara. #3
+? Associez correctement. Laquelle (lesquelles) de ces associations est (sont) exacte(s) ?
++ Leishmaniose cutanée chronique – L. killicki MON-301
++ Leishmaniose cutanée chronique – Ghardaïa
++ L. killicki – Phlebotomus sergenti
+- Leishmaniose cutanée du Nord – L. major :: due à L. infantum
+- L. infantum – réservoir rongeur sauvage :: réservoir : chien
+! LCC : L. killicki, P. sergenti, gundi du Mzab suspecté, Ghardaïa. #3
+? Un enfant de 3 ans originaire de Kabylie présente une fièvre irrégulière, une pâleur et une splénomégalie. Quel(s) élément(s) serai(en)t compatible(s) avec une leishmaniose viscérale ?
++ Une pancytopénie
++ Une hypergammaglobulinémie polyclonale
++ Une VS accélérée
+- Une hyperalbuminémie :: on trouve une hypoalbuminémie
+- Une hyperéosinophilie majeure constante :: signe d'helminthiase, pas de LV
+! Triade fièvre irrégulière + splénomégalie + anémie, puis pancytopénie : penser LV. #5
+? Au cours de la leishmaniose viscérale, l'hémogramme montre :
++ Une anémie normocytaire normochrome arégénérative
++ Une leucopénie avec neutropénie
++ Une thrombopénie
+- Une polyglobulie :: anémie
+- Une hyperleucocytose à polynucléaires :: leucopénie
+! C'est une pancytopénie. #5
+? La leishmaniose viscérale chez le sujet infecté par le VIH :
++ Est favorisée par un taux de CD4 < 200/mm³
++ Expose aux rechutes
++ Expose aux échecs thérapeutiques
++ Justifie une prophylaxie secondaire
+- Ne nécessite pas de traitement plus prolongé :: 10 injections jusqu'à J38, dose totale jusqu'à 40 mg/kg
+! L'immunodépression favorise formes disséminées, rechutes et échecs. #5
+? La leishmaniose cutanée localisée {leish_cut} :
++ Siège surtout aux zones découvertes
++ Peut guérir spontanément en laissant une cicatrice
+- Débute quelques heures après la piqûre :: incubation de 1 à 4 mois le plus souvent
++ Peut réaliser un ulcère à bourrelet inflammatoire
+- S'accompagne toujours de splénomégalie :: atteinte limitée à la peau
+! Papule → ulcère à fond irrégulier et bourrelet périphérique. #5
+? La leishmaniose cutanéomuqueuse :
++ Est due à Leishmania braziliensis
+- Est la forme la plus fréquente en Algérie :: c'est une forme du Nouveau Monde
++ Peut apparaître des années après la lésion cutanée
++ Expose à une destruction nasale
+- Est diagnostiquée en première intention par ponction sternale :: biopsie de la lésion muqueuse
+! Délai très variable (1 à 40 ans) après la lésion cutanée initiale. #5
+? Le prélèvement de choix dans la leishmaniose viscérale est :
+- Le grattage du bord de la lésion cutanée :: c'est pour la LC
++ La ponction de moelle osseuse
+- L'examen parasitologique des selles :: sans intérêt
+- La biopsie de muqueuse nasale :: c'est pour la LCM
+- L'examen des urines :: sans intérêt ici
+! Ponction sternale ou de crête iliaque, en milieu hospitalier. #7
+? Dans la leishmaniose cutanée, le prélèvement :
++ Se fait après ablation de la croûte
++ Porte sur la face interne du bourrelet inflammatoire
+- Porte sur le centre nécrotique de l'ulcère :: pauvre en parasites, il faut le bord actif
++ Peut être complété par une biopsie
++ Permet un frottis coloré au MGG ou au Giemsa
+! Toujours prélever le bord actif, là où se trouvent les macrophages parasités. #6
+? Le milieu NNN :
++ Est un milieu de culture des leishmanies
++ Permet d'obtenir des promastigotes
+- Permet d'obtenir des amastigotes :: en culture on obtient des promastigotes
+- Est utilisé pour l'isolement des dermatophytes :: milieu de Sabouraud
++ Peut être ensemencé avec la moelle osseuse
+! NNN (Novy-McNeal-Nicolle) → promastigotes. #6
+? Concernant la sérologie et la PCR des leishmanioses :
++ La sérologie est surtout utile dans la forme viscérale
+- La sérologie est l'examen clé de la leishmaniose cutanée :: elle y a peu d'intérêt
++ La PCR permet l'identification de l'espèce
++ La PCR est particulièrement utile chez l'immunodéprimé
++ Le Western blot fait partie des techniques sérologiques utilisables
+! Sérologie pour la LV ; PCR pour l'espèce, quelle que soit la forme. #7
+? Le traitement de la leishmaniose viscérale :
++ Repose en 1ʳᵉ intention sur l'amphotéricine B liposomale
++ Utilise l'antimoniate de méglumine en 2ᵉ intention
+- Repose en 1ʳᵉ intention sur le métronidazole :: c'est le traitement de l'amœbose
++ Fait appel au Glucantime à 20 mg SbV/kg/j pendant 28 jours
+- Est inutile chez l'enfant :: LV non traitée = potentiellement mortelle
+! Ambisome 3 mg/kg/j IV ; Glucantime IM 28 jours. #6
+? Le traitement et la prévention des leishmanioses comportent :
++ L'abstention possible dans les formes bénignes à L. major
++ Des infiltrations péri-lésionnelles de Glucantime en cas de lésion unique
++ Le port de colliers insecticides chez le chien
++ La destruction des terriers de rongeurs
+- Un vaccin humain systématique :: il n'existe que des vaccins canins
+! Prévention = piqûres + réservoirs (chien, rongeurs) + vecteur. #6
+@ Quelles sont ces formes parasitaires, dans quelle cellule ? {f:leish_amast}
+= Des **amastigotes** de *Leishmania* dans un **macrophage** : 2–6 µm, noyau + kinétoplaste, immobiles.
+@ Quelle forme est inoculée à l'homme ? Quelle forme trouve-t-on chez l'homme ? {b:leish_formes}
+= Inoculée : **promastigote métacyclique**.
+Retrouvée : **amastigote** intracellulaire.
+@ Identifie cette forme, obtenue en culture. {f:leish_promast}
+= **Promastigote** : allongé, 10–25 µm, flagelle antérieur. C'est la forme du **phlébotome** et du **milieu NNN**.
+@ Quel est ce vecteur, et quand pique-t-il ? {f:leish_phleb}
+= Le **phlébotome** femelle (2–3 mm, « mouche des sables »). Activité **crépusculaire et nocturne**.
+@ LV en Algérie : espèce, réservoir, vecteur ? {b:leish_table}
+= *L. infantum* **MON-1** · **chien** · *Phlebotomus **perniciosus***
+@ LCZ (clou de Biskra) : espèce, réservoirs, vecteur ? {b:leish_cut}
+= *L. major* **MON-25** · *Psammomys obesus*, *Meriones shawi* · *P. **papatasi***
+@ Quelle leishmaniose à Ghardaïa ?
+= La **cutanée chronique (LCC)** : *L. killicki* **MON-301**, vecteur *P. **sergenti***, gundi du Mzab suspecté.
+@ LCN : espèce, réservoir et vecteur ?
+= *L. infantum* (MON-1, 24, 33, 78, 80) · **chien** · *P. **perfiliewi***
+@ Triade clinique de la leishmaniose viscérale ?
+= **Fièvre irrégulière + splénomégalie + pâleur** (anémie), surtout avant 5 ans.
+@ Bilan biologique typique de la LV ?
+= **Pancytopénie** + syndrome inflammatoire + **hypergammaglobulinémie polyclonale** + hypoalbuminémie.
+@ Où prélever pour une LV ? Pour une LC ?
+= **LV** : moelle osseuse.
+**LC** : sérosités de la face interne du **bourrelet** (bord actif), après ablation de la croûte.
+@ Quelle forme clinique détruit la cloison nasale, et quelle espèce ?
+= La **cutanéomuqueuse** : *L. **braziliensis***, 1 à 40 ans après la lésion cutanée.
+@ Traitement de la LV : 1ʳᵉ et 2ᵉ intention ?
+= 1ʳᵉ : **amphotéricine B liposomale** 3 mg/kg/j IV.
+2ᵉ : **antimoniate de méglumine** (Glucantime®) 20 mg SbV/kg/j IM, 28 j.
+@ Résume le cycle de Leishmania en 4 étapes. {b:leish_cycle}
+= Piqûre (promastigote métacyclique) → macrophage (**amastigote**, division binaire) → repas sanguin du phlébotome → **promastigotes** dans l'intestin, puis pièces buccales.

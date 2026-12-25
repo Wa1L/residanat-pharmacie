@@ -1,0 +1,168 @@
+? Concernant le genre Candida :
++ Ce sont des levures à multiplication par bourgeonnement
++ Ce sont des levures non capsulées
+- Ce sont des champignons dermatophytes :: levures, non kératinolytiques strictes
++ L'espèce la plus fréquente en pathologie est C. albicans
+- Ce sont des levures toujours exogènes :: C. albicans est commensal de l'homme
+! Levures de 2 à 4 µm d'après le cours. #2
+? Candida albicans :
++ Est commensal du tube digestif et des cavités naturelles
++ Peut produire du pseudomycélium et du vrai mycélium
+- Est un saprophyte strict du sol :: commensal de l'homme
++ Produit des chlamydospores sur milieu PCB
+- Est sensible à l'actidione :: il pousse en présence d'actidione
+! Sa présence dans les selles n'est pas forcément pathologique. #2
+? Quelle(s) association(s) espèce – habitat est (sont) exacte(s) ?
++ C. parapsilosis – peau
++ C. tropicalis – sol, eau, céréales
++ C. glabrata – voies génito-urinaires et intestin
++ C. kefyr – produits laitiers fermentés
+- C. krusei – fientes de pigeon :: c'est Cryptococcus neoformans
+! C. parapsilosis est lié aux cathéters et aux septicémies. #3
+? Les facteurs locaux favorisant les candidoses sont :
++ L'humidité et la macération
++ Le contact avec un milieu riche en sucre
++ La modification du pH cutané
+- Le port de chaussures ouvertes :: au contraire, elles limitent la macération
++ Une hygiène défectueuse
+! Métiers exposés : pâtissiers, plongeurs, ménagères. #4
+? Les facteurs généraux favorisant les candidoses sont :
++ Le diabète
++ La grossesse
++ L'infection par le VIH
++ Les âges extrêmes de la vie
+- L'hyperthyroïdie :: non citée
+! La grossesse multiplie par 3 à 4 le risque de candidose vaginale. #4
+? L'antibiothérapie générale favorise les candidoses par :
+- Un effet mutagène sur la levure :: non
++ La réduction de la flore bactérienne intestinale
++ L'augmentation du nombre de Candida digestifs
+- Une stimulation de l'immunité cellulaire :: non
+- Une destruction des kératinocytes :: non
+! Rupture de l'équilibre flore bactérienne / levures. #4
+? Les trois stades de l'infection candidosique sont, dans l'ordre :
++ Saprophytisme – colonisation – infection
+- Colonisation – infection – saprophytisme :: ordre inexact
+- Incubation – invasion – état :: schéma des maladies infectieuses générales
+- Infection – colonisation – guérison :: ordre inexact
+- Inoculation – dissémination – enkystement :: schéma parasitaire
+! L'infection s'accompagne du passage à la forme filamenteuse. #4
+? L'intertrigo candidosique des grands plis {cand_intertrigo} :
++ Débute au fond du pli
++ Peut comporter un enduit blanchâtre
++ A des bords irréguliers avec pustules satellites
+- A une bordure circinée active très nette avec guérison centrale :: aspect de dermatophytie
++ Est favorisé par l'obésité et le diabète
+! Fond humide, enduit, pustules satellites : Candida. Bordure polycyclique : dermatophyte. #5
+? L'onychomycose à Candida {cand_onyxis} :
++ Débute par un périonyxis
++ Touche surtout les mains
+- Touche surtout les gros orteils :: les orteils sont rarement atteints
++ Atteint d'abord la partie proximale de l'ongle
++ Prédomine chez la femme
+! Inverse de l'onyxis à dermatophytes : pied, début disto-latéral, sans périonyxis. #6
+? Le muguet {cand_muguet} :
++ Est une candidose buccale pseudomembraneuse
++ Est fréquent chez le nouveau-né
++ Est fréquent chez le sujet infecté par le VIH
+- Est dû habituellement à C. krusei :: C. albicans
++ Peut s'étendre à l'œsophage chez l'immunodéprimé
+! Enduit blanc jaunâtre sur fond érythémateux ; goût métallique, cuisson. #6
+? Quelle(s) lésion(s) buccale(s) et péribuccale(s) peut (peuvent) être candidosique(s) ?
++ Perlèche
++ Chéilite
++ Candidose atrophique du porteur de prothèse dentaire
+- Chancre syphilitique :: Treponema pallidum
++ Langue noire villeuse avec surinfection
+! La perlèche est une fissuration de la commissure labiale. #7
+? La vulvo-vaginite candidosique :
++ Donne un prurit et des brûlures vulvaires
++ Donne des leucorrhées blanchâtres
++ Est fréquente au 3ᵉ trimestre de la grossesse
+- Donne des leucorrhées verdâtres malodorantes caractéristiques :: évoque Trichomonas
+- Est exclusivement une infection sexuellement transmissible :: origine surtout endogène
+! Le partenaire est traité s'il présente une balanite. #7
+? La candidose œsophagienne {cand_oeso} :
++ Est fréquente au cours du SIDA
++ Survient surtout quand les CD4 sont < 100/mm³
++ Donne une dysphagie et des brûlures rétrosternales
+- Est toujours asymptomatique :: dysphagie
++ Se diagnostique à l'endoscopie
+! Dépôts pseudomembraneux blanc jaunâtre. #8
+? L'examen direct dans les candidoses :
++ Recherche des levures bourgeonnantes
++ Recherche des filaments
++ Peut utiliser la potasse et le noir chlorazol
+- Dispense de la culture :: la culture et l'identification restent nécessaires
+- Permet d'identifier l'espèce :: impossible sur la seule morphologie
+! L'abondance des levures et la présence de filaments plaident pour la pathogénicité. #9
+? L'isolement des Candida {cand_cult} :
++ Se fait sur milieu de Sabouraud additionné d'antibiotique
++ Donne des colonies en 24 à 48 h
++ Donne des colonies blanches, lisses et crémeuses
+- Nécessite 4 semaines d'incubation :: dermatophytes lents
+- Se fait sur milieu NNN :: leishmanies
+! Incubation entre 25 et 37 °C. #9
+? Concernant l'actidione (cycloheximide) :
++ Elle inhibe les moisissures saprophytes
++ C. albicans pousse en sa présence
+- C. tropicalis pousse en sa présence :: d'après le cours, il ne pousse pas
+- Elle inhibe les bactéries :: c'est l'antibiotique (chloramphénicol)
+- Elle inhibe les dermatophytes :: ils y sont résistants
+! On ensemence toujours avec ET sans actidione. #9
+? L'identification de Candida albicans peut reposer sur :
++ Le test de blastèse
++ La production de chlamydospores sur PCB
++ L'assimilation des sucres
++ Le MALDI-TOF
+- La mise en évidence d'une capsule à l'encre de Chine :: Cryptococcus
+! Blastèse et chlamydospores : les deux tests classiques. #9
+? Le test de blastèse (filamentation en sérum) {cand_blast} :
++ Se fait dans du sérum
++ Se fait à 37 °C
++ Montre un tube germinatif en quelques heures
+- Se fait à 4 °C pendant 7 jours :: 37 °C, lecture en moins de 4 h
++ Est positif pour C. albicans
+! C. dubliniensis, longtemps confondu avec C. albicans, peut aussi filamenter. #10
+? La galerie Auxacolor :
++ Est un test colorimétrique
++ Repose sur l'assimilation des sucres
+- Repose sur la recherche d'anticorps :: test biochimique
+- Est un test moléculaire :: non
++ Se lit par virage d'un indicateur de pH
+! Auxacolor et Api C : assimilation des sucres. #10
+? Le traitement des candidoses superficielles :
++ Est local en première intention
++ Peut utiliser des imidazolés
++ Utilise le fluconazole dans les formes récidivantes
+- Repose sur la griséofulvine :: inactive sur les levures
++ Comporte des ovules ou crèmes dans la candidose vaginale
+! Local : éconazole, miconazole, kétoconazole, amphotéricine B, ciclopiroxolamine. #10
+@ Quel test est positif ici, et pour quelle espèce ? {f:cand_blast}
+= Le **test de blastèse** : **tube germinatif** en sérum, 37 °C, < 4 h → ***Candida albicans***.
+@ Quelles structures arrondies à paroi épaisse vois-tu ? Sur quel milieu ? {f:cand_chlam}
+= Des **chlamydospores** (6–12 µm) de ***C. albicans***, sur milieu **PCB** ou rice cream.
+@ Quel est ce diagnostic ? {f:cand_muguet}
+= Le **muguet** : candidose buccale pseudomembraneuse (nouveau-né, VIH).
+@ Colonies blanches, lisses et crémeuses en 48 h sur Sabouraud ? {f:cand_cult}
+= **Levures**, évocatrices de ***Candida***.
+@ Candida pousse-t-il sur actidione ? {b:cand_morpho}
+= *C. albicans*, *C. kefyr* : **oui**.
+*C. tropicalis* : **non** (d'après le cours).
+@ Onyxis à Candida ou à dermatophytes ? {b:cand_onyxis}
+= **Candida** : **mains**, **périonyxis**, début **proximal**.
+**Dermatophytes** : **pieds**, début **disto-latéral**, pas de périonyxis.
+@ Les 3 stades de l'infection à Candida ?
+= **Saprophytisme → colonisation → infection** (passage à la forme filamenteuse).
+@ Quelle espèce est liée à la peau et à 20 % des septicémies ?
+= ***Candida parapsilosis***
+@ Seuil de CD4 pour la candidose œsophagienne ? {b:cand_oeso}
+= **CD4 < 100/mm³**. Signe : **dysphagie**.
+@ Pourquoi les antibiotiques favorisent-ils les candidoses ?
+= Ils réduisent la **flore bactérienne** intestinale, ce qui laisse les *Candida* se multiplier.
+@ Intertrigo : quels signes orientent vers Candida ? {b:cand_intertrigo}
+= Fond du pli **suintant**, **enduit blanchâtre**, bords irréguliers, **pustules satellites**.
+@ Leucorrhées blanches et prurit chez une femme enceinte : que montre l'examen direct ? {b:cand_vag}
+= **Levures bourgeonnantes et pseudofilaments** : candidose vulvo-vaginale. Ovules antifongiques.
+@ Auxacolor et Api C : quel principe ?
+= L'**assimilation des sucres** (virage d'un indicateur de pH).

@@ -1,0 +1,174 @@
+? Concernant les généralités sur le paludisme :
++ C'est une érythrocytopathie parasitaire
++ Il est transmis par l'anophèle femelle
++ L'agent pathogène a été découvert par Laveran à Constantine en 1880
+- Son agent appartient aux flagellés :: c'est un Apicomplexa
+- Le phlébotome en est le vecteur :: vecteur des leishmanies
+! Laveran, 6 novembre 1880, Constantine ; Ross décrit le rôle du moustique. #3
+? Parmi les espèces suivantes, laquelle (lesquelles) est (sont) responsable(s) d'une fièvre tierce bénigne ?
+- Plasmodium falciparum :: fièvre tierce maligne
++ Plasmodium vivax
++ Plasmodium ovale
+- Plasmodium malariae :: fièvre quarte
+- Plasmodium knowlesi :: cycle érythrocytaire de 24 h
+! Tierce bénigne : vivax et ovale. Tierce maligne : falciparum. Quarte : malariae. #4
+? Plasmodium falciparum :
++ Est responsable de l'accès pernicieux
++ Est responsable de la quasi-totalité des décès
+- Forme des hypnozoïtes hépatiques :: réservé à vivax et ovale
++ Provoque des taches de Maurer dans l'hématie
+- Provoque des granulations de Schüffner :: vivax et ovale
+! Pas d'hypnozoïtes : donc pas de rechutes vraies. #4
+? L'anophèle {palu_anoph} :
++ Se tient en position oblique par rapport au support au repos
++ A des larves dépourvues de siphon respiratoire
++ A une activité surtout nocturne
+- Pique dans les deux sexes :: seule la femelle est hématophage
++ Pond des œufs isolés munis de flotteurs latéraux
+! Ces critères distinguent Anopheles de Culex et d'Aedes. #5
+? Concernant le cycle chez l'anophèle {palu_cycle} :
++ Seuls les gamétocytes peuvent évoluer
++ La fécondation a lieu dans l'intestin moyen
++ L'ookinète est un œuf mobile
+- Les mérozoïtes gagnent les glandes salivaires :: ce sont les sporozoïtes
++ Il aboutit à la formation de sporozoïtes
+! Gamétocytes → gamètes → ookinète → oocyste → sporozoïtes (glandes salivaires). C'est la sporogonie, sexuée. #5
+? La forme infestante pour l'homme est :
+- Le mérozoïte :: libéré par le schizonte
+- Le gamétocyte :: infestant pour le moustique
++ Le sporozoïte
+- Le trophozoïte :: stade intra-érythrocytaire
+- L'ookinète :: stade du moustique
+! Sporozoïte inoculé avec la salive de l'anophèle. #5
+? Les hypnozoïtes :
++ Sont des formes hépatiques quiescentes
++ Concernent Plasmodium vivax et Plasmodium ovale
+- Concernent Plasmodium falciparum :: absence d'hypnozoïtes
++ Sont à l'origine des rechutes
++ Sont sensibles à la primaquine
+! Rechutes = hypnozoïtes = vivax + ovale = primaquine. #6
+? La durée du cycle endo-érythrocytaire est de :
++ 48 heures pour P. falciparum
++ 48 heures pour P. vivax
+- 72 heures pour P. ovale :: 48 heures
++ 72 heures pour P. malariae
++ 24 heures pour P. knowlesi
+! 72 h uniquement pour malariae (fièvre quarte). #6
+? L'accès fébrile palustre est dû à :
++ L'éclatement des hématies parasitées
++ La libération de l'hémozoïne, pyrétogène
+- La pénétration des sporozoïtes dans l'hépatocyte :: phase cliniquement silencieuse
+- La formation des gamétocytes :: ne donne pas de fièvre
+- Une surinfection bactérienne :: non
+! La schizogonie érythrocytaire est la seule phase responsable des symptômes. #8
+? L'accès pernicieux :
++ Est toujours dû à P. falciparum
++ Est une encéphalopathie fébrile
++ Peut s'accompagner d'une hypoglycémie
+- S'accompagne d'un LCR purulent :: le LCR est normal et stérile
++ Peut s'accompagner de convulsions
+! Urgence : anoxie cérébrale par obstruction vasculaire. #9
+? Plasmodium malariae est responsable :
++ D'une fièvre quarte
++ D'une néphrite quartane
+- D'un neuropaludisme :: P. falciparum
++ De reviviscences très tardives (20 ans ou plus)
+- D'une fièvre tierce maligne :: P. falciparum
+! La néphropathie à dépôts de complexes immuns évolue vers l'insuffisance rénale. #9
+? Concernant le paludisme transfusionnel :
++ Il est possible car le parasite survit à +4 °C
++ Il peut donner un accès pernicieux
+- Il donne des rechutes tardives :: jamais, car il n'y a pas de cycle hépatique
+- Il est dû à la transmission de sporozoïtes :: ce sont des formes sanguines
++ L'échange de seringues peut avoir le même effet
+! Pas de phase hépatique : pas d'hypnozoïtes, donc pas de rechute. #10
+? Le diagnostic de certitude du paludisme repose sur :
++ Le frottis sanguin
++ La goutte épaisse
+- La recherche d'anticorps :: ils apparaissent avec retard
+- La thrombopénie :: simple signe d'orientation
+- La splénomégalie :: signe non spécifique
+! Le frottis identifie l'espèce ; la goutte épaisse est plus sensible. #10
+? Concernant la parasitémie :
++ Elle peut être calculée sur frottis en pourcentage d'hématies parasitées
++ Une parasitémie > 2 % contre-indique la prise en charge ambulatoire
++ Une parasitémie > 4 % est un signe potentiel de gravité
+- Elle peut être mesurée par les tests immunochromatographiques :: ils sont qualitatifs
++ Elle sert à suivre l'efficacité du traitement
+! Chez l'enfant, le seuil de gravité est de 10 %. #11
+? Les tests de diagnostic rapide détectant l'HRP2 :
++ Ciblent P. falciparum
+- Ciblent toutes les espèces :: c'est le cas de la pLDH panmalarique ou de l'aldolase
++ Peuvent rester positifs jusqu'à un mois après guérison
+- Sont utiles au suivi thérapeutique :: non, à cause de la persistance de l'antigène
+- Mesurent la parasitémie :: non quantitatifs
+! HRP2 = Histidine-Rich Protein 2, spécifique de falciparum. #12
+? Les techniques moléculaires (LAMP, PCR) :
++ La LAMP est utile en dépistage initial
+- La LAMP permet le diagnostic d'espèce :: non, ni la quantification
++ La PCR en temps réel est plus sensible que la microscopie
++ La PCR permet l'identification d'espèce
++ L'ADN peut persister après traitement
+! LAMP positive → confirmation par une autre technique. #11
+? Le traitement d'un accès non compliqué à P. falciparum repose sur :
++ Une combinaison thérapeutique à base d'artémisinine (CTA)
+- La chloroquine en première intention partout dans le monde :: résistances de P. falciparum
++ L'association artéméther + luméfantrine
+- La primaquine seule :: active sur gamétocytes et hypnozoïtes
++ Un traitement de 3 jours par le dérivé de l'artémisinine
+! L'artémisinine réduit vite la parasitémie ; la molécule associée élimine les parasites restants. #14
+? La primaquine :
++ Est active sur les hypnozoïtes
++ Est active sur les gamétocytes
++ Expose à une hémolyse en cas de déficit en G6PD
+- Est indiquée chez la femme enceinte :: contre-indiquée
++ Est utilisée pour prévenir les rechutes à P. vivax et P. ovale
+! Toujours déterminer le statut G6PD avant prescription. #15
+? Un adulte présente un paludisme grave à P. falciparum. Le traitement :
++ Est une urgence hospitalière
++ Utilise l'artésunate par voie parentérale
+- Repose sur la chloroquine orale :: inadaptée
++ Est complété par 3 jours de CTA orale dès que possible
+- Est contre-indiqué chez la femme enceinte :: l'artésunate est indiqué quel que soit le trimestre
+! Artésunate IV/IM au moins 24 h, puis relais CTA. À défaut : artéméther, puis quinine. #15
+? Concernant la prophylaxie du paludisme :
++ Les moustiquaires imprégnées sont efficaces
++ L'atovaquone-proguanil se poursuit 1 semaine après le retour
++ La doxycycline se poursuit 4 semaines après le retour
+- La méfloquine se prend tous les jours :: 1 comprimé par semaine
++ RTS,S/AS01 et R21/Matrix-M sont des vaccins recommandés par l'OMS
+! Méfloquine : débuter 10 j avant, 1 cp/semaine, poursuivre 3 semaines après. #17
+@ Quel stade sanguin en forme de banane signe quelle espèce ?
+= ***P. falciparum*** : gamétocyte en **banane** (croissant ou faucille). Pathognomonique.
+@ Anneaux fins, parfois plusieurs par hématie : quelle espèce ? {f:palu_ring}
+= ***P. falciparum*** : petits trophozoïtes en anneau, polyparasitisme, hématies de taille normale.
+@ Hématie agrandie, granulations de Schüffner, parasite amiboïde : quelle espèce ? {f:palu_vivax}
+= ***P. vivax*** (*P. ovale* montre aussi des granulations de Schüffner).
+@ Quelle espèce donne une fièvre quarte et une néphropathie ? {b:palu_malariae}
+= ***P. malariae*** : cycle de **72 h**, néphrite quartane, trophozoïte en bande.
+@ Position oblique au repos : quel moustique ? {f:palu_anoph}
+= **Anophèle** femelle : larves **sans siphon**, œufs isolés à flotteurs, activité nocturne.
+@ Rechute ou recrudescence : quelle différence ?
+= **Rechute** : réveil des **hypnozoïtes** hépatiques (*vivax*, *ovale*).
+**Reviviscence** : persistance de formes **sanguines** (*falciparum*, *malariae*).
+@ Durée du cycle érythrocytaire de chaque espèce ? {b:palu_schiz}
+= *falciparum*, *vivax*, *ovale* : **48 h** · *malariae* : **72 h** · *knowlesi* : **24 h**
+@ Cycle du Plasmodium : où se déroulent la phase sexuée et la phase asexuée ? {b:palu_cycle}
+= **Asexuée** (schizogonie) : homme, foie puis hématies.
+**Sexuée** (sporogonie) : anophèle.
+@ Schüffner ou Maurer : quelles espèces ?
+= **Schüffner** : *vivax*, *ovale*.
+**Maurer** : *falciparum*.
+@ Frottis mince ou goutte épaisse : quel intérêt pour chacun ? {b:palu_goutte}
+= **Goutte épaisse** : concentre, donc **sensible**.
+**Frottis mince** : diagnostic d'**espèce** et parasitémie en %.
+@ Pourquoi ne pas suivre un traitement avec un TDR HRP2 ?
+= L'antigène **HRP2 persiste jusqu'à 1 mois** après un traitement efficace.
+@ De quelle plante viennent les CTA ? Cite deux associations. {f:palu_artem}
+= ***Artemisia annua***. Artéméther + **luméfantrine** (Riamet®), arténimol + **pipéraquine** (Eurartésim®).
+@ Quel dosage avant la primaquine, et pourquoi ?
+= L'activité **G6PD** : risque d'**hémolyse**. Contre-indiquée chez la femme enceinte.
+@ Traitement du paludisme grave ?
+= **Artésunate IV** ≥ 24 h, puis **CTA** 3 jours. Sinon artéméther, puis quinine.
+@ Chimioprophylaxie : durée de poursuite après le retour ?
+= Atovaquone-proguanil : **1 semaine** · Méfloquine : **3 semaines** · Doxycycline : **4 semaines**

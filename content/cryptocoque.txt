@@ -1,0 +1,165 @@
+? Cryptococcus neoformans :
++ Est une levure encapsulée
++ Est un basidiomycète
+- Est un champignon filamenteux :: levure
++ Mesure 3 à 7 µm
++ Est l'espèce la plus fréquente en pathologie humaine
+! La capsule est mucopolysaccharidique. #2
+? Le réservoir de Cryptococcus neoformans est constitué par :
++ Les fientes de pigeon
++ Le sol enrichi en matières organiques
+- Les forêts d'eucalyptus :: niche de C. gattii
++ Le guano de chauve-souris
+- Le tube digestif de l'homme sain :: ce n'est pas un commensal
+! Neoformans = pigeon ; gattii = eucalyptus. #2
+? Cryptococcus gattii :
++ A pour niche les forêts d'eucalyptus
++ Est limité aux zones tropicales et subtropicales
+- Est cosmopolite :: c'est C. neoformans
++ Est présent en Australie
+- Est dépourvu de capsule :: également capsulé
+! Répartition : Afrique, Asie du Sud-Est, Australie. #2
+? Le mode de contamination principal est :
+- Digestif :: non
++ L'inhalation de spores
+- La piqûre d'insecte :: aucun vecteur
+- La transmission interhumaine :: non contagieuse
+- L'inoculation cutanée, très fréquente :: beaucoup plus rare
+! Porte d'entrée pulmonaire, puis dissémination hématogène et lymphatique. #2
+? Les sujets à risque de cryptococcose sont :
++ Les patients atteints de SIDA
++ Les transplantés d'organes
++ Les patients atteints d'hémopathies sévères
++ Les patients sous corticothérapie
+- Uniquement les nouveau-nés :: non
+! Mycose opportuniste, en forte hausse depuis 1985 avec le SIDA. #2
+? La cryptococcose primaire :
++ Est en règle pulmonaire
++ Est souvent asymptomatique
++ Peut mimer un état grippal
+- Est toujours mortelle :: guérison spontanée habituelle
++ Peut donner une détresse respiratoire chez le grand immunodéprimé
+! Découverte fortuite fréquente. #2
+? La cryptococcose neuro-méningée :
++ Est la localisation la plus grave
++ Débute par des céphalées fébriles croissantes
++ Est mortelle sans traitement
+- A un début toujours brutal en quelques heures :: évolution subaiguë
++ Peut comporter une raideur de la nuque
+! Céphalée rebelle aux antalgiques chez un sujet VIH+ : penser cryptocoque. #3
+? Dans la méningite à cryptocoque, le LCR montre :
++ Un liquide clair
++ Une hyperleucorachie à prédominance lymphocytaire
++ Une hypoglycorachie
+- Un liquide purulent :: méningite bactérienne
+- Une hyperglycorachie :: hypoglycorachie
+! Tableau proche de la méningite tuberculeuse : encre de Chine indispensable. #3
+? L'encre de Chine {cryp_encre} :
++ Met en évidence la capsule en négatif
++ Montre un halo clair sur fond noir
+- Colore la capsule en noir :: la capsule repousse les particules d'encre
++ S'utilise sur le culot de centrifugation du LCR
+- Permet d'identifier Candida albicans :: levure non capsulée
+! Diagnostic rapide de la méningite cryptococcique. #3
+? La culture de Cryptococcus neoformans :
++ Se fait sur milieu de Sabouraud sans actidione
+- Se fait sur milieu de Sabouraud avec actidione :: Cryptococcus y est sensible
++ Pousse en 24 à 48 h
++ Donne des colonies beiges, muqueuses et coulantes
+- Donne des colonies noires poudreuses :: Aspergillus niger
+! Piège classique : un seul milieu, avec actidione, donne une culture faussement négative. #3
+? L'identification de Cryptococcus neoformans repose sur :
++ La présence d'une capsule
++ L'uréase positive
++ L'activité phénoloxydase
+- La fermentation des sucres :: aucune fermentation
++ L'assimilation de l'inositol
+! Uréase + en moins de 4 h ; phénoloxydase + ; pas de fermentation. #3
+? L'uréase :
++ Est recherchée sur milieu de Christensen
++ Fait virer le milieu au rouge fuchsia
+- Est négative chez Cryptococcus :: positive
++ Est négative chez la plupart des Candida
+- Se lit après 4 semaines :: en moins de 4 heures
+! Test simple de différenciation Cryptococcus / Candida. #3
+? Si la capsule est réduite, on peut :
++ Repiquer sur milieu maltosé
+- Ajouter de l'actidione :: inhibe la levure
+- Repiquer sur milieu NNN :: leishmanies
+- Renoncer à l'identification :: uréase et autres tests restent possibles
+- Incuber à –20 °C :: non
+! Le milieu maltosé favorise la formation de la capsule. #3
+? La recherche d'antigènes circulants :
++ Se fait par agglutination de particules de latex
++ Peut se faire par ELISA
++ A un intérêt diagnostique
+- A moins d'intérêt que la recherche d'anticorps :: c'est l'inverse
+- Est inutile dans le LCR :: LCR et sérum sont utilisables
+! Antigène capsulaire : excellent marqueur. #4
+? La recherche d'anticorps anti-cryptocoque :
++ A peu d'intérêt diagnostique
+- Est l'examen de première intention :: non
++ Est peu contributive car l'antigène est peu immunogène
+- Est toujours fortement positive au cours du SIDA :: taux faibles
+- Remplace l'encre de Chine :: non
+! On cherche l'ANTIGÈNE, pas l'anticorps. #4
+? En anatomopathologie, la capsule du cryptocoque {cryp_mucic} :
++ Est colorée par le mucicarmin
+- Est colorée par le MGG :: le MGG ne la colore pas
++ Est de nature mucopolysaccharidique
+- Est de nature lipidique :: polysaccharidique
+- Est invisible par toutes les colorations :: mucicarmin positif
+! Mucicarmin : capsule rose-rouge. #4
+? Le traitement d'attaque de la forme neuro-méningée associe :
++ L'amphotéricine B
++ La 5-fluorocytosine
+- La terbinafine :: dermatophytes
+- La griséofulvine :: dermatophytes
+- Le métronidazole :: protozoaires, anaérobies
+! Pendant 14 jours si l'évolution est bonne. #4
+? Le traitement de relais de la cryptococcose méningée :
++ Utilise le fluconazole
++ Est de 400 mg/j pendant 2 mois
++ Est suivi d'un entretien à 200 mg/j
+- Est inutile :: risque de rechute
++ Peut utiliser l'itraconazole
+! Attaque → consolidation → entretien. #4
+? Concernant la cryptococcose généralisée :
++ Elle est fréquente chez les sidéens
++ Elle peut toucher la moelle osseuse
++ Elle peut toucher la prostate
++ Elle peut toucher l'œil
+- Elle épargne toujours le foie :: tous les viscères peuvent être atteints
+! Dissémination par voie sanguine. #3
+? Un patient VIH+ (CD4 = 40/mm³) consulte pour une céphalée fébrile rebelle. Le LCR est clair, avec des levures entourées d'un halo à l'encre de Chine. Quelle(s) proposition(s) est (sont) exacte(s) ?
++ Il s'agit d'une cryptococcose neuro-méningée
++ La culture doit se faire sans actidione
++ Le traitement associe amphotéricine B et 5-FC
+- L'agent est Candida albicans :: levure non capsulée
+- Le traitement est un antifongique local :: urgence systémique
+! Halo à l'encre de Chine : diagnostic quasi immédiat. #3
+@ Quelle levure, quelle coloration ? {f:cryp_encre}
+= ***Cryptococcus neoformans*** à l'**encre de Chine** : halo clair de la **capsule** sur fond sombre.
+@ Quelle coloration tissulaire révèle la capsule ? {b:cryp_mucic}
+= Le **mucicarmin**. Le MGG ne la colore pas.
+@ Réservoir : C. neoformans ou C. gattii ?
+= *Neoformans* : **fientes de pigeon**, cosmopolite.
+*Gattii* : **eucalyptus**, tropical et subtropical.
+@ Comment se contamine-t-on, et quel organe est touché en premier ? {b:cryp_poumon}
+= Par **inhalation** → **poumon**, puis dissémination vers le SNC.
+@ Faut-il de l'actidione dans le milieu pour isoler Cryptococcus ? {b:cryp_cult}
+= **Non** : *Cryptococcus* est **sensible** à l'actidione.
+@ Aspect des colonies de Cryptococcus ? {f:cryp_cult}
+= Beiges, crémeuses, brillantes, **muqueuses et coulantes**, puis ocres.
+@ 3 tests pour distinguer Cryptococcus de Candida ? {b:cryp_morpho}
+= **Capsule** + · **uréase** + · **phénoloxydase** + (et aucune fermentation)
+@ Antigène ou anticorps pour le diagnostic ?
+= **Antigène** capsulaire (latex, ELISA). Les anticorps n'ont pas d'intérêt.
+@ LCR de la méningite cryptococcique ?
+= Liquide **clair**, **lymphocytaire**, **hypoglycorachie**, protéinorachie peu augmentée.
+@ Traitement d'attaque de la cryptococcose neuro-méningée ?
+= **Amphotéricine B** (0,7–1 mg/kg/j) + **5-FC** (100 mg/kg/j), **14 jours**.
+@ Traitement de relais ?
+= **Fluconazole** 400 mg/j pendant **2 mois**, puis 200 mg/j en entretien.
+@ Céphalée fébrile croissante chez un sidéen : premier réflexe au laboratoire ?
+= **Encre de Chine** sur culot de LCR + antigène + culture **sans actidione**.

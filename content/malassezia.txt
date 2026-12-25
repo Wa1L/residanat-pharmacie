@@ -1,0 +1,169 @@
+? Les levures du genre Malassezia sont :
++ Lipophiles
++ Kératinophiles
++ Commensales de la peau
+- Capsulées :: caractère de Cryptococcus
+- Dimorphiques à la manière de Sporothrix :: non
+! Elles deviennent pathogènes sous l'effet de facteurs favorisants. #4
+? Morphologiquement, les Malassezia présentent {malas_morpho} :
++ Un bourgeonnement unipolaire
++ Un bourgeonnement répétitif
++ Un aspect en bouteille ou en cacahuète
+- Un bourgeonnement multipolaire :: unipolaire
++ Une collerette au site de bourgeonnement
+! Bourgeonnement unipolaire à base large : signature du genre. #6
+? Le genre Malassezia comprend, selon le cours :
+- 2 espèces :: 13 espèces
++ 13 espèces
++ M. furfur
++ M. globosa
+- M. canis :: Microsporum canis est un dermatophyte
+! M. pachydermatis est surtout trouvée chez l'animal. #5
+? Les facteurs favorisant les malassezioses sont :
++ La chaleur et l'humidité
++ La peau séborrhéique
++ La corticothérapie
++ Les vêtements synthétiques occlusifs
+- Le climat froid et sec :: climat chaud et humide
+! Penser aussi au sport, au hammam, aux cosmétiques gras et à la grossesse. #10
+? Le pityriasis versicolor {malas_pv} :
++ Est une épidermomycose bénigne
++ Est récidivant
+- Est très contagieux :: considéré comme non contagieux
++ Touche surtout l'adulte jeune
+- Touche électivement paumes et plantes :: elles sont toujours épargnées
+! Tronc, épaules, cou : zones riches en sébum. #11
+? Les lésions du pityriasis versicolor :
++ Sont des macules bien délimitées
++ Peuvent être achromiantes
++ Présentent un signe du copeau
+- Sont habituellement très prurigineuses :: non prurigineuses selon le cours
+- Laissent des cicatrices atrophiques :: non
+! Formes typiques (beige à brun) et achromiantes. #12
+? Le signe du copeau {malas_copeau} :
++ Correspond au détachement d'un lambeau épidermique
++ S'obtient par grattage ou frottement appuyé
+- S'accompagne d'un saignement :: sans hémorragie
++ Oriente vers le pityriasis versicolor
+- Est caractéristique de la candidose :: non
+! Détachement en un seul bloc, sans hémorragie. #24
+? La dermatite séborrhéique :
++ Est une dermatose chronique érythémato-squameuse
++ Touche les zones riches en glandes sébacées
++ Atteint les sillons nasogéniens
+- Prédomine chez la femme adulte :: plutôt chez l'homme
++ Donne la « croûte de lait » chez le nourrisson
+! Visage, cuir chevelu, tronc. #15
+? Le pityriasis capitis {malas_capitis} :
++ Est un état pelliculaire du cuir chevelu
++ Est favorisé par le stress et la séborrhée
+- Entraîne une alopécie définitive :: souvent pas de chute de cheveux
++ Est considéré comme une forme de dermatite séborrhéique
+- Est une teigne :: les teignes sont dues aux dermatophytes
+! Peu prurigineux. #19
+? La folliculite à Malassezia (pityrosporique) {malas_folli} :
++ Donne des papules et pustules folliculaires
++ Siège au dos et aux épaules
+- Siège surtout aux plis inguinaux :: dos et épaules
++ S'accompagne d'une inflammation périfolliculaire
+- Relève toujours d'un simple traitement antiseptique :: antifongique, souvent systémique
+! Les formes folliculaires relèvent d'un antifongique systémique. #20
+? Les malassezioses systémiques :
++ Touchent les prématurés
++ Sont liées aux perfusions de lipides
++ Sont liées aux cathéters
+- Touchent surtout l'adulte sain :: immunodéprimés, prématurés
++ Peuvent atteindre les poumons et le cœur
+! Lipides + cathéter + immunodépression. #21
+? À la lumière de Wood, le pityriasis versicolor montre une fluorescence {malas_wood} :
+- Rouge corail :: érythrasma
++ Jaune verdâtre
+- Bleue :: non
+- Absente dans tous les cas :: positive
+- Verte brillante des cheveux :: teigne microsporique
+! Fluorescence des lésions, simple orientation. #22
+? Les prélèvements dans le pityriasis versicolor se font par :
++ Grattage superficiel au vaccinostyle
++ Scotch-test cutané
+- Ponction lombaire :: hors sujet
+- Hémoculture systématique :: réservée aux formes systémiques
+- Arrachage de cheveux :: teignes
+! Le scotch-test est simple, rapide et rentable. #22
+? L'examen direct du pityriasis versicolor montre {malas_micro} :
++ Des levures en grappes
++ De courts pseudofilaments
+- Des filaments septés à 45° :: Aspergillus
+- Des corps en cigare :: Sporothrix
++ Un aspect suffisant pour le diagnostic
+! L'examen direct est déterminant, la culture n'est pas indispensable. #25
+? La culture des Malassezia :
++ Nécessite un apport de lipides
++ Se fait sur milieu de Dixon
++ Se fait sur Sabouraud additionné d'huile d'olive
+- Est obligatoire pour le diagnostic du pityriasis versicolor :: non indispensable en routine
++ S'incube à 32–37 °C
+! La lipodépendance explique l'ajout d'huile d'olive. #27
+? Les colonies de Malassezia sont {malas_cult} :
++ Bombées
++ Jaunâtres et ternes
+- Rouge corail :: Rhodotorula
+- Noires et poudreuses :: Aspergillus niger
+- Muqueuses et coulantes :: Cryptococcus
+! Au microscope : bourgeonnement unipolaire avec collerette. #28
+? Le traitement du pityriasis versicolor peu étendu :
++ Est local
++ Peut utiliser le kétoconazole gel moussant à 2 %
++ Est renouvelé une semaine après la première application
+- Repose sur l'amphotéricine B intraveineuse :: réservée aux formes systémiques
+- Vise à éradiquer Malassezia de la peau :: vise à rétablir l'équilibre de la flore
+! Traitement préventif possible avant l'été. #30
+? Concernant les formes étendues ou systémiques des malassezioses :
++ Le fluconazole peut être utilisé dans les formes étendues
++ L'arrêt des perfusions lipidiques est nécessaire dans les formes systémiques
++ Le retrait du cathéter fait partie du traitement
++ L'amphotéricine B est utilisée dans les formes systémiques
+- La griséofulvine est le traitement de choix :: inactive sur les levures
+! Supprimer la source lipidique + cathéter + antifongique. #29
+? Trichosporon :
++ Est l'agent de la piedra blanche
++ Peut donner des septicémies chez l'immunodéprimé
+- Donne des colonies rouge corail :: Rhodotorula
++ Est présent dans l'environnement et sur la peau
+- Est un dermatophyte :: levure
+! La piedra blanche forme des nodules clairs autour du poil. #33
+? Quelle(s) association(s) est (sont) exacte(s) ?
++ Rhodotorula – colonies roses à rouge corail
++ Saccharomyces – origine alimentaire ou médicamenteuse
++ Geotrichum – produits laitiers
+- Rhodotorula – pathogénicité majeure chez le sujet sain :: pathogénicité discutée
++ Rhodotorula – milieu aquatique
+! Levures opportunistes, surtout chez le grand immunodéprimé. #33
+@ Quel est ce diagnostic ? {f:malas_achro}
+= **Pityriasis versicolor**, forme **achromiante**.
+@ Quel est ce signe, et de quelle maladie ? {f:malas_copeau}
+= Le **signe du copeau** : pityriasis versicolor (lambeau sans saignement).
+@ Scotch-test cutané : qu'observe-t-on dans les cercles rouges ? {f:malas_micro}
+= Des **levures en grappes** de *Malassezia*, avec de courts pseudofilaments.
+@ Quel type de bourgeonnement est caractéristique de Malassezia ? {b:malas_morpho}
+= **Unipolaire**, répétitif, à base large : aspect en **cacahuète** ou bouteille, avec collerette.
+@ Couleur de la fluorescence à la lumière de Wood ? {b:malas_wood}
+= **Jaune verdâtre**
+@ Pourquoi ajouter de l'huile d'olive au milieu de Sabouraud ? {b:malas_cult}
+= *Malassezia* est **lipophile**. Autre milieu : **Dixon**.
+@ Plaques squameuses grasses du visage : diagnostic ? {f:malas_seb}
+= **Dermatite séborrhéique** (sourcils, sillons nasogéniens, région rétro-auriculaire).
+@ Quel est cet état du cuir chevelu ? {f:malas_capitis}
+= Le **pityriasis capitis** : pellicules, sans alopécie le plus souvent.
+@ Papulo-pustules folliculaires du dos : diagnostic et traitement ? {f:malas_folli}
+= **Folliculite à *Malassezia*** : antifongique **systémique**.
+@ Zones toujours épargnées par le pityriasis versicolor ? {b:malas_pv}
+= Les **paumes** et les **plantes**.
+@ Quel terrain pour une malasseziose systémique ?
+= Prématuré ou immunodéprimé + **cathéter** + **nutrition lipidique** parentérale.
+@ Conduite thérapeutique du pityriasis versicolor ? {b:malas_algo}
+= Peu étendu : **local** (kétoconazole, à répéter à 1 semaine).
+Étendu, folliculaire ou récidive : **systémique**.
+@ Levure à colonies rouge corail ?
+= ***Rhodotorula***
+@ Agent de la piedra blanche ?
+= ***Trichosporon***

@@ -1,0 +1,168 @@
+? Concernant la définition et l'agent de l'amœbose :
++ L'amœbose est l'état dans lequel l'organisme héberge Entamœba histolytica, avec ou sans manifestations cliniques
++ Entamœba histolytica est la seule amibe intestinale pathogène pour l'homme
+- Entamœba coli est responsable d'abcès du foie :: E. coli est une amibe commensale non pathogène
+- Entamœba dispar est morphologiquement différente d'E. histolytica :: elles sont morphologiquement indistinguables
++ Le parasite peut diffuser dans les tissus, en particulier le foie
+! La définition inclut le portage asymptomatique. E. dispar (Brumpt, 1925) est identique à E. histolytica au microscope mais n'envahit pas les tissus. #1
+? Parmi les amibes suivantes, laquelle (lesquelles) est (sont) des amibes libres pouvant parasiter l'homme ?
++ Acanthamœba
++ Naegleria
+- Endolimax nanus :: amibe intestinale commensale
+- Pseudolimax bütschlii :: amibe intestinale commensale
+- Entamœba gingivalis :: amibe parasite de la cavité buccale
+! Les deux genres d'amibes libres les plus souvent impliqués sont Acanthamœba et Naegleria. #1
+? Le trophozoïte d'Entamœba histolytica histolytica {amib_troph} :
++ Est hématophage
++ Mesure de 20 à 40 µm
+- Possède des mitochondries bien développées :: le trophozoïte est dépourvu de mitochondries
++ Émet un seul pseudopode à la fois, effilé
+- S'enkyste dans les tissus :: l'enkystement n'a lieu que dans la lumière colique à partir de la forme minuta
+! Forme hématophage, pathogène, tissulaire. Elle ne donne jamais directement de kystes. #2
+? Le noyau d'Entamœba histolytica est caractérisé par :
++ Un caryosome fin et central
+- Un caryosome épais et excentré :: caractère d'E. coli
++ Une chromatine périphérique en grains réguliers disposés en couronne
+- L'absence de chromatine périphérique :: caractère d'Endolimax nanus
++ Un intérêt taxinomique majeur
+! La structure nucléaire, bien vue à l'hématoxyline, est le critère clé pour distinguer E. histolytica d'E. coli. #2
+? Le kyste mûr d'Entamœba histolytica {amib_kyste} :
++ Est sphérique
++ Possède 4 noyaux
+- Possède 8 noyaux :: 8 noyaux = kyste d'E. coli
++ Peut contenir des corps chromatoïdes épais à bouts arrondis
+- Mesure 40 à 60 µm :: il mesure environ 10 à 16 µm
+! 4 noyaux + corps chromatoïdes à bouts arrondis = E. histolytica ; 8 noyaux + corps fins en aiguille = E. coli. #2
+? Un kyste sphérique de 20 µm, à 8 noyaux et à chromidium fin en forme d'aiguille, évoque :
+- Entamœba histolytica :: 4 noyaux
++ Entamœba coli
+- Endolimax nanus :: 4 noyaux, kyste ovoïde de 6 à 10 µm
+- Pseudolimax bütschlii :: 1 noyau et une vacuole iodophile
+- Dientamœba fragilis :: pas de kyste
+! E. coli : kyste de 15 à 25 µm, 8 noyaux, chromidium fin en aiguille. #3
+? Parmi les propositions suivantes concernant les autres amibes et protozoaires intestinaux, laquelle (lesquelles) est (sont) juste(s) ?
++ Le kyste de Pseudolimax bütschlii contient une vacuole iodophile
++ Le kyste de Pseudolimax bütschlii possède un seul noyau
+- Dientamœba fragilis possède des kystes à 4 noyaux :: aucun kyste n'est décrit
++ Dientamœba fragilis appartient au phylum des Mastigophora
+- Endolimax nanus possède une chromatine périphérique épaisse :: elle est absente
+! Le tableau comparatif des rhizopodes est un grand classique de QCM. #3
+? La contamination par Entamœba histolytica se fait par :
++ Ingestion de kystes présents dans l'eau
++ Ingestion de légumes crus souillés
++ Les mains sales
+- Piqûre d'un arthropode hématophage :: aucun vecteur biologique
++ Transport mécanique des kystes par les mouches
+! C'est une maladie du péril fécal. La mouche transporte passivement les kystes (pattes, trompe). #5
+? Concernant le cycle non pathogène de l'amibe dysentérique :
++ Le dékystement a lieu dans le tube digestif
++ Le métakyste comporte 8 noyaux
++ Un kyste mûr donne naissance à 8 petites amibes
+- Les formes minuta sont hématophages :: seule la forme histolytica est hématophage
+- Les kystes sont des formes très mobiles :: ils sont immobiles, éliminés passivement par le transit
+! Kyste (4 noyaux) → métakyste (8 noyaux) → 8 trophozoïtes minuta → enkystement dans la lumière colique. #5
+? Le cycle pathogène :
++ Suppose la pénétration de quelques amibes dans la paroi intestinale
++ Dépend de facteurs liés à l'hôte et au parasite
+- Comporte une multiplication sexuée dans la paroi colique :: division uniquement par bipartition
++ Peut aboutir à un essaimage vers d'autres organes
+- Nécessite un hôte intermédiaire :: l'homme est pratiquement le seul réservoir
+! Le mécanisme de transformation minuta → histolytica est mal connu. #5
+? Dans la dysenterie amibienne typique, on observe :
++ Des selles afécales glairo-sanglantes (« crachat rectal »)
++ Des épreintes
++ Un ténesme
+- Une fièvre à 40 °C constante :: le malade est apyrétique dans la forme typique
+- Une déshydratation profonde dès le début :: l'état général est longtemps conservé
+! Syndrome dysentérique + apyrexie + état général conservé : c'est ce qui oriente vers l'amibiase plutôt que vers une dysenterie bacillaire. #6
+? L'amœbose colique maligne :
++ Est une toxi-infection grave
++ Peut toucher la femme enceinte et l'accouchée
++ Peut se compliquer de perforation intestinale et de péritonite
+- S'accompagne d'un foie toujours normal à la palpation :: le foie est augmenté de volume et douloureux
+- Guérit spontanément dans la plupart des cas :: évolution fréquente vers le choc
+! Anus béant, selles quasi permanentes, sub-ictère, oligurie : pronostic vital engagé. #6
+? L'amœbome est :
+- Un abcès du foie :: c'est une lésion colique
++ Une tumeur inflammatoire du côlon
++ Une forme très rare
+- Riche en amibes, faciles à voir à l'histologie :: les amibes y sont rares
++ Diagnostiqué par l'histologie
+! Granulome lymphoplasmocytaire entouré d'une coque fibreuse, à distinguer d'un cancer colique. #6
+? Un homme de retour de zone d'endémie présente une douleur de l'hypochondre droit irradiant à l'épaule, une fièvre à 39,5 °C en plateau et un foie douloureux à l'ébranlement. Dans l'hypothèse d'une amœbose hépatique :
++ Un épisode dysentérique peut manquer dans les antécédents
++ L'échographie hépatique est utile
++ La sérologie spécifique est généralement positive
+- L'examen parasitologique des selles est toujours positif :: il est souvent négatif à ce stade
+- L'ictère est constant :: il n'y a habituellement pas d'ictère
+! Triade : douleur, fièvre, hépatomégalie douloureuse. La sérologie (HAI, IFI) confirme. #8
+? L'amœbose pulmonaire :
++ Est presque toujours secondaire à une amœbose hépatique
++ Siège surtout à la base droite
+- Résulte habituellement de l'inhalation de kystes :: diffusion à travers le diaphragme
++ Associe point de côté, toux et fièvre
+- Siège préférentiellement au sommet gauche :: base droite
+! La diffusion transdiaphragmatique depuis le foie explique la topographie. #7
+? Les conditions de l'examen parasitologique des selles dans l'amœbose sont :
++ Arrêt des médicaments 3 à 4 jours avant
++ Régime pauvre en résidus la veille
++ Répétition de l'examen (3 examens espacés)
+- Administration d'un produit de contraste avant l'examen :: à éviter
++ Fixation immédiate (MIF, formol) si l'examen est différé
+! Les formes végétatives sont fragiles : examen rapide, ou fixation. #7
+? Concernant la recherche au laboratoire d'Entamœba histolytica :
++ Les formes hématophages signent l'amœbose intestinale aiguë
++ Les kystes se cherchent dans les selles dures et les selles molles
++ Les techniques de concentration sont utiles pour les kystes
+- Les formes végétatives se cherchent dans les selles moulées dures :: elles se cherchent dans les selles diarrhéiques et molles
++ La recherche de copro-antigènes d'E. histolytica peut se faire par ELISA
+! Les techniques les plus rentables pour les kystes : Bailenger, Ritchie modifiée (type Telemann-Rivas). #8
+? La sérologie de l'amœbose :
++ Est positive dans l'amœbose hépatique
+- Est fortement positive dans toute amœbose intestinale typique :: elle est négative ou faiblement positive
++ Peut être réalisée par hémagglutination indirecte ou immunofluorescence indirecte
++ Doit être répétée 7 jours plus tard si elle est négative en cas de suspicion d'atteinte tissulaire
+- Remplace l'examen des selles dans la forme intestinale aiguë :: la recherche des formes hématophages reste capitale
+! Sérologie = amœbose tissulaire. Selles = amœbose intestinale. #8
+? Parmi les médicaments suivants, lequel (lesquels) est (sont) des amœbicides tissulaires ?
++ Métronidazole
++ Tinidazole
++ Secnidazole
+- Tiliquinol :: amœbicide de contact
+- Sulfate de paromomycine :: amœbicide de contact
+! Tissulaires = 5-nitro-imidazolés. Contact = tiliquinol, paromomycine. #9
+? Concernant le traitement de l'amœbose :
++ L'amœbicide de contact agit sur les formes minuta et les kystes de la lumière colique
++ Dans l'amœbose intestinale aiguë, on associe un amœbicide tissulaire et un amœbicide de contact
+- Le métronidazole seul stérilise la lumière colique :: il faut un amœbicide de contact pour éviter la rechute
++ Le tiliquinol peut induire une neuropathie périphérique avec atteinte du nerf optique
++ Le dépistage et le traitement des porteurs sains font partie de la prophylaxie collective
+! Règle d'or : tissulaire PUIS (ou avec) contact, pour éliminer les kystes et éviter les rechutes. #9
+@ Quelle forme d'Entamœba histolytica vois-tu, et quel détail la rend pathogène ? {f:amib_troph}
+= **Trophozoïte** (forme végétative). La forme *histolytica* (20–40 µm) contient des **hématies phagocytées** : elle est hématophage et tissulaire.
+@ Kyste d'E. histolytica : combien de noyaux, quelle taille, quel détail ? {b:amib_kyste}
+= **4 noyaux** · 10–16 µm · **corps chromatoïdes épais à bouts arrondis**
+@ E. histolytica ou E. coli ? Donne 3 différences. {b:amib_coli}
+= **E. histolytica** : caryosome fin central, chromatine régulière, kyste à **4** noyaux.
+**E. coli** : caryosome épais excentré, chromatine irrégulière, kyste à **8** noyaux (chromidium en aiguille).
+@ Quelle est la forme infestante de l'amibiase, et la voie de contamination ?
+= Le **kyste mûr à 4 noyaux**, par **voie orale** (eau, crudités, mains sales, mouches).
+@ Combien de petites amibes sortent d'un kyste mûr ?
+= **8**. Kyste à 4 noyaux → métakyste à 8 noyaux → 8 amibes *minuta*.
+@ Les 3 éléments du syndrome dysentérique amibien ?
+= **Selles afécales glairo-sanglantes** (« crachat rectal ») + **épreintes** + **ténesme**. Et le malade est **apyrétique**.
+@ Quelles lésions coliques voit-on à l'endoscopie ?
+= Ulcérations **en coup d'ongle** et abcès **en bouton de chemise**.
+@ Triade de l'amœbose hépatique ?
+= **Douleur** de l'hypochondre droit irradiant à l'épaule + **fièvre** en plateau 39–40 °C + **hépatomégalie** douloureuse à l'ébranlement. Pas d'ictère.
+@ Amœbose intestinale ou hépatique : quel examen pour confirmer chacune ?
+= **Intestinale** → selles fraîches : formes hématophages (± copro-Ag).
+**Hépatique** → **sérologie** (HAI, IFI) + échographie. Les selles sont souvent négatives.
+@ Quelle amibe possède un kyste à 1 noyau avec vacuole iodophile ? {b:amib_table}
+= ***Pseudolimax bütschlii*** (Iodamœba).
+@ Amœbicides tissulaires : quelle famille, quelles molécules ?
+= **5-nitro-imidazolés** : métronidazole, tinidazole, secnidazole, ornidazole. Actifs sur les formes hématophages.
+@ Amœbicides de contact : lesquels, et quel effet indésirable retenir ?
+= **Tiliquinol** (neuropathie périphérique, **nerf optique**) et paromomycine. Actifs sur les formes *minuta* et les kystes.
+@ Pourquoi donner un amœbicide de contact après le métronidazole ?
+= Pour éliminer les formes *minuta* et les **kystes** de la lumière colique, donc éviter **rechute** et portage.

@@ -1,0 +1,22 @@
+[{"name":"Parasitologie","groups":[
+ {"name":"Protozooses","courses":[
+  {"id":"amibiase","title":"Amibiase","sub":"Entamœba histolytica","thumb":"amib_troph"},
+  {"id":"leishmanies","title":"Leishmanioses","sub":"Leishmania et phlébotomes","thumb":"leish_amast"},
+  {"id":"paludisme","title":"Paludisme","sub":"Plasmodium et anophèles","thumb":"palu_vivax"},
+  {"id":"toxoplasme","title":"Toxoplasmose","sub":"Toxoplasma gondii","thumb":"toxo_kyste"}]},
+ {"name":"Helminthoses","courses":[
+  {"id":"cestodes","title":"Cestodoses larvaires","sub":"Hydatidose, cysticercose, sparganose","thumb":"kh_histo"},
+  {"id":"bilharziose","title":"Bilharzioses","sub":"Schistosoma","thumb":"bilh_haem"},
+  {"id":"nematodes-peros","title":"Nématodes, voie orale","sub":"Ascaris, oxyure, trichocéphale, trichine","thumb":"tricho_oeuf"},
+  {"id":"nematodes-transcutanes","title":"Nématodes, voie transcutanée","sub":"Ankylostomes et anguillule","thumb":"ank_oeuf"}]}]},
+{"name":"Mycologie","groups":[
+ {"name":"Levuroses","courses":[
+  {"id":"candida","title":"Candidoses","sub":"Candida","thumb":"cand_chlam"},
+  {"id":"malassezia","title":"Malassezioses","sub":"Malassezia","thumb":"malas_micro"},
+  {"id":"cryptocoque","title":"Cryptococcose","sub":"Cryptococcus neoformans","thumb":"cryp_encre"}]},
+ {"name":"Champignons filamenteux","courses":[
+  {"id":"dermatophytes","title":"Dermatophyties","sub":"Trichophyton, Microsporum, Epidermophyton","thumb":"derm_canis"},
+  {"id":"aspergillus","title":"Aspergilloses","sub":"Aspergillus","thumb":"asp_fumi"}]},
+ {"name":"Mycoses sous-cutanées","courses":[
+  {"id":"sporotrichose","title":"Sporotrichose","sub":"Sporothrix schenckii","thumb":"sporo_myc"},
+  {"id":"mycetomes","title":"Mycétomes","sub":"Champignons et actinomycètes","thumb":"myc_grain","fiche":true}]}]}]

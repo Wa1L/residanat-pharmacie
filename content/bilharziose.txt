@@ -1,0 +1,172 @@
+? Concernant les schistosomes :
++ Ce sont des trématodes
++ Ils sont à sexes séparés
++ Ils vivent dans le système circulatoire
+- Ils sont hermaphrodites :: exception parmi les trématodes : sexes séparés
+- Ce sont des némathelminthes :: plathelminthes
+! Les schistosomes sont les seuls trématodes humains à sexes séparés. #1
+? Schistosoma haematobium {bilh_haem} :
++ Est l'agent de la bilharziose uro-génitale
++ Élimine ses œufs dans les urines
++ A pour hôte intermédiaire le bulin
+- A pour hôte intermédiaire Biomphalaria :: hôte de S. mansoni
++ Est présent au Maghreb
+! Haematobium – hématurie – bulin – éperon terminal. #1
+? Schistosoma mansoni {bilh_mans} :
++ Est l'agent de la bilharziose intestinale
++ A un œuf à éperon latéral
++ A pour hôte intermédiaire la planorbe (Biomphalaria)
+- A un œuf à éperon terminal :: S. haematobium
++ Est présent en Afrique et en Amérique tropicale
+! Mansoni – selles – planorbe – éperon latéral. #1
+? Quelle(s) association(s) espèce – hôte intermédiaire est (sont) exacte(s) ?
++ S. japonicum – Oncomelania
++ S. mekongi – Neotricula
++ S. intercalatum – Bulinus
+- S. haematobium – Oncomelania :: Bulinus, Physopsis
+- S. mansoni – Bulinus :: Biomphalaria
+! La spécificité du mollusque explique la répartition géographique. #1
+? Le ver mâle {bilh_couple} :
++ Porte le canal gynécophore
++ Est plus large que la femelle
++ Mesure environ 10 à 15 mm
+- Est filiforme et plus long que la femelle :: c'est la femelle
++ Possède deux ventouses
+! La femelle, filiforme, est logée dans le canal gynécophore. #2
+? L'œuf de Schistosoma haematobium :
++ Est ovalaire
++ Porte un éperon terminal
+- Est Ziehl positif :: Ziehl négatif
++ Est éliminé embryonné
+- Mesure 50 à 70 µm :: il mesure 112 à 170 µm de long
+! C'est l'espèce Ziehl négative ; S. mansoni et les autres sont Ziehl positifs selon le cours. #2
+? L'œuf de Schistosoma japonicum {bilh_japo} :
++ Est plus petit et plus arrondi que ceux de S. mansoni et S. haematobium
++ Porte un éperon latéral rudimentaire
+- Porte un long éperon terminal :: S. intercalatum, S. haematobium
++ Est éliminé dans les selles
++ Est pondu en très grand nombre
+! 70–80 µm ; 500 à 3 500 œufs par jour d'après le tableau du cours. #3
+? La forme infestante pour l'homme est :
+- Le miracidium :: infestant pour le mollusque
+- Le sporocyste :: stade dans le mollusque
++ La furcocercaire
+- L'œuf embryonné :: éclot dans l'eau
+- La métacercaire :: stade absent chez les schistosomes
+! Furcocercaire = cercaire à queue fourchue, pénétration transcutanée active. #3
+? Concernant le cycle des schistosomes {bilh_cycle} :
++ L'œuf éclot dans l'eau douce
++ Le miracidium pénètre dans un mollusque
++ Les sporocystes fils produisent des furcocercaires
+- La contamination se fait par ingestion de mollusques :: voie transcutanée
++ Les larves passent par le cœur droit et les poumons
+! Œuf → miracidium → sporocystes → furcocercaire → peau → cœur → poumon → veine porte. #3
+? La contamination par les schistosomes :
++ Est transcutanée
++ Est favorisée par les bains en eau douce
+- Est favorisée par les bains de mer :: eau douce uniquement
++ Est favorisée par la construction de barrages
+- Est liée à la consommation de poisson cru :: anisakiase, bothriocéphalose
+! L'homme a un rôle majeur dans l'extension des foyers. #2
+? Quel(s) est (sont) l'(les) habitat(s) des vers adultes ?
++ S. mansoni : veine mésentérique inférieure
++ S. japonicum : veine mésentérique supérieure
++ S. haematobium : plexus veineux uro-génital
+- S. haematobium : lumière vésicale :: les vers sont dans les veines
+- S. mansoni : canaux biliaires :: habitat des douves
+! Le tableau récapitulatif du cours précise l'habitat de chaque espèce. #5
+? La ponte commence environ :
+- 3 jours après l'infestation :: trop précoce
+- 10 jours après l'infestation :: phase d'invasion
++ 60 jours après l'infestation
+- 1 an après l'infestation :: trop tardif
+- Dès la pénétration cutanée :: il s'agit de larves
+! Aucun œuf avant ce délai : le diagnostic est alors indirect. #3
+? La phase de pénétration cutanée :
++ Est due aux cercaires
++ Peut donner une « dermatite des nageurs »
++ Disparaît en 1 à 2 jours
+- Est marquée par une hématurie :: phase d'état
+- Est due aux œufs :: cercaires
+! Lésions surtout aux parties immergées. #3
+? La phase d'invasion peut associer :
++ Une urticaire
++ Des myalgies
++ Une toux et une dyspnée
++ Une hyperéosinophilie
+- La présence d'œufs dans les urines :: absents à ce stade
+! Phase toxémique, réaction immuno-allergique. #3
+? Un jeune homme, baigné en eau douce au Sahel il y a 6 mois, présente une hématurie terminale. Quel(s) examen(s) demander en priorité ?
++ La recherche d'œufs dans les urines
++ Une échographie vésico-rénale
+- Un frottis sanguin à la recherche de microfilaires :: hors sujet
+- Une ponction de moelle :: leishmaniose viscérale
+- Un scotch-test anal :: oxyurose
+! Hématurie + bain en eau douce = bilharziose uro-génitale jusqu'à preuve du contraire. #3
+? Les complications de la bilharziose uro-génitale sont :
++ Sténose et dilatation urétérales
++ Urétéro-hydronéphrose
++ Cancer de la vessie
++ Atteintes génitales
+- Cancer du col utérin :: le cours précise l'absence d'évolution vers la cancérisation
+! L'échographie dépiste l'urétéro-hydronéphrose. #4
+? À la phase d'invasion, le diagnostic repose sur :
++ L'hyperéosinophilie
++ La sérologie
++ La réaction de Vogel et Minning
+- La recherche d'œufs dans les selles :: absents avant 2 mois environ
+- La biopsie de vessie :: phase d'état
+! Vogel–Minning = cercaires ; Oliver-Gonzales = œufs. #4
+? À la phase d'état, le diagnostic peut reposer sur :
++ L'examen des urines de 24 heures
++ L'examen des selles après concentration
++ La biopsie rectale
++ L'étude de la vitalité des œufs
+- La recherche de miracidiums dans le sang :: absents du sang
+! Vitalité et numération des œufs guident le suivi. #4
+? La coloration de Ziehl-Neelsen des œufs de schistosomes :
++ Est négative pour S. haematobium
++ Est positive pour S. mansoni
+- Est positive pour S. haematobium :: négative
++ Colore en rouge les œufs positifs
++ Aide au diagnostic d'espèce
+! Très utile quand l'éperon est mal visible sur une biopsie. #4
+? Concernant le traitement et la prophylaxie :
++ Le praziquantel est le médicament de choix
++ La dose est de 40 mg/kg en une prise
+- Le métronidazole est le traitement de référence :: protozoaires et anaérobies
++ La lutte contre le mollusque fait partie de la prophylaxie
++ Il faut éviter les bains en eau douce en zone à risque
+! Praziquantel (Biltricide®), comprimés de 600 mg. #4
+@ Quelle espèce ? Regarde l'éperon. {f:bilh_haem}
+= ***S. haematobium*** : éperon **terminal**, **urines**, Ziehl **négatif**.
+@ Quelle espèce ? Regarde l'éperon. {f:bilh_mans}
+= ***S. mansoni*** : éperon **latéral**, **selles**, Ziehl **positif**.
+@ Œuf petit, arrondi, éperon à peine visible : quelle espèce ? {f:bilh_japo}
+= ***S. japonicum*** (70–80 µm) ; *S. mekongi* est encore plus petit.
+@ Que montre cette image, et où vivent ces vers ? {f:bilh_couple}
+= Un **couple de schistosomes** : la femelle filiforme dans le **canal gynécophore** du mâle. Ils vivent dans les **veines**.
+@ Hôte intermédiaire de S. haematobium ? {b:bilh_bulinus}
+= Le **bulin** (*Bulinus*, *Physopsis*).
+@ Hôte intermédiaire de S. mansoni ? {b:bilh_biom}
+= La **planorbe** (***Biomphalaria***).
+@ Hôte intermédiaire de S. japonicum ? De S. mekongi ?
+= *Japonicum* → ***Oncomelania***.
+*Mekongi* → ***Neotricula***.
+@ Quelle est cette larve et comment infeste-t-elle ? {f:bilh_cerc}
+= La **furcocercaire** (queue **fourchue**) : pénétration **transcutanée** active en eau douce.
+@ Place dans l'ordre : sporocyste, œuf, furcocercaire, miracidium. {b:bilh_cycle}
+= Œuf → **miracidium** → **sporocyste** (mollusque) → **furcocercaire** → homme.
+@ Éruption prurigineuse après un bain en eau douce : diagnostic ?
+= La **dermatite des nageurs**, due à la pénétration des cercaires.
+@ Signe majeur et cancer à craindre dans la bilharziose uro-génitale ?
+= **Hématurie** ; **cancer de la vessie**.
+@ Vogel–Minning ou Oliver-Gonzales : quel antigène ?
+= **Vogel–Minning** : **cercaires** (invasion).
+**Oliver-Gonzales** : **œufs** (état).
+@ Traitement de toutes les bilharzioses ?
+= **Praziquantel** (Biltricide®) **40 mg/kg** en prise unique.
+@ Tableau à maîtriser : localisation, éperon, hôte pour chaque espèce. {b:bilh_table}
+= *Haematobium* : uro-génital, terminal, bulin.
+*Mansoni* : mésentérique inf., latéral, planorbe.
+*Japonicum* : mésentérique sup., latéral minime, *Oncomelania*.

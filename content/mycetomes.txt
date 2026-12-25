@@ -1,0 +1,166 @@
+? Les mycétomes sont :
++ Des infections chroniques sous-cutanées
++ Caractérisés par la production de grains
++ Dus à des champignons ou à des actinomycètes
+- Dus uniquement à des champignons :: aussi des actinomycètes (bactéries)
++ D'origine exogène
+! Le grain est la forme in vivo de l'agent causal.
+? Le grain d'un mycétome :
++ Est un amas de filaments de l'agent pathogène
++ Est la clé du diagnostic
+- Est un calcul calcaire :: agrégat de filaments, parfois avec ciment
++ Peut être émis par les fistules
+- Est toujours noir :: noir, blanc, jaune ou rouge
+! Couleur, taille et consistance orientent vers l'agent.
+? Les mycétomes à grains noirs :
++ Sont toujours fongiques
+- Sont toujours actinomycosiques :: toujours fongiques
++ Peuvent être dus à Madurella mycetomatis
++ Peuvent être dus à Leptosphaeria senegalensis
+- Sont dus à Actinomadura pelletieri :: grains rouges
+! NOIR = champignon.
+? Les mycétomes à grains rouges :
++ Sont actinomycosiques
++ Sont dus à Actinomadura pelletieri
+- Sont dus à Madurella mycetomatis :: grains noirs
+- Sont dus à Trichophyton rubrum :: dermatophyte
+- Sont fongiques :: toujours bactériens
+! ROUGE = A. pelletieri.
+? Les mycétomes à grains blancs :
++ Peuvent être fongiques
++ Peuvent être actinomycosiques
+- Sont toujours fongiques :: aussi Nocardia, A. madurae
++ Peuvent être dus à Nocardia brasiliensis
++ Peuvent être dus à Fusarium
+! BLANC = ambigu : le microscope tranche.
+? Quelle(s) association(s) agent – couleur du grain est (sont) exacte(s) ?
++ Streptomyces somaliensis – jaune
++ Actinomadura madurae – blanc à rosé
++ Madurella grisea – noir
+- Nocardia brasiliensis – noir :: blanc
+- Actinomadura pelletieri – jaune :: rouge
+! Les grains de S. somaliensis sont en plus très durs.
+? À l'examen microscopique d'un grain :
++ Des filaments de 3 à 5 µm évoquent un champignon
++ Des filaments < 1 µm évoquent un actinomycète
+- Des filaments < 1 µm évoquent Madurella :: champignon : filaments larges
++ Des vésicules peuvent être vues dans les grains fongiques
+- Le diamètre des filaments n'a aucun intérêt :: critère essentiel
+! Diamètre du filament : fongique (large) ou bactérien (fin).
+? Les zones d'endémie des mycétomes sont :
++ Les régions tropicales sèches
++ La bande sahélienne
++ Le Mexique
++ L'Inde
+- Les régions polaires :: zones chaudes et arides
+! De part et d'autre du 15ᵉ parallèle Nord.
+? Le mode de contamination des mycétomes est :
++ Une inoculation traumatique
++ Souvent une piqûre d'épine
+- Une inhalation de spores, voie principale :: inoculation cutanée
+- Une ingestion de viande crue :: trichinellose
+- Une piqûre de phlébotome :: leishmanioses
+! Traumatisme souvent minime et oublié.
+? Le sujet type atteint de mycétome est :
++ Un homme adulte
++ D'origine rurale
++ Marchant pieds nus
+- Un nourrisson citadin :: adulte rural
+- Un greffé hospitalisé :: évoque une aspergillose invasive
+! Agriculteurs et bergers des zones à épineux.
+? La localisation la plus fréquente des mycétomes est {myc_pied} :
+- La main :: 2ᵉ localisation
++ Le pied
+- Le cuir chevelu :: rare
+- Le poumon :: exceptionnel
+- Le cerveau :: exceptionnel
+! Environ 70 % des cas : « pied de Madura ».
+? Les signes cliniques évocateurs d'un mycétome sont :
++ Une tuméfaction chronique
++ Des fistules
++ L'émission de grains
+- Une fièvre tierce :: paludisme
++ Une évolution lente
+! Triade : tuméfaction + fistules + grains.
+? Les complications des mycétomes sont :
++ L'atteinte osseuse
++ La surinfection bactérienne
++ L'extension ganglionnaire, surtout dans les formes actinomycosiques
+- Le choc anaphylactique :: kyste hydatique
++ L'envahissement locorégional
+! L'atteinte osseuse domine le pronostic.
+? L'atteinte osseuse au cours des mycétomes {myc_radio} :
++ S'annonce souvent par des douleurs nocturnes
++ Se recherche par radiographie
++ Associe destruction et reconstruction osseuses
+- Est moins fréquente avec les actinomycètes :: ils sont plus ostéophiles
+- Contre-indique tout traitement médical :: non
+! Les actinomycètes sont plus ostéophiles que les champignons.
+? Le diagnostic biologique d'un mycétome comporte :
++ Le recueil et l'examen direct des grains
++ L'examen anatomopathologique
++ La culture
+- Une goutte épaisse :: paludisme
++ La biologie moléculaire dans des laboratoires spécialisés
+! Chaque étape peut être négative, il faut les combiner.
+? La culture des grains fongiques :
++ Se fait après lavage des grains
++ Se fait sur milieu de Sabouraud avec antibiotiques
+- Se fait en 24 h :: à garder au moins 6 semaines
++ Se fait à 27 °C et à 37 °C
+- Se fait sur milieu NNN :: leishmanies
+! Le lavage au sérum physiologique limite la contamination bactérienne.
+? En anatomopathologie, la lésion élémentaire du mycétome {myc_grain} :
++ Est centrée par un grain
++ Comporte des polynucléaires au contact du grain
++ Comporte une couronne d'histiocytes
+- Est un granulome sans agent visible :: le grain est l'élément clé
+- Est un corps en cigare :: sporotrichose
+! Coloration HE le plus souvent suffisante ; Gram et Grocott en complément.
+? Le traitement des actinomycétomes :
++ Est avant tout médical
++ Peut utiliser le cotrimoxazole
++ Peut utiliser l'amikacine
+- Repose sur les antifongiques azolés :: ce sont des bactéries
+- Est toujours une amputation d'emblée :: antibiothérapie prolongée
+! ACTINOmycétome = ANTIBIOTIQUES.
+? Le traitement des mycétomes fongiques (eumycétomes) :
++ Utilise l'itraconazole
++ Est souvent associé à la chirurgie
+- Repose sur le cotrimoxazole seul :: antibactérien
++ A un risque de récidive élevé
+- Dure habituellement 3 jours :: plusieurs mois
+! EUmycétome = azolé + chirurgie.
+? Un berger sahélien présente depuis 3 ans un pied tuméfié et fistulisé, émettant des grains noirs. Quelle(s) proposition(s) est (sont) exacte(s) ?
++ Il s'agit d'un mycétome fongique
++ Madurella mycetomatis est l'agent le plus probable
++ Une radiographie du pied est indiquée
+- Le cotrimoxazole seul est le traitement de choix :: grain noir = champignon = azolé
++ Les filaments seront larges (3 à 5 µm)
+! Grain noir : étiologie fongique certaine.
+@ Quel est ce diagnostic ? {f:myc_pied}
+= Un **mycétome du pied** (« pied de Madura ») : tuméfaction + fistules + **grains**.
+@ Définition d'un mycétome en une phrase ? {b:myc_grain}
+= Infection chronique où un agent **exogène**, fongique ou **actinomycosique**, produit des **grains**.
+@ Grain noir : champignon ou bactérie ?
+= Toujours **champignon** (*Madurella mycetomatis*, *Leptosphaeria senegalensis*).
+@ Grain rouge : quel agent ?
+= ***Actinomadura pelletieri*** (actinomycète, donc bactérie).
+@ Grain jaune et très dur : quel agent ?
+= ***Streptomyces somaliensis***
+@ Grain blanc : que faire ?
+= **Ambigu**. Mesurer les filaments : **3–5 µm** → champignon ; **< 1 µm** → actinomycète.
+@ Quel est ce genre bactérien à filaments fins ramifiés ? {f:myc_noc}
+= ***Nocardia*** : grains **blancs**, petits, actinomycétome.
+@ Quel examen d'imagerie est systématique dans un mycétome du pied ? {b:myc_radio}
+= La **radiographie** : recherche d'atteinte **osseuse** (destruction + reconstruction).
+@ Actinomycétome ou eumycétome : quel traitement ?
+= **Actinomycétome** : **antibiotiques** (cotrimoxazole ± amikacine).
+**Eumycétome** : **itraconazole** + **chirurgie**.
+@ Où sévissent les mycétomes ?
+= Zones tropicales **sèches**, autour du **15ᵉ parallèle Nord** : Sahel, Inde, Mexique.
+@ Combien de temps garder les cultures de grains ?
+= Au moins **6 semaines**, à 27 et 37 °C.
+@ Mycétome ou sporotrichose ?
+= **Mycétome** : grains + fistules, pied.
+**Sporotrichose** : nodules en chapelet, corps en cigare, membre supérieur.

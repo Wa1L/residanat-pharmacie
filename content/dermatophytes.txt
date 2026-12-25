@@ -1,0 +1,173 @@
+? Les dermatophytes sont :
++ Des champignons filamenteux à mycélium cloisonné
++ Kératinophiles
++ Kératinolytiques
+- Des levures :: champignons filamenteux
+- Des bactéries filamenteuses :: actinomycètes
+! Ils parasitent la peau, les poils et les ongles. #2
+? Les trois genres de dermatophytes sont :
++ Epidermophyton
++ Microsporum
++ Trichophyton
+- Trichosporon :: levure, agent de la piedra blanche
+- Sporothrix :: champignon dimorphique
+! Piège : Trichosporon n'est pas Trichophyton. #2
+? Epidermophyton floccosum {derm_spores} :
++ N'a pas de microconidies
++ A des macroconidies en massue
+- Attaque les cheveux :: jamais les cheveux
++ Est anthropophile
+- A des macroconidies fusiformes verruqueuses :: Microsporum
+! Le cours indique aussi qu'il n'attaque pas les ongles (atteinte rare en pratique). #2
+? Le genre Microsporum {derm_canis} :
++ A des macroconidies fusiformes à paroi verruqueuse
++ Parasite la peau et les cheveux
+- Attaque très souvent les ongles :: rarement
++ Donne des teignes fluorescentes à la lumière de Wood
+- A des macroconidies à paroi lisse en massue :: Epidermophyton
+! M. canis : fuseaux à paroi épaisse et échinulée. #2
+? Parmi les espèces suivantes, laquelle (lesquelles) est (sont) anthropophile(s) {derm_origine} ?
++ Trichophyton rubrum
++ Trichophyton violaceum
++ Epidermophyton floccosum
+- Microsporum canis :: zoophile
+- Microsporum gypseum :: géophile
+! M. canis = chat et chien ; M. gypseum = sol. #3
+? Parmi les espèces suivantes, laquelle (lesquelles) est (sont) zoophile(s) ?
++ Microsporum canis
++ Trichophyton verrucosum
++ Trichophyton erinacei
+- Trichophyton schoenleinii :: anthropophile
+- Trichophyton rubrum :: anthropophile
+! T. verrucosum : bovins ; T. erinacei : hérisson. #3
+? L'épidermophytie circinée {derm_circ} :
++ Était appelée « herpès circiné »
++ A une bordure active vésiculeuse ou squameuse
++ Est souvent prurigineuse
+- Est due au virus herpès :: due aux dermatophytes
++ Peut être due à tous les dermatophytes
+! Évolution centrifuge avec guérison centrale. #3
+? L'intertrigo interdigito-plantaire {derm_pied} :
++ Débute habituellement au dernier espace inter-orteil
++ Est dû le plus souvent à T. rubrum
++ Peut être dû à T. mentagrophytes var. interdigitale
+- Est dû aux espèces zoophiles :: espèces anthropophiles
++ Peut s'étendre aux ongles
+! T. rubrum > 65 % des cas ; T. mentagrophytes var. interdigitale ≈ 30 %. #4
+? L'eczéma marginé de Hébra :
++ Est une dermatophytie des grands plis
++ Siège au niveau inguino-crural
+- Siège au cuir chevelu :: teignes
++ Présente une bordure érythémato-squameuse ou vésiculeuse
+- Est dû à Candida albicans :: dermatophytes anthropophiles
+! Bordure active : à opposer à l'intertrigo candidosique à fond suintant. #4
+? L'onyxis à dermatophytes {derm_onyx} :
++ Atteint surtout les pieds
++ Débute habituellement par le bord libre
++ Est dû surtout à T. rubrum
+- S'accompagne toujours d'un périonyxis :: caractère de l'onyxis candidosique
++ Provoque un épaississement de l'ongle
+! Forme habituelle : disto-latérale. #5
+? Les teignes tondantes microsporiques :
++ Donnent de grandes plaques peu nombreuses
++ Ont des cheveux cassés à quelques millimètres
++ Sont fluorescentes à la lumière de Wood
+- Donnent de petites plaques multiples non fluorescentes :: teignes trichophytiques
++ Régressent habituellement à la puberté
+! Microsporique : GRANDE plaque, fluorescente. #5
+? Les teignes trichophytiques :
++ Sont de type endothrix
++ Donnent de petites plaques nombreuses
++ Ont des cheveux cassés à ras
+- Sont fluorescentes à la lumière de Wood :: non fluorescentes
+- Sont dues à Microsporum canis :: genre Trichophyton
+! Trichophytique : PETITES plaques, non fluorescentes. #5
+? La teigne favique {derm_favus} :
++ Est due à T. schoenleinii
++ Donne des godets faviques
++ Entraîne une alopécie définitive
+- Guérit spontanément à la puberté :: non, évolution cicatricielle
++ Donne des cheveux fluorescents
+! Godet jaune soufré, odeur de souris. #5
+? Le kérion de Celse {derm_kerion} :
++ Est une teigne inflammatoire suppurée
++ Est dû à des espèces zoophiles ou telluriques
+- Est dû surtout à T. rubrum :: anthropophile
++ Évolue habituellement vers la repousse
++ Peut justifier une corticothérapie courte associée
+! Équivalent à la barbe : le sycosis. #5
+? La maladie dermatophytique :
++ Est une atteinte profonde du derme et de l'hypoderme
++ Survient sur un terrain de déficit de l'immunité cellulaire
++ Est favorisée par la consanguinité
+- Est une réaction allergique à distance :: ce sont les dermatophytides
++ Nécessite un examen anatomopathologique
+! Possible atteinte ganglionnaire et nerveuse. #6
+? Le prélèvement dans les dermatophyties :
++ Porte sur la périphérie des lésions cutanées
++ Se fait à la limite entre ongle sain et ongle malade
+- Porte sur le centre cicatriciel des lésions :: pauvre en champignon
++ Peut être guidé par la lumière de Wood dans les teignes
+- Se fait après une semaine de traitement antifongique :: avant tout traitement
+! Prélever là où le champignon est vivant : la zone active. #6
+? L'examen direct des squames montre :
++ Des filaments mycéliens septés réguliers
++ Des arthrospores
+- Des levures capsulées :: Cryptococcus
+- Permet d'identifier l'espèce :: la culture est nécessaire
++ Se fait dans un éclaircissant comme la potasse
+! Réponse rapide, mais sans identification d'espèce. #7
+? La culture des dermatophytes :
++ Se fait sur Sabouraud + chloramphénicol + actidione
++ S'incube entre 25 et 30 °C
+- Est inhibée par l'actidione :: ils y sont résistants
++ Est identifiée par l'aspect macroscopique et microscopique
+- Donne des colonies en 24 h :: pousse lente, jusqu'à 3–4 semaines
+! Le Lactrimel de Borelli est un milieu d'identification. #7
+? Le traitement des teignes selon l'agent :
++ Terbinafine pour le genre Trichophyton
++ Itraconazole pour le genre Microsporum
+- Traitement local seul :: un traitement systémique est nécessaire
++ Mesures locales associées
+- Nystatine orale :: active sur Candida seulement
+! La griséofulvine n'est plus commercialisée depuis 2021 (cours). #10
+? Concernant le traitement des onyxis à dermatophytes :
++ Un vernis est possible si l'atteinte est distale et < 50 % de l'ongle
++ La terbinafine orale est la molécule de référence en cas d'atteinte matricielle
++ L'association vernis + terbinafine améliore la guérison
+- La durée du traitement est de 7 jours :: plusieurs mois
++ La terbinafine se donne à 250 mg/j
+! Orale : 3 mois (mains), 6 mois (pieds). #9
+@ Quel est ce diagnostic ? Où prélever ? {f:derm_circ}
+= **Épidermophytie circinée**. Prélever sur la **bordure active**.
+@ Quelle espèce ? Décris la macroconidie. {f:derm_canis}
+= ***Microsporum canis*** : macroconidie en **fuseau**, paroi épaisse **verruqueuse**. Espèce **zoophile**.
+@ Macroconidies en massue, sans microconidies : quelle espèce ? {f:derm_floc}
+= ***Epidermophyton floccosum***
+@ Quelle est l'espèce la plus fréquente des onyxis et intertrigos du pied ? {b:derm_rubrum}
+= ***Trichophyton rubrum*** (anthropophile).
+@ Anthropophile, zoophile, géophile : un exemple de chaque ? {b:derm_origine}
+= **Anthropophile** : *T. rubrum*.
+**Zoophile** : *M. canis*.
+**Géophile** : *M. gypseum*.
+@ Teigne microsporique ou trichophytique ? {b:derm_capitis}
+= **Microsporique** : **grande** plaque, **fluorescente**.
+**Trichophytique** : **petites** plaques multiples, **non** fluorescente, endothrix.
+@ Plaque suppurée du cuir chevelu : diagnostic et origine ? {f:derm_kerion}
+= **Kérion de Celse** : espèces **zoophiles** ou **telluriques**.
+@ Godet jaune soufré à odeur de souris : diagnostic ? {b:derm_favus}
+= **Teigne favique** à ***T. schoenleinii***, alopécie **définitive**.
+@ Les 5 types de parasitisme pilaire ? {b:derm_teignes}
+= **Ecto-endothrix** : microsporique, microïde, mégasporique.
+**Endothrix** : trichophytique, favique.
+@ Quel aspect d'onyxis est le plus fréquent avec les dermatophytes ? {f:derm_onyx}
+= L'atteinte **disto-latérale** du **pied**, sans périonyxis.
+@ Où débute l'intertrigo interdigito-plantaire ? {b:derm_pied}
+= Au **dernier espace** inter-orteil (4ᵉ).
+@ Actidione : que deviennent les dermatophytes ?
+= Ils **poussent** (résistants). Elle inhibe les moisissures saprophytes.
+@ Teigne : Trichophyton ou Microsporum, quel traitement oral ?
+= *Trichophyton* → **terbinafine** 4 semaines.
+*Microsporum* → **itraconazole** 6 à 8 semaines.
+@ Quand un vernis seul suffit-il dans l'onyxis ?
+= Atteinte **distale** sans matrice, **< 50 %** de l'ongle, **< 3 ongles**.

@@ -1,0 +1,165 @@
+? La sporotrichose est :
++ Une mycose subaiguë ou chronique
++ Due à Sporothrix schenckii
++ Une mycose cutanéo-lymphatique
+- Une mycose superficielle strictement épidermique :: atteinte dermique et lymphatique
++ Appelée « maladie des éleveurs de roses »
+! Inoculation traumatique dans le derme. #4
+? Sporothrix schenckii est un champignon :
++ Dimorphique
++ Filamenteux à 25 °C
++ Levuriforme à 37 °C
+- Levuriforme dans le sol :: forme filamenteuse dans la nature
+- Non cultivable :: culture aisée
+! Saprophyte = filament ; parasite = levure. #6
+? Les professions exposées à la sporotrichose sont :
++ Horticulteurs
++ Jardiniers
++ Fermiers
++ Vétérinaires
+- Mineurs de fond uniquement :: évoque l'ankylostomose
+! Végétaux, sol, animaux. #4
+? Le réservoir de Sporothrix schenckii est :
++ Le sol
++ Les végétaux
+- L'homme exclusivement :: saprophyte du milieu extérieur
+- L'eau de mer uniquement :: non
++ Des animaux, dont le chat, peuvent véhiculer le champignon
+! Traiter les chats malades fait partie de la prévention. #7
+? La contamination par Sporothrix schenckii se fait :
++ Par effraction cutanée (écharde, épine)
++ Par griffure ou morsure animale
++ Plus rarement par inhalation
+- Par voie transplacentaire :: non
+- Par piqûre d'anophèle, mode principal :: vecteur du paludisme
+! D'où la localisation fréquente aux membres supérieurs. #8
+? Sur le plan géographique, la sporotrichose {sporo_map} :
++ Est fréquente en zones tropicales et subtropicales
++ Est sporadique en Algérie
+- Est très fréquente en Europe :: elle y a presque disparu
+- Est limitée aux régions arides :: peu observée en régions semi-arides
+- Est absente d'Amérique latine :: c'est une zone d'endémie
+! Zones chaudes et humides. #7
+? Le chancre sporotrichosique {sporo_chancre} :
++ Apparaît environ 15 jours après l'inoculation
++ Est d'abord un nodule dur
++ Est souvent indolore
+- Est toujours douloureux d'emblée :: souvent indolore
++ Peut devenir ulcéreux et croûteux
+! Lésion initiale au point d'inoculation. #9
+? La forme cutanéo-lymphatique {sporo_chapelet} :
++ Est la forme évolutive la plus fréquente
++ Donne des lésions gommeuses en chapelet
++ Suit le trajet lymphatique de drainage
+- Évolue de façon descendante vers les doigts :: évolution ascendante
++ Peut persister plusieurs mois
+! 80 % des cas : « chapelet sporotrichosique ». #9
+? La forme cutanée fixe {sporo_fixe} :
++ Se présente comme une plaque isolée
++ Survient chez des sujets déjà sensibilisés
+- S'accompagne d'une atteinte lymphatique :: sans participation lymphatique
+- Est une forme disséminée :: localisée
+- Touche exclusivement l'immunodéprimé :: sujets sensibilisés
+! Immunité préalable = lésion contenue. #11
+? Chez l'immunodéprimé, la sporotrichose peut donner :
++ Des plaques ulcérées confluentes
++ Des formes osseuses et articulaires
++ Une endophtalmie
++ Une forme disséminée
+- Une atteinte toujours limitée à l'épiderme :: formes extra-cutanées
+! Formes cérébro-méningées extrêmement rares. #12
+? À l'examen direct, on recherche {sporo_direct} :
++ Des levures en forme de cigare
++ Des éléments Gram positif
+- Des filaments septés à 45° :: Aspergillus
+- Des amastigotes :: Leishmania
++ Des éléments souvent rares
+! « Corps en cigare » d'environ 5 × 3 µm. #14
+? Un examen direct négatif dans la sporotrichose :
+- Élimine le diagnostic :: les éléments fongiques sont rares
++ Ne permet pas d'exclure le diagnostic
++ Impose de poursuivre par la culture
+- Impose un traitement par métronidazole :: non
+- Oriente vers une leishmaniose certaine :: non, simple diagnostic différentiel
+! C'est la CULTURE qui fait le diagnostic. #14
+? La culture de Sporothrix schenckii :
++ Se fait sur Sabouraud à 27 °C pour la forme filamenteuse
++ Se fait sur gélose au sang à 37 °C pour la forme levure
+- Nécessite toujours plus de 2 mois :: 4 à 7 jours
++ Est généralement positive en 4 à 7 jours
++ Doit être conservée 4 semaines avant d'être rendue négative
+! Les deux températures démontrent le dimorphisme. #15
+? Sur Sabouraud, les colonies de S. schenckii {sporo_cult} :
++ Sont crémeuses à surface ondulée
++ Peuvent aller du blanc au brun-noir
+- Sont toujours rouge corail :: Rhodotorula
+- Sont vertes et poudreuses :: A. fumigatus
++ Ont un revers jaune beige, parfois foncé
+! La pigmentation varie avec l'âge et la souche. #15
+? Au microscope, la forme filamenteuse montre {sporo_myc} :
++ Des filaments fins enchevêtrés
++ Des spores piriformes en rosette
+- Des macroconidies fusiformes :: Microsporum
+- Des têtes aspergillaires :: Aspergillus
+- Des chlamydospores terminales caractéristiques :: Candida albicans
+! Aspect en « bouquet » ou « marguerite ». #16
+? Le corps astéroïde {sporo_ast} :
++ S'observe à l'histologie
++ Correspond au phénomène de Splendore-Hoeppli
+- S'observe dans la culture sur Sabouraud :: observé dans les tissus
++ Entoure l'élément fongique
+- Est spécifique du paludisme :: non
+! Matériel éosinophile rayonnant, coloration HES. #18
+? Le granulome sporotrichosique :
++ Est organisé en 3 zones concentriques
++ A une zone centrale suppurative
+- A une zone centrale toujours calcifiée :: suppurative
++ Contient l'agent pathogène dans la zone centrale
++ Peut être étudié au PAS et au Gomori
+! Zone centrale : c'est là qu'on cherche le champignon. #18
+? Le traitement de choix de la forme lympho-cutanée est :
+- L'amphotéricine B intraveineuse :: réservée aux formes graves
++ L'itraconazole
+- Le métronidazole :: antiprotozoaire
+- La nystatine :: Candida
+- La griséofulvine :: dermatophytes
+! 100 à 200 mg/j pendant 3 à 6 mois. #19
+? Concernant les autres traitements de la sporotrichose :
++ L'iodure de potassium est le traitement classique
++ La terbinafine est active sur les formes cutanées
++ L'amphotéricine B est utilisée dans les formes généralisées du sujet VIH+
+- L'iodure de potassium est très efficace dans les formes disséminées :: peu efficace
++ Un relais par itraconazole à vie est prévu chez le sujet VIH+
+! Itraconazole 200 mg/j à vie chez le VIH+ selon le cours. #19
+? La prophylaxie de la sporotrichose comporte :
++ Le port de gants
++ Le traitement des chats malades
++ Le traitement du bois souillé
++ L'information des professions exposées
+- Un vaccin :: inexistant
+! Protection mécanique avant tout. #20
+@ Quelle est cette forme clinique ? {f:sporo_chapelet}
+= La **sporotrichose cutanéo-lymphatique** : nodules **en chapelet** le long du trajet lymphatique.
+@ Quelle est cette lésion initiale, et quand apparaît-elle ? {f:sporo_chancre}
+= Le **chancre sporotrichosique**, environ **15 jours** après l'inoculation.
+@ Plaque isolée sans atteinte lymphatique : quelle forme ? {f:sporo_fixe}
+= La forme **cutanée fixe**, chez un sujet déjà **sensibilisé**.
+@ Quelle est la forme de S. schenckii ici ? {f:sporo_myc}
+= **Filamenteuse** (25–27 °C) : spores piriformes **en rosette** sur filaments fins.
+@ Quelle forme de S. schenckii est-ce, et à quelle température ? {f:sporo_lev}
+= **Levure** (37 °C) : cellules en **cigare** ou navette.
+@ Qu'est-ce que le dimorphisme de Sporothrix ?
+= **25 °C** : filaments (saprophyte).
+**37 °C** : levures (parasite).
+@ Quel élément recherche-t-on à l'examen direct ? {b:sporo_direct}
+= Le **« corps en cigare »**, Gram +, 5 × 3 µm. Souvent rare : un résultat négatif n'exclut rien.
+@ Quel examen fait le diagnostic ? {b:sporo_cult}
+= La **culture** : Sabouraud 27 °C et gélose au sang 37 °C, en 4 à 7 jours.
+@ Corps astéroïde : définition ? {b:sporo_ast}
+= Dépôt éosinophile rayonnant autour de la levure : **phénomène de Splendore-Hoeppli**.
+@ Pourquoi « maladie des éleveurs de roses » ?
+= Inoculation par **piqûre d'épine** ou écharde végétale.
+@ Traitement de choix, dose et durée ?
+= **Itraconazole** 100–200 mg/j pendant **3 à 6 mois**.
+@ Où sévit la sporotrichose ? {b:sporo_map}
+= Zones **tropicales et subtropicales** ; **sporadique en Algérie**.

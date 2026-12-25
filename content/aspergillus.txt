@@ -1,0 +1,170 @@
+? Les Aspergillus sont :
++ Des champignons filamenteux
++ Des moisissures opportunistes
++ Des ascomycètes
+- Des levures :: champignons filamenteux
+- Des champignons à filaments non cloisonnés :: mycélium cloisonné
+! Filaments larges non cloisonnés : mucorales. #1
+? L'espèce la plus souvent impliquée en pathologie humaine est :
+- Aspergillus niger :: surtout otomycoses
+- Aspergillus flavus :: moins fréquente
++ Aspergillus fumigatus
+- Aspergillus nidulans :: moins fréquente
+- Aspergillus terreus :: moins fréquente
+! A. fumigatus tolère bien 37 °C, et ses conidies de 2–3 µm atteignent les alvéoles. #1
+? La tête aspergillaire comprend {asp_tete} :
++ Une vésicule
++ Des phialides
++ Des conidies
++ Parfois des métules
+- Un sporocyste :: mucorales ou schistosomes
+! Conidiophore + vésicule + (métules) + phialides + conidies. #1
+? Aspergillus nidulans :
++ Peut produire des cléistothèces
++ Peut produire des cellules en noisette (Hülle cells)
++ A deux rangées de phialides
+- A des colonies noires :: A. niger
+- Pousse seulement à 4 °C :: 27 °C
+! Cléistothèces et Hülle cells sont liés à la reproduction sexuée. #2
+? La contamination par Aspergillus se fait :
++ Essentiellement par inhalation de spores
++ Possiblement par contamination d'une plaie ou d'une brûlure
+- Par transmission interhumaine :: maladie non contagieuse
+- Par piqûre d'arthropode :: non
++ Très rarement par voie digestive
+! Conidies ubiquitaires : air, sol, plantes, ventilation. #2
+? L'aspergillome :
++ Se développe dans une cavité préformée
++ Peut compliquer une caverne tuberculeuse
++ Se révèle souvent par une hémoptysie
+- Est une forme invasive du parenchyme :: colonisation d'une cavité
++ Donne le signe radiologique du grelot
+! Balle fongique avec croissant gazeux au sommet. #2
+? L'aspergillose pulmonaire invasive :
++ Survient chez l'immunodéprimé
++ Est favorisée par une neutropénie profonde et prolongée
++ Peut donner un signe du halo au scanner
+- Donne le signe du grelot dès le début :: signe de l'aspergillome
++ A un pronostic sombre
+! PNN < 0,5 G/L pendant plus de 10 jours. #3
+? Quel(s) facteur(s) favorise(nt) l'aspergillose invasive ?
++ Greffe de moelle osseuse
++ Corticothérapie prolongée
++ Travaux à l'hôpital
++ Grippe sévère et COVID-19
+- Vaccination antigrippale :: non
+! Les travaux libèrent des spores dans l'air. #3
+? L'aspergillose bronchopulmonaire allergique (ABPA) :
++ Survient sur un terrain d'asthme ou de mucoviscidose
++ S'accompagne d'une élévation des IgE
++ S'accompagne d'une hyperéosinophilie
+- Est une forme invasive du neutropénique :: forme immunoallergique
++ Se traite par corticoïdes et antifongique oral
+! Voriconazole ou itraconazole, associés aux corticoïdes. #3
+? Le « poumon du fermier » (alvéolite allergique extrinsèque) :
++ Survient après inhalation massive de spores
++ Touche des sujets non atopiques
+- Touche exclusivement les asthmatiques :: sujets non atopiques
++ Se diagnostique par la recherche de précipitines
++ Impose l'éviction de l'exposition
+! Dyspnée, toux, fièvre à chaque exposition ; risque de chronicité. #4
+? Les aspergilloses extra-pulmonaires comprennent :
++ L'otomycose
++ La kératite
++ La sinusite
++ L'endocardite
+- La piedra blanche :: Trichosporon
+! Origine exogène (post-chirurgicale) ou hématogène à partir d'une API. #4
+? L'examen direct d'un prélèvement aspergillaire montre :
++ Des filaments septés
++ Des ramifications à angle aigu de 45°
++ Des filaments de 3 à 4 µm de diamètre
+- Des filaments larges non septés ramifiés à 90° :: mucorales
+- Des levures bourgeonnantes :: Candida
+! Septé + 45° = Aspergillus ; non septé + 90° = mucorales. #4
+? Les hémocultures dans l'aspergillose disséminée :
+- Sont toujours positives :: elles restent négatives
++ Sont habituellement négatives
+- Sont l'examen de référence :: non
++ Sont négatives malgré une dissémination hématogène
+- Montrent des têtes aspergillaires :: non
+! C'est un paradoxe souvent interrogé. #4
+? La culture d'Aspergillus :
++ Se fait sur Sabouraud + chloramphénicol sans actidione
+- N'est possible qu'en présence d'actidione :: elle inhibe de nombreuses espèces
++ Est positive en 24–48 h à 37 °C pour A. fumigatus
++ Permet l'identification d'espèce
+- Se fait sur milieu de Dixon :: Malassezia
+! On ensemence avec et sans actidione. #5
+? Aspergillus fumigatus {asp_fumi} :
++ A des colonies vertes à grises
++ A une seule rangée de phialides
++ A une tête en colonne
+- A une tête radiée noire :: A. niger
++ A une vésicule hémisphérique
+! Une rangée, en colonne, 37 °C. #5
+? Aspergillus niger {asp_niger} :
++ A des colonies noires
++ A des têtes radiées
++ A deux rangées de phialides
+- A une seule rangée de phialides :: deux rangées
+- A des colonies vert jaune :: A. flavus
+! Conidies noires échinulées, vésicule globuleuse. #5
+? Le galactomannane :
++ Est un antigène de la paroi d'Aspergillus
++ Est utile au diagnostic de l'aspergillose invasive
++ A une meilleure valeur dans le LBA que dans le sérum
+- Est strictement spécifique d'Aspergillus :: présent chez d'autres champignons
+- Est un anticorps :: antigène polysaccharidique
+! Recherche par ELISA ou agglutination de latex. #6
+? La recherche d'anticorps anti-Aspergillus :
++ Est utile dans l'aspergillome
++ Est utile chez l'immunocompétent
+- Est l'examen clé chez le neutropénique :: réponse anticorps déficiente, chercher l'antigène
++ Peut être confirmée par immunoélectrophorèse
++ Permet le suivi après traitement
+! Anticorps : aspergillome et formes allergiques. Antigène : forme invasive. #6
+? Le traitement de première intention de l'aspergillose invasive est :
++ Le voriconazole
++ L'isavuconazole
+- Le fluconazole :: inactif sur Aspergillus
+- La griséofulvine :: dermatophytes
+- La terbinafine locale :: dermatophytes
+! 2ᵉ intention : amphotéricine B liposomale 3 mg/kg/j. #6
+? Concernant la prise en charge et la prévention :
++ Le traitement de l'aspergillome est chirurgical
++ Le posaconazole est utilisé en chimioprophylaxie
++ Les fleurs et plantes sont interdites dans les services à risque
++ La filtration de l'air limite l'exposition
+- L'isolement vise à éviter la transmission interhumaine :: il protège le patient, la maladie n'est pas contagieuse
+! Isolement PROTECTEUR. #7
+@ Quelle structure et quelle espèce ? {f:asp_fumi}
+= **Tête aspergillaire** d'***A. fumigatus*** : en **colonne**, **une** rangée de phialides, vésicule hémisphérique.
+@ Quelle espèce donne des colonies et têtes noires ? {f:asp_niger}
+= ***Aspergillus niger*** : tête **radiée**, **deux** rangées de phialides.
+@ Colonies vert jaune : quelle espèce ? {f:asp_flavus}
+= ***Aspergillus flavus*** : conidiophore **rugueux**, tête radiée.
+@ Filaments d'Aspergillus dans les tissus : cloisons, angle des ramifications ?
+= ***Aspergillus*** : filaments **septés**, ramifiés à **45°**.
+@ Nomme les parties de la tête aspergillaire. {b:asp_tete}
+= Conidiophore → **vésicule** → (métules) → **phialides** → **conidies**
+@ Grelot ou halo : à quelle forme correspond chaque signe ?
+= **Grelot** : **aspergillome**.
+**Halo** : aspergillose **invasive**.
+@ Quel terrain pour l'aspergillose invasive ?
+= **Neutropénie** < 0,5 G/L pendant > 10 jours, greffe, corticoïdes.
+@ Antigène ou anticorps : lequel pour quelle forme ?
+= **Antigène** (galactomannane) : **invasive**.
+**Anticorps** : **aspergillome** et formes **allergiques**.
+@ Température de culture d'A. fumigatus ?
+= **37 °C** en 24–48 h. Les autres espèces : 27 °C en 4–5 jours.
+@ Tableau d'identification des 4 espèces ? {b:asp_table}
+= *Fumigatus* : vert-gris, **1** rangée. *Nidulans* : vert cresson, **2**.
+*Flavus* : vert jaune, **1–2**. *Niger* : noir, **2**.
+@ Traitement de l'aspergillose invasive ?
+= **Voriconazole** ou **isavuconazole** ; 2ᵉ intention : amphotéricine B liposomale.
+@ Traitement de l'aspergillome ? De l'ABPA ?
+= Aspergillome : **chirurgie**.
+ABPA : **corticoïdes** + itraconazole ou voriconazole.
+@ Quelle molécule en prophylaxie de l'aspergillose invasive ?
+= Le **posaconazole**

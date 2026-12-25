@@ -1,0 +1,171 @@
+? Concernant les ankylostomes :
++ Ancylostoma duodenale et Necator americanus parasitent l'homme
++ Ce sont des vers hématophages
++ Ils vivent fixés à la muqueuse duodéno-jéjunale
+- Ils vivent dans le côlon :: duodénum et jéjunum
+- Leur transmission nécessite un vecteur :: pénétration cutanée active de la larve
+! Transmission transcutanée active. #2
+? La capsule buccale {ank_capsule} :
++ Porte des crochets chez Ancylostoma duodenale
++ Porte des lames tranchantes chez Necator americanus
+- Porte des crochets chez Necator americanus :: lames
++ Permet la fixation à la muqueuse
+- Est absente chez la femelle :: présente dans les deux sexes
+! Ancylostoma = crochets ; Necator = lames. #2
+? L'œuf d'ankylostome {ank_oeuf} :
++ Est à coque mince et lisse
++ Est transparent
+- Est embryonné à la ponte :: non embryonné
++ Contient environ 4 blastomères chez Ancylostoma
++ Contient environ 8 blastomères chez Necator
+! Non embryonné, donc pas d'autoinfestation. #2
+? La forme infestante des ankylostomes est :
+- L'œuf embryonné :: il éclot dans le sol
+- La larve rhabditoïde :: non infestante
++ La larve strongyloïde enkystée
+- L'adulte :: intestinal
+- La microfilaire :: filaires
+! Elle survit 6 à 8 mois dans un sol humide. #3
+? Dans le cycle des ankylostomes {ank_cycle} :
++ La larve pénètre souvent par les pieds nus
++ La larve passe par le cœur droit et les poumons
++ La larve est déglutie avant de gagner le duodénum
+- Les œufs apparaissent dans les selles après 5 jours :: environ 40 jours
++ Un sol chaud et humide est nécessaire
+! Peau → sang → cœur → poumon → pharynx → duodénum. #3
+? Les conditions favorables au développement externe des ankylostomes sont :
++ Une température de 23 à 30 °C
++ Une humidité élevée
++ Une oxygénation suffisante
+- Un pH très acide :: voisin de la neutralité
+- Un sol gelé :: défavorable
+! Cela explique la répartition tropicale et les foyers miniers. #3
+? La « gourme des mineurs » correspond à :
+- Une atteinte pulmonaire :: migration larvaire
++ Des lésions cutanées de pénétration surinfectées
++ Un signe de la phase d'invasion
+- Une anémie sévère :: phase d'état
+- Une duodénite :: phase d'état
+! Dermite prurigineuse, plus fréquente avec Necator. #4
+? L'anémie de l'ankylostomose est :
++ Hypochrome microcytaire
++ Hyposidérémique
+- Macrocytaire :: carence en B12 (bothriocéphale)
++ Plus intense avec Ancylostoma
+- Hémolytique :: due à la spoliation sanguine
+! Spoliation sanguine chronique : carence martiale. #4
+? La phase d'état de l'ankylostomose associe :
++ Des douleurs épigastriques
++ Des troubles du transit
++ Un syndrome anémique
+- Une hématurie :: bilharziose
++ Une duodénite
+! Signes digestifs + anémie. #4
+? Le diagnostic de certitude de l'ankylostomose repose sur :
+- La FNS :: orientation
++ La mise en évidence des œufs dans les selles
+- Le scotch-test :: oxyurose
+- La goutte épaisse :: paludisme
+- La biopsie musculaire :: trichinellose
+! Direct ou après enrichissement ; Kato-Katz pour la charge parasitaire. #4
+? La technique de Kato-Katz permet :
++ La numération des œufs
++ L'estimation de la charge parasitaire
+- La culture des larves :: Harada-Mori, Brumpt
+- La recherche d'anticorps :: technique coprologique
+- L'extraction des larves d'anguillule :: technique de Baermann
+! Résultat en œufs par gramme de selles. #4
+? En Algérie, un foyer d'ankylostomose est signalé à :
+- Ghardaïa :: leishmaniose cutanée chronique
++ Blida (foyer de Chiffa)
+- Biskra :: leishmaniose cutanée zoonotique
+- Tamanrasset :: non cité par le cours
+- Annaba :: non cité par le cours
+! À retenir pour les questions de géographie. #3
+? Le traitement de l'ankylostomose peut comporter :
++ L'albendazole
++ Le flubendazole
++ Le pamoate de pyrantel
++ Une supplémentation en fer
+- Le praziquantel :: trématodes, cestodes
+! Traiter le parasite ET l'anémie. #5
+? Strongyloides stercoralis :
++ Est l'agent de l'anguillulose
++ Est représenté chez l'homme par la femelle parthénogénétique
+- Est hématophage :: non hématophage
++ Mesure 2 à 3 mm
+- Vit dans le côlon :: muqueuse duodénale
+! Petit ver transparent, à peine visible à l'œil nu. #5
+? Dans les selles d'un sujet atteint d'anguillulose, on trouve habituellement {ang_larve} :
+- Des œufs embryonnés :: rarement, ils éclosent dans l'intestin
++ Des larves rhabditoïdes
+- Des microfilaires :: filaires, dans le sang ou la peau
+- Des adultes mâles :: absents chez l'homme
+- Des kystes :: protozoaires
+! Le diagnostic repose sur les larves : technique de Baermann. #7
+? Le cycle interne (endogène) de l'anguillule {ang_cycle} :
++ Correspond à une autoinfestation
++ Explique la persistance de la maladie pendant des décennies
+- Nécessite un passage par le sol :: transformation directe dans l'intestin
++ Repose sur la transformation in situ des larves rhabditoïdes en strongyloïdes
+- Concerne aussi les ankylostomes :: pas d'autoinfestation
+! La maladie peut persister plus de 30 ans. #6
+? Concernant les cycles externes de l'anguillule :
++ Le cycle direct asexué survient en conditions défavorables
++ Le cycle long sexué survient en conditions favorables
++ Le cycle long comporte des adultes libres mâles et femelles
+- La forme infestante est la larve rhabditoïde :: larve strongyloïde
+- La contamination est orale par ingestion d'œufs :: transcutanée
+! T° < 20 °C et faible humidité : cycle direct. #6
+? L'anguillulose maligne disséminée :
++ Survient sur un terrain immunodéprimé
++ Est favorisée par une corticothérapie prolongée
++ Peut être mortelle
+- Est bénigne et guérit seule :: forme grave
++ Peut comporter une atteinte neuro-méningée
+! Toujours rechercher et traiter l'anguillulose AVANT une corticothérapie. #7
+? Concernant l'hyperéosinophilie de l'anguillulose :
++ Elle évolue en dents de scie
++ Elle est constante et durable selon le cours
+- Elle suit strictement la courbe de Lavier :: propre à l'ascaridiose, sans réinfestation
+- Elle est toujours absente :: au contraire
++ Elle peut révéler une forme latente
+! Les vagues d'éosinophilie reflètent les cycles d'autoinfestation. #7
+? Concernant la prise en charge de l'anguillulose :
++ L'ivermectine est utilisable
++ L'albendazole est utilisable
++ Le port de chaussures est une mesure préventive
++ Un traitement préventif est indiqué avant corticothérapie chez un sujet exposé
+- La technique de Baermann est un traitement :: c'est une technique de diagnostic
+! Baermann : hygrotropisme et thermotropisme des larves. #8
+@ Crochets ou lames : identifie les deux ankylostomes. {f:ank_capsule}
+= En haut, **crochets** : ***Ancylostoma duodenale***.
+En bas, **lames** : ***Necator americanus***.
+@ Quel est cet œuf ? {f:ank_oeuf}
+= **Ankylostome** : ovale, **coque mince**, transparent, blastomères séparés de la coque.
+@ Combien de blastomères à la ponte pour chaque espèce ?
+= *Ancylostoma* : **4** · *Necator* : **8**
+@ Forme infestante et voie d'entrée de l'ankylostome ? {b:ank_cycle}
+= **Larve strongyloïde enkystée**, voie **transcutanée** (pieds nus).
+@ Quel type d'anémie dans l'ankylostomose ? Pourquoi ? {b:ank_adulte}
+= **Hypochrome microcytaire hyposidérémique**, par **spoliation sanguine**.
+@ Gourme des mineurs : qu'est-ce que c'est ?
+= La **dermite de pénétration** des larves d'ankylostomes, surinfectée par grattage.
+@ Kato-Katz, Baermann, Harada-Mori : à quoi sert chaque technique ?
+= **Kato-Katz** : numération des œufs.
+**Baermann** : extraction des larves d'**anguillule**.
+**Harada-Mori** : coproculture.
+@ Quelle larve trouve-t-on dans les selles, et pour quelle maladie ? {f:ang_larve}
+= La **larve rhabditoïde** de ***Strongyloides stercoralis*** : anguillulose.
+@ Pourquoi l'anguillulose peut-elle durer plus de 30 ans ? {b:ang_cycle}
+= Grâce au **cycle interne d'autoinfestation** : rhabditoïde → strongyloïde directement dans l'intestin.
+@ Quelle maladie rechercher avant une corticothérapie prolongée ?
+= L'**anguillulose** : risque de forme **maligne disséminée**.
+@ Éosinophilie en dents de scie : quelle parasitose ?
+= L'**anguillulose**.
+@ Conditions externes défavorables : quel cycle pour l'anguillule ?
+= Le **cycle direct asexué** (T° < 20 °C, peu d'humidité). Conditions favorables : cycle **sexué** long.
+@ Traitement de l'anguillulose ?
+= **Ivermectine** (Mectizan®) 200 µg/kg en prise unique, albendazole ; thiabendazole (classique).
+@ Où trouve-t-on l'anguillulose ? {b:ang_carte}
+= Régions **chaudes et humides** ; quelques cas en **Algérie**.

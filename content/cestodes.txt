@@ -1,0 +1,173 @@
+? Concernant les caractères généraux des cestodes :
++ Ce sont des vers plats segmentés
++ Ils sont hermaphrodites
++ Ils sont dépourvus de tube digestif
+- Ils sont à sexes séparés :: hermaphrodites
+- Ce sont des némathelminthes :: ce sont des plathelminthes
+! Plathelminthes : cestodes (rubanés, sans tube digestif) et trématodes (tube digestif incomplet). #9
+? Les plathelminthes :
++ Sont acœlomates
+- Sont pseudocœlomates :: ce sont les némathelminthes
++ Sont dépourvus d'appareil circulatoire
++ Possèdent un appareil excréteur à protonéphridies
+- Ont un corps cylindrique :: corps aplati dorso-ventralement
+! La cavité générale est comblée par du mésenchyme. #4
+? Le corps d'un cestode adulte comprend :
++ Un scolex portant les organes de fixation
++ Un cou, zone de croissance
++ Un strobile formé de proglottis
+- Une capsule buccale munie de crochets :: caractère des ankylostomes
+- Un canal gynécophore :: caractère du schistosome mâle
+! Scolex – cou – strobile. #9
+? Les Cyclophyllidés se distinguent des Pseudophyllidés par {cest_class} :
++ Un scolex à 4 ventouses
++ Un pore génital latéral
++ L'absence d'orifice de ponte
+- La présence de 2 bothridies :: caractère des Pseudophyllidés
+- Un pore génital médio-ventral :: caractère des Pseudophyllidés
+! Spirometra mansoni est un Pseudophyllidé ; Taenia et Echinococcus sont des Cyclophyllidés. #7
+? Echinococcus granulosus adulte {kh_adulte} :
++ Mesure 5 à 8 mm
++ Vit dans l'intestin grêle des canidés
++ Possède 4 ventouses et 2 couronnes de crochets
+- Vit dans l'intestin grêle de l'homme :: l'homme n'héberge que la larve
++ A seulement son dernier anneau gravide
+! Le segment ovigère contient 400 à 800 œufs selon le cours. #15
+? Dans le cycle d'Echinococcus granulosus {kh_cycle} :
++ Le chien est l'hôte définitif
++ Le mouton est un hôte intermédiaire
++ L'homme est un hôte intermédiaire accidentel
+- L'homme participe à la poursuite du cycle :: impasse parasitaire
++ Le chien se contamine en mangeant des viscères infestés
+! Cycle domestique chien–mouton, très répandu en Méditerranée. #11
+? L'homme contracte l'hydatidose par :
++ Contact direct avec un chien parasité
++ Ingestion de crudités souillées par des œufs
+- Ingestion de foie de mouton contenant un kyste hydatique :: contamine le chien, pas l'homme
++ Ingestion d'eau souillée par des déjections de chien
+- Piqûre d'arthropode :: aucun vecteur
+! L'homme ingère l'ŒUF ; le chien ingère la LARVE. #22
+? La larve hydatide comporte {kh_struct} :
++ Une membrane proligère
++ Une membrane externe (cuticule)
++ Des protoscolex
++ Un liquide « eau de roche »
+- Un adventice d'origine parasitaire :: l'adventice est une réaction fibreuse de l'hôte
+! Piège classique : l'adventice appartient à l'HÔTE. #19
+? Le sable hydatique est :
++ Un sédiment du liquide hydatique
++ Composé notamment de protoscolex
+- Une calcification de l'adventice :: sans rapport
+- Un dépôt de cholestérol :: non
+- Un signe de kyste stérile :: il traduit un kyste fertile
+! Il s'agit de protoscolex, crochets et vésicules proligères sédimentés. #20
+? Concernant les localisations du kyste hydatique chez l'homme :
++ Le foie est la première localisation
++ Le poumon est la deuxième localisation
+- Le cerveau est la localisation la plus fréquente :: atteinte rare
++ Tous les organes peuvent être atteints
++ Une découverte fortuite est fréquente
+! Foie : 2 fois sur 3 ; poumon : 1 fois sur 4. Asymptomatique dans 50 % des cas. #23
+? L'hydatidose hépatique peut se manifester par :
++ Une hépatomégalie indolore
++ Un ictère par compression biliaire
++ Un choc anaphylactique en cas de rupture
++ Une fièvre en cas d'infection du kyste
+- Une latence toujours brève de quelques jours :: latence de plusieurs années
+! Compression, fissuration, rupture, infection. #24
+? L'hydatidose pulmonaire :
++ A une latence plus courte que la forme hépatique
++ Peut se révéler par une hémoptysie
++ Peut se compliquer d'une vomique hydatique
+- Donne une sérologie presque toujours positive :: souvent négative
+- Est plus fréquente que la forme hépatique :: 2ᵉ localisation
+! Vomique = rupture dans une bronche (liquide eau de roche, membranes « en peau de raisin »). #25
+? Devant une image kystique du foie évoquant un kyste hydatique, il est formellement proscrit de :
+- Réaliser une échographie :: examen clé
+- Demander une sérologie :: indiquée
++ Réaliser une ponction exploratrice à visée diagnostique
+- Demander une radiographie pulmonaire :: utile à la recherche d'une autre localisation
+- Faire une FNS :: élément d'orientation
+! Risque de choc anaphylactique et de dissémination (échinococcose secondaire). #27
+? L'hyperéosinophilie dans l'hydatidose :
++ Est inconstante
++ Est modérée au début (7 à 15 %)
++ Augmente en cas de fissuration ou de rupture
+- Est un critère de certitude :: simple orientation
+- Est toujours supérieure à 50 % :: non
+! Une poussée d'éosinophilie doit faire craindre une fissuration. #26
+? Concernant le diagnostic sérologique de l'hydatidose :
++ L'ELISA est une méthode quantitative sensible
++ L'arc 5 est recherché en électrosynérèse ou immunoélectrophorèse
++ Le Western blot est une méthode qualitative spécifique
+- Une sérologie négative exclut une hydatidose :: jamais
++ La sérologie est positive dans environ 95 % des formes hépatiques
+! On associe une technique quantitative et une technique qualitative. #29
+? Le traitement de l'hydatidose peut faire appel à :
++ L'exérèse chirurgicale complète
++ L'albendazole
++ La technique PAIR
+- L'amphotéricine B :: antifongique et antileishmanien
+- La chloroquine :: antipaludique
+! La chirurgie est le traitement de choix lorsqu'elle est possible. PAIR : Ponction, Aspiration, Injection, Réaspiration. #30
+? La prophylaxie de l'hydatidose comporte :
++ L'abattage des chiens errants
++ Le déparasitage des chiens domestiques
++ La destruction des viscères infestés
++ Le contrôle des abattoirs
+- La cuisson de la viande de porc :: concerne T. solium et la trichinellose
+! Il faut rompre le cycle chien–mouton. #32
+? L'échinococcose alvéolaire {kh_alveo} :
++ Est due à Echinococcus multilocularis
++ Atteint surtout le foie
++ A pour hôte définitif principal le renard
+- Est due à Echinococcus granulosus :: donne l'échinococcose kystique
++ A une évolution infiltrante d'allure tumorale
+! Hôtes intermédiaires : petits rongeurs. #33
+? La cysticercose humaine {cysticerque} :
++ Est due à la larve de Taenia solium
++ Peut toucher le cerveau, l'œil et le tissu cutané
+- Est due à la larve de Taenia saginata :: T. saginata ne donne pas de cysticercose humaine
+- Résulte de l'ingestion de viande de porc contenant des cysticerques :: cela donne le téniasis, pas la cysticercose
++ Résulte de l'ingestion d'œufs de Taenia solium
+! Piège : ingestion de LARVES → téniasis ; ingestion d'ŒUFS → cysticercose. #34
+? Quelle(s) association(s) est (sont) exacte(s) ?
++ Cénurose – Taenia multiceps
++ Sparganose – Spirometra mansoni
+- Sparganose – Echinococcus multilocularis :: échinococcose alvéolaire
++ Cysticercus cellulosae – Taenia solium
+- Cénurose – foie exclusivement :: surtout le cerveau
+! Sparganum = larve plérocercoïde, localisation oculaire notamment. #35
+@ Quel est ce ver, sa taille et son hôte définitif ? {f:kh_adulte}
+= ***Echinococcus granulosus*** adulte : **5–8 mm**, intestin grêle du **chien**. Dernier anneau gravide.
+@ Kyste hydatique : cite les couches, de l'extérieur vers l'intérieur. {b:kh_struct}
+= **Adventice** (réaction de l'HÔTE) → **cuticule** (membrane externe) → **membrane proligère** → liquide « eau de roche ».
+@ Quelle couche du kyste n'appartient pas au parasite ? {b:kh_histo}
+= L'**adventice**, réaction fibreuse de l'organe hôte.
+@ Qui ingère quoi dans le cycle de l'hydatidose ? {b:kh_cycle}
+= **Homme et mouton** : les **œufs**.
+**Chien** : les **viscères** contenant la larve.
+@ Que montre cette pièce opératoire ? {f:kh_piece}
+= Un **kyste hydatique** avec de nombreuses **vésicules filles**.
+@ Localisations du kyste hydatique : les deux premières ? {b:kh_poumon}
+= **Foie** (2/3) puis **poumon** (1/4).
+@ Quel geste est interdit devant un kyste hydatique ? Pourquoi ?
+= La **ponction exploratrice** : **choc anaphylactique** et dissémination.
+@ Qu'est-ce que la vomique hydatique ?
+= La rupture d'un kyste **pulmonaire** dans une **bronche**, avec rejet du liquide et des membranes.
+@ Sérologie de l'hydatidose : quel arc et quelles techniques ?
+= **Arc 5** (électrosynérèse, IEP). Quantitatif : ELISA, HAI, IFI. Confirmation : Western blot (7, 26, 28 kDa).
+@ Foie criblé de cavités, hôte définitif renard : diagnostic ? {f:kh_alveo}
+= **Échinococcose alvéolaire** à ***E. multilocularis***.
+@ Téniasis ou cysticercose à T. solium : que faut-il ingérer ? {b:cysticerque}
+= **Larves** (porc) → **téniasis**.
+**Œufs** → **cysticercose** (cerveau, œil, peau).
+@ Larve de Taenia multiceps : nom et localisation ? {b:cenure}
+= **Cénure**, surtout **cérébrale** (≈ 2 cm).
+@ Larve plérocercoïde dans l'œil : maladie et agent ? {f:sparganum}
+= **Sparganose** à ***Spirometra mansoni*** (Pseudophyllidé).
+@ PAIR : que signifie ce sigle ?
+= **P**onction – **A**spiration – **I**njection (scolicide) – **R**éaspiration.
+@ Cyclophyllidés ou Pseudophyllidés : comment les distinguer ? {b:cest_class}
+= **Cyclophyllidés** : 4 ventouses, pore latéral, pas d'orifice de ponte.
+**Pseudophyllidés** : 2 bothridies, pore et orifice de ponte médio-ventraux.
