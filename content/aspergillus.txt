@@ -168,3 +168,59 @@
 ABPA : **corticoïdes** + itraconazole ou voriconazole.
 @ Quelle molécule en prophylaxie de l'aspergillose invasive ?
 = Le **posaconazole**
+
+@ Aspergillus : levure ou moisissure ? Mycélium cloisonné ?
+= **Moisissure**, à mycélium **cloisonné et hyalin**.
+@ Phialide : quel rôle ? {b:asp_tete}
+= C'est la cellule **en bouteille** qui produit les **conidies**.
+@ Métules : où se trouvent-elles ?
+= Entre la **vésicule** et les **phialides**, chez les espèces à **2 rangées**.
+@ Cellules en noisette et cléistothèces : quelle espèce ?
+= ***A. nidulans*** (reproduction sexuée).
+@ Combien d'ascospores dans un asque d'Aspergillus ?
+= **8**
+@ Conidies d'Aspergillus : taille, et pourquoi est-ce important ?
+= **2 à 3 µm** : assez petites pour atteindre les **alvéoles**.
+@ Mode de contamination principal de l'aspergillose ?
+= L'**inhalation** de spores. La maladie n'est **pas contagieuse**.
+@ Sur quelles cavités se greffe un aspergillome ?
+= Séquelle de **tuberculose**, BPCO, **sarcoïdose**, **kyste hydatique opéré**.
+@ Quel signe fait la gravité de l'aspergillome ?
+= L'**hémoptysie**
+@ Quelle neutropénie expose à l'aspergillose invasive ?
+= Moins de **0,5 G/L** pendant plus de **10 jours**.
+@ Travaux à l'hôpital : pourquoi protéger les neutropéniques ?
+= La poussière met des **spores d'Aspergillus** dans l'air.
+@ Quelles infections virales peuvent précéder une aspergillose invasive ?
+= La **grippe** et le **SARS-CoV**, par lésion de l'épithélium respiratoire.
+@ Fièvre résistante aux antibiotiques chez un neutropénique : à quoi penser ?
+= À une **aspergillose pulmonaire invasive**.
+@ ABPA : sur quels terrains ?
+= L'**asthme** et la **mucoviscidose**.
+@ Poumon du fermier : quel terrain, quel anticorps ?
+= Sujet **non atopique**, exposé à des **grains moisis**. **Précipitines**.
+@ Otomycose aspergillaire : quel siège ?
+= Le **conduit auditif externe**, par contamination directe.
+@ Hémocultures dans l'aspergillose disséminée ?
+= **Négatives**, malgré la diffusion par le sang.
+@ Aspergillus dans une expectoration ou dans une biopsie : même valeur ?
+= **Non** : un site **stérile** affirme le diagnostic, un crachat peut refléter une **colonisation**.
+@ Galactomannane : qu'est-ce que c'est, où le doser de préférence ?
+= Un **antigène de paroi**. Sa valeur est meilleure dans le **LBA** que dans le sérum.
+@ Le galactomannane est-il propre à Aspergillus ?
+= **Non** : d'autres champignons en ont aussi.
+@ Anticorps anti-Aspergillus qui remontent après traitement : que craindre ?
+= Une **récidive**
+@ Techniques de confirmation des anticorps aspergillaires ?
+= **Immunoélectrophorèse** ou **électrosynérèse**.
+@ Hyperéosinophilie et IgE élevées : quel groupe d'aspergilloses ?
+= Les formes **immuno-allergiques**.
+@ Voriconazole IV : doses de J1 et J2 ?
+= **6 mg/kg/12 h** à J1, puis **4 mg/kg/12 h**.
+@ Aspergillose invasive : quelle 2ᵉ intention ?
+= L'**amphotéricine B liposomale**, **3 mg/kg/j**.
+@ Fleurs dans une chambre d'hématologie : permis ?
+= **Non** : terre et plantes portent des **spores**.
+@ A. fumigatus ou A. niger : couleur des colonies et rangées de phialides ? {b:asp_fumi}
+= *A. fumigatus* : **vert-gris**, **1** rangée.
+*A. niger* : **noir**, **2** rangées.

@@ -169,3 +169,57 @@ En bas, **lames** : ***Necator americanus***.
 = **Ivermectine** (Mectizan®) 200 µg/kg en prise unique, albendazole ; thiabendazole (classique).
 @ Où trouve-t-on l'anguillulose ? {b:ang_carte}
 = Régions **chaudes et humides** ; quelques cas en **Algérie**.
+
+@ Ankylostomes : où vivent-ils, de quoi se nourrissent-ils ? {f:ank_adulte}
+= Fixés au **duodénum et au jéjunum**. Ils sont **hématophages**.
+@ Ankylostome mâle ou femelle : quel signe à l'extrémité postérieure ?
+= Mâle : **bourse caudale** copulatrice élargie.
+Femelle : extrémité **effilée**.
+@ Quel ankylostome fait saigner le plus ?
+= ***Ancylostoma duodenale*** : anémie plus intense.
+@ Longévité d'Ancylostoma et de Necator ?
+= *Ancylostoma* : **4 à 5 ans**.
+*Necator* : **10 ans**.
+@ Répartition : Ancylostoma ou Necator ?
+= *Ancylostoma* : pays **tempérés chauds**, bassin méditerranéen.
+*Necator* : zones **tropicales**.
+@ Où a-t-on décrit l'ankylostomose en Algérie ?
+= À **Blida**, foyer de la **Chiffa**.
+@ Larve rhabditoïde ou strongyloïde : quel œsophage, laquelle infeste ?
+= **Rhabditoïde** : double renflement, non infestante.
+**Strongyloïde** : sans renflement, **infestante**.
+@ Quelles conditions du sol permettent le développement des œufs d'ankylostome ?
+= **23 à 30 °C**, **humidité**, **oxygène**, pH proche de la neutralité.
+@ Combien de temps la larve d'ankylostome survit-elle dans la boue ?
+= **6 à 8 mois**.
+@ Ankylostomose : quand les œufs apparaissent-ils dans les selles ?
+= Environ **40 jours** après la contamination.
+@ Pourquoi l'ankylostomose ne se transmet-elle pas de personne à personne ? {f:ank_oeuf}
+= Les œufs ne sont **pas embryonnés** à la ponte : ils doivent mûrir dans le **sol**.
+@ Biologie de l'ankylostomose : fer et protéines ?
+= **Hyposidérémie** et **hypoprotidémie**.
+@ Selles examinées en retard : quelles coprocultures pour l'ankylostome ?
+= Méthodes de **Brumpt** et de **Harada-Mori**.
+@ Ankylostomose : traitement en prise unique ?
+= **Albendazole 400 mg**.
+@ Mineur au pied humide : quelle protection contre l'ankylostome ?
+= Le port de **bottes**, la **ventilation** des mines et les **latrines**.
+@ Quel ver adulte cause l'anguillulose chez l'homme ?
+= La **femelle parthénogénétique** de *Strongyloides stercoralis*, 2 à 3 mm.
+@ L'anguillule est-elle hématophage ?
+= **Non**, à la différence de l'ankylostome.
+@ Température au-dessus de 20 °C et humidité : quel cycle externe pour l'anguillule ? {b:ang_cycle}
+= Le cycle **long, sexué**, avec des adultes **libres** dans le sol.
+@ Cycle interne de l'anguillule : que se passe-t-il ?
+= La larve rhabditoïde devient **strongyloïde dans l'intestin** : **auto-infestation**.
+@ Sillon rouge, sinueux et œdémateux sous la peau : quelle nématodose ?
+= L'**anguillulose** (migration sous-cutanée des larves).
+@ Technique de Baermann : sur quels tropismes repose-t-elle ? {f:ang_larve}
+= **Hygrotropisme** et **thermotropisme** : la larve quitte la selle pour l'eau tiède.
+@ Anguillulose maligne : quel terrain et quelle atteinte ?
+= **Corticothérapie**, greffe, lymphome. Dissémination digestive, pulmonaire et **neurologique**.
+@ Ankylostome ou anguillule : que trouve-t-on dans les selles fraîches ?
+= **Ankylostome** : des **œufs**.
+**Anguillule** : des **larves** rhabditoïdes.
+@ Anguillulose : quelle douleur digestive typique ?
+= Une brûlure **pseudo-ulcéreuse**, avec diarrhée par crises.

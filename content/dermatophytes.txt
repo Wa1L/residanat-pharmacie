@@ -171,3 +171,63 @@
 *Microsporum* → **itraconazole** 6 à 8 semaines.
 @ Quand un vernis seul suffit-il dans l'onyxis ?
 = Atteinte **distale** sans matrice, **< 50 %** de l'ongle, **< 3 ongles**.
+
+@ Les trois genres de dermatophytes ?
+= ***Epidermophyton***, ***Microsporum***, ***Trichophyton***.
+@ Dermatophytes : de quoi se nourrissent-ils ?
+= De **kératine** : peau, poils, ongles. Ils sont **kératinolytiques**.
+@ Microconidie ou macroconidie : combien de cellules ?
+= **Micro** : **une** cellule.
+**Macro** : **plusieurs**, séparées par des cloisons.
+@ Épidermophytie circinée : où sont les champignons actifs ? {f:derm_circ}
+= Sur le **bourrelet périphérique**. Le centre guérit.
+@ Ancien nom de l'épidermophytie circinée ?
+= L'**herpès circiné**. Le virus de l'herpès n'y est pour rien.
+@ Eczéma marginé de Hébra : quel siège ?
+= Les plis **inguino-cruraux**.
+@ Intertrigo des pieds : les deux agents, avec leur fréquence ? {f:derm_pied}
+= ***T. rubrum*** (plus de **65 %**), ***T. interdigitale*** (près de **30 %**).
+@ Plante des pieds épaissie, s'arrêtant net sur les bords : quel aspect ?
+= L'aspect « **en mocassin** ».
+@ Tokelau : agent et aspect ?
+= ***T. concentricum***, avec des **anneaux concentriques**.
+@ Onyxis dermatophytique : par où l'ongle est-il atteint ? {b:derm_onyx}
+= Par le **bord libre** (disto-latéral). Il s'épaissit et s'effrite.
+@ Cheveux cassés à 4 à 6 mm, verts à la lampe de Wood : quelle teigne ?
+= Une teigne tondante **microsporique**.
+@ Teigne trichophytique : fluorescence et longueur des cheveux ?
+= **Pas de fluorescence**. Cheveux cassés **à ras**.
+@ Favus : agent et évolution ? {f:derm_favus}
+= ***T. schoenleinii***. **Alopécie définitive**.
+@ Le kérion laisse-t-il une cicatrice ? {f:derm_kerion}
+= **Non**, en règle. Sauf en cas de **surinfection** bactérienne.
+@ Sycosis : qu'est-ce que c'est ?
+= Une dermatophytie inflammatoire de la **barbe** ou de la **moustache**.
+@ Nodules rouges centrés par un poil, sur la jambe : quel granulome ?
+= Le granulome de **Majocchi** (périfolliculite de Wilson).
+@ Maladie dermatophytique : quel terrain ?
+= Déficit **familial** de l'immunité cellulaire (**consanguinité**). Atteinte profonde.
+@ Dermatophytide : trouve-t-on le champignon dans la lésion ?
+= **Non** : c'est une réaction **allergique** à distance.
+@ Où prélever un ongle atteint ?
+= À la **limite** entre partie **saine** et partie **malade**.
+@ Quel liquide éclaircit les squames, et pourquoi ?
+= **Potasse** 10 à 20 % ou chloral-lactophénol : il **digère la kératine**.
+@ Culture des dermatophytes : milieu et température ?
+= Sabouraud, chloramphénicol et **actidione**, **25 à 30 °C**.
+@ Lésion cutanée unique : quel topique, quelle durée ?
+= **Terbinafine** crème, **1 fois par jour**, **1 semaine**.
+@ Terbinafine orale pour une épidermophytie étendue : dose et durée ?
+= **250 mg/j** pendant **2 semaines**.
+@ Terbinafine dans l'onyxis : durée aux mains et aux pieds ?
+= Mains : **3 mois**.
+Pieds : **6 mois**.
+@ Vernis dans l'onyxis : amorolfine ou ciclopirox, quel rythme ?
+= **Amorolfine** : 1 à 2 fois par **semaine**.
+**Ciclopirox** : 1 fois par **jour**.
+@ Teignes : pourquoi n'utilise-t-on plus la griséofulvine ?
+= Elle n'est **plus commercialisée** depuis **2021**.
+@ Teigne à Microsporum : dose et durée de l'itraconazole ? {b:derm_capitis}
+= **200 mg/j**, **6 à 8 semaines**.
+@ Kérion : que peut-on ajouter à l'antifongique ?
+= Une **corticothérapie orale courte**, pour éviter l'alopécie cicatricielle.

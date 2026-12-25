@@ -164,3 +164,36 @@
 @ Mycétome ou sporotrichose ?
 = **Mycétome** : grains + fistules, pied.
 **Sporotrichose** : nodules en chapelet, corps en cigare, membre supérieur.
+
+@ Triade clinique du mycétome ? {f:myc_pied}
+= **Tuméfaction**, **fistules**, **grains**.
+@ Siège le plus fréquent du mycétome, en pourcentage ?
+= Le **pied**, environ **70 %** des cas.
+@ Sujet type du mycétome ?
+= **Homme adulte rural**, qui marche **pieds nus**.
+@ Comment l'agent du mycétome pénètre-t-il ?
+= Par une **inoculation traumatique**, souvent une **épine**.
+@ Filament du grain : quel diamètre pour un champignon, pour un actinomycète ?
+= **Champignon** : 3 à 5 µm.
+**Actinomycète** : moins de 1 µm.
+@ Actinomadura madurae : couleur du grain ?
+= **Blanc à rosé**
+@ Madurella grisea : couleur du grain ?
+= **Noir**
+@ Douleurs nocturnes dans un mycétome : que craindre ? {f:myc_radio}
+= Une atteinte **osseuse**
+@ Champignons ou actinomycètes : lesquels touchent le plus l'os ?
+= Les **actinomycètes**
+@ Pourquoi laver les grains avant la culture ?
+= Pour limiter la **contamination bactérienne**.
+@ Que voit-on autour du grain en histologie ? {f:myc_grain}
+= Des **polynucléaires** au contact, puis une couronne d'**histiocytes**.
+@ Grocott ou Gram : lequel pour quel mycétome ?
+= **Grocott** : fongique.
+**Gram** : actinomycosique.
+@ Quel mycétome récidive le plus après traitement ?
+= Le mycétome **fongique** (eumycétome).
+@ Extension ganglionnaire : surtout dans quel mycétome ?
+= L'**actinomycétome**
+@ Pied tuméfié, grains rouges : traitement en premier ?
+= Des **antibiotiques** : *A. pelletieri* est une bactérie.

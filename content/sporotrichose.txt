@@ -163,3 +163,52 @@
 = **Itraconazole** 100–200 mg/j pendant **3 à 6 mois**.
 @ Où sévit la sporotrichose ? {b:sporo_map}
 = Zones **tropicales et subtropicales** ; **sporadique en Algérie**.
+
+@ Sporotrichose : quelles professions ?
+= **Jardiniers**, **horticulteurs**, fermiers, vétérinaires.
+@ Où vit Sporothrix schenckii ?
+= En saprophyte sur le **sol** et les **végétaux**.
+@ Quel animal domestique transmet surtout la sporotrichose ?
+= Le **chat**, par griffure ou morsure.
+@ Fréquence de la sporotrichose en Algérie ?
+= **Sporadique**. Elle est fréquente en zones **tropicales**.
+@ Comment S. schenckii entre-t-il dans le corps ?
+= Par **inoculation** : écharde, épine, griffure. Rarement par **inhalation**.
+@ Pourquoi le bras est-il si souvent atteint ? {f:sporo_chapelet}
+= C'est la zone **exposée aux blessures**. Les lésions suivent le **trajet lymphatique**.
+@ Chancre sporotrichosique : que devient-il dans 80 % des cas ? {b:sporo_chapelet}
+= Une forme **cutanéo-lymphatique**, en **chapelet**.
+@ Forme cutanée fixe : chez qui ? {b:sporo_fixe}
+= Chez un sujet **déjà sensibilisé** au champignon.
+@ Sporotrichose de l'immunodéprimé : quelles atteintes secondaires dominent ?
+= **Osseuses** et **articulaires**.
+@ Quel risque dans l'atteinte oculaire de la sporotrichose ?
+= L'**endophtalmie**, jusqu'à l'**énucléation**.
+@ Corps en cigare : taille et coloration de Gram ? {f:sporo_direct}
+= Environ **5 × 3 µm**, **Gram positif**.
+@ Examen direct négatif : peut-on écarter la sporotrichose ?
+= **Non** : les éléments sont **peu abondants**. C'est la **culture** qui tranche.
+@ Deux milieux et deux températures pour S. schenckii ?
+= **Sabouraud à 27 °C** : filaments.
+**Gélose au sang à 37 °C** : levures.
+@ Délai de pousse de S. schenckii, et combien de temps garder les tubes ?
+= **4 à 7 jours**. Garder **4 semaines**.
+@ Culture à 27 °C : comment sont disposées les spores ? {f:sporo_myc}
+= En **rosette**, spores **piriformes** sur des stérigmates.
+@ Couleur des colonies de S. schenckii sur Sabouraud ? {b:sporo_cult}
+= Du **blanc au brun-noir**, surface ondulée.
+@ Granulome sporotrichosique : où chercher le champignon ?
+= Dans la **zone centrale suppurée**, avec **PAS** ou **Gomori**.
+@ Phénomène de Splendore-Hoeppli : autre nom dans la sporotrichose ? {f:sporo_ast}
+= Le **corps astéroïde**, vu à la coloration **HES**.
+@ Traitement classique, peu efficace dans les formes disséminées ?
+= L'**iodure de potassium**
+@ Sporotrichose disséminée : dose et durée de l'itraconazole ?
+= **200 à 400 mg/j**, **6 à 18 mois**.
+@ Sporotrichose généralisée chez un patient VIH : quel schéma ?
+= **Amphotéricine B**, puis **itraconazole 200 mg/j à vie**.
+@ Terbinafine ou fluconazole : dans quelles formes ?
+= **Terbinafine** : cutanée et lymphocutanée.
+**Fluconazole** : cutanée **fixe**.
+@ Prévention de la sporotrichose au jardin ?
+= **Gants** et **chaussures fermées**.

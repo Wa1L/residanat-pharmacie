@@ -172,3 +172,67 @@
 = **Artésunate IV** ≥ 24 h, puis **CTA** 3 jours. Sinon artéméther, puis quinine.
 @ Chimioprophylaxie : durée de poursuite après le retour ?
 = Atovaquone-proguanil : **1 semaine** · Méfloquine : **3 semaines** · Doxycycline : **4 semaines**
+
+@ Qui découvre l'hématozoaire du paludisme, où et quand ?
+= **Laveran**, à **Constantine**, le **6 novembre 1880**.
+@ Qui prouve le rôle du moustique ?
+= **Ronald Ross**
+@ Qui isole la quinine, et en quelle année ?
+= **Pelletier et Caventou**, en **1820**.
+@ Plasmodium knowlesi : hôte habituel et durée du cycle ?
+= Le **macaque**. Cycle érythrocytaire de **24 h**, pas d'hypnozoïtes.
+@ Quelles espèces donnent des hypnozoïtes ?
+= ***P. vivax*** et ***P. ovale***.
+@ Quelle espèce domine encore en Algérie ? {b:palu_vivax}
+= ***P. vivax***
+@ Fièvre tierce maligne ou bénigne : quelles espèces ?
+= **Maligne** : *P. falciparum*.
+**Bénigne** : *P. vivax* et *P. ovale*.
+@ Reconnaître une larve et des œufs d'anophèle ? {f:palu_anoph}
+= Larves **sans siphon** respiratoire. Œufs **isolés**, avec **flotteurs** latéraux.
+@ Quelle est la forme infestante pour l'homme, et où se trouve-t-elle chez l'anophèle ?
+= Le **sporozoïte**, dans les **glandes salivaires**.
+@ Quel est l'œuf mobile qui traverse la paroi de l'estomac du moustique ?
+= L'**ookinète**. Il devient ensuite un **oocyste** immobile.
+@ Quel stade plasmodial absorbé peut évoluer chez l'anophèle ?
+= Seuls les **gamétocytes**.
+@ Où se passe le cycle exo-érythrocytaire, et que libère-t-il ?
+= Dans les **hépatocytes**. Il libère des **mérozoïtes** dans le sang.
+@ Corps en rosace : qu'est-ce que c'est ? {f:palu_schiz}
+= Un **schizonte mûr** : noyaux entourés de cytoplasme, avec du pigment. Il éclate et libère les mérozoïtes.
+@ Hémozoïne : origine et effet ?
+= **Pigment malarique** issu de la dégradation de l'**hémoglobine**. Libérée, elle déclenche la **fièvre**.
+@ Les trois stades de l'accès de fièvre tierce, dans l'ordre ?
+= **Frissons**, **chaleur**, **sueurs**.
+@ Accès pernicieux : espèce et mécanisme ?
+= ***P. falciparum***. **Anoxie cérébrale** par thrombose des vaisseaux.
+@ LCR au cours de l'accès pernicieux ?
+= **Normal et stérile**, malgré les signes méningés.
+@ Paludisme transfusionnel : peut-il y avoir des rechutes ?
+= **Jamais** : pas de passage par le **foie**.
+@ Quel signe de la NFS oriente vers un paludisme ?
+= La **thrombopénie** (< 150 000/mm³), avec anémie hémolytique.
+@ Au-delà de quelle parasitémie refuse-t-on l'ambulatoire ? Et quel seuil de gravité ?
+= Plus de **2 %** : pas d'ambulatoire.
+Plus de **4 %** : signe de gravité (**10 %** chez l'enfant).
+@ Technique LAMP : que ne permet-elle pas ?
+= Ni la **quantification**, ni le **diagnostic d'espèce**.
+@ TDR : quel antigène est spécifique de P. falciparum, et quels antigènes sont communs ?
+= **HRP2** : *P. falciparum*.
+**pLDH** panmalarique et **aldolase** : toutes les espèces.
+@ À quoi sert la sérologie du paludisme ?
+= Dépistage des **donneurs de sang**, enquêtes, fièvre inexpliquée. **Pas** au diagnostic de l'accès.
+@ Accès simple à P. falciparum : quel traitement et quelle durée ? {b:palu_artem}
+= Une **CTA** pendant **3 jours**.
+@ Paludisme simple à P. falciparum au 1ᵉʳ trimestre de grossesse : quel traitement selon le cours ?
+= **Quinine + clindamycine**, **7 jours**.
+@ Primaquine : sur quels stades agit-elle, et durée de la cure ?
+= **Hypnozoïtes** et **gamétocytes**. Cure de **14 jours**.
+@ Déficit en G6PD et P. vivax : comment donner la primaquine ?
+= **0,75 mg/kg une fois par semaine**, **8 semaines**, sous surveillance de l'hémolyse.
+@ Méfloquine en prophylaxie : dans quels pays est-elle à éviter ?
+= **Cambodge, Myanmar, Thaïlande** (résistances).
+@ Traitement préventif intermittent de la grossesse : quelle molécule ?
+= **Sulfadoxine-pyriméthamine**, au moins **3 doses** dès le 2ᵉ trimestre, à 1 mois d'intervalle.
+@ Malarone : composition et rythme ?
+= **Atovaquone + proguanil**, **1 comprimé par jour**.

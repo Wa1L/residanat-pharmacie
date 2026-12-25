@@ -38,7 +38,6 @@ const queueSize = () => dueCards().length + Math.min(newLeft(), newCards().lengt
 function badge() { const n = dueCards().length, e = $('#due'); e.textContent = n; e.hidden = !n; }
 
 const pic = (k, alt = '') => k ? `<button class="qimg" data-zoom="${k}" aria-label="Agrandir l’image"><img src="${D.img[k].src}" alt="${esc(alt)}"></button>` : '';
-const disc = c => D.img[c.thumb] ? `<img class="disc" src="${D.img[c.thumb].src}" alt="" loading="lazy">` : '<span class="disc"></span>';
 
 /* ---------- accueil ---------- */
 function home() {
@@ -46,23 +45,27 @@ function home() {
   const started = C.find(c => c.qcm.some(q => !S.qcm[q.id]) || c.cards.some(k => !S.cards[k.id])) || C[0];
   const left = S.settings.exam ? Math.ceil((new Date(S.settings.exam + 'T00:00') - Date.now()) / DAY) : null;
   const first = !Object.keys(S.cards).length && !Object.keys(S.qcm).length;
-  const h = C[Math.floor(Date.now() / DAY) % C.length], hi = D.img[h.thumb];
+  const day = Math.floor(Date.now() / DAY), pool = C.filter(c => D.img[c.thumb]), f = [0, 5, 10].map(k => pool[(day + k) % pool.length]);
+  const lens = (c, k) => `<a class="lens l${k} ${c.fam}" href="#/cours/${c.id}" aria-label="${esc(c.title)}"><img src="${D.img[c.thumb].src}" alt=""><span>${esc(c.title)}</span></a>`;
+  const seenC = Object.keys(S.cards).filter(k => card[k]).length, okQ = Object.values(quest).filter(q => S.qcm[q.id]?.ok).length;
   main.innerHTML = `
-  <section class="hero"><div>
+  <section class="hero"><div class="say">
     <h1>${hour >= 18 || hour < 4 ? 'Bonsoir' : 'Bonjour'} Rayane</h1>
     <p class="lead">${first ? 'Commence par le premier cours, fais ses QCM, puis laisse les flashcards te le rappeler au bon moment.'
       : n ? `<b>${pl(n, 'carte')}</b> pour aujourd’hui${due && n > due ? ` : ${pl(due, 'révision')} et ${pl(n - due, 'nouvelle')}` : due ? ' à réviser' : ', toutes nouvelles'}.` : 'Révisions du jour terminées. Avance dans le parcours ou fais un examen blanc.'}
       ${left > 0 ? ` Concours dans <b>${pl(left, 'jour')}</b>.` : left === 0 ? ' C’est le jour du concours. Bon courage !' : ''}</p>
     <div class="row">${first ? '' : n ? `<a class="btn go" href="#/revision">Réviser ${pl(n, 'carte')}</a>` : ''}
       <a class="btn ${first || !n ? 'go' : ''}" href="#/cours/${started.id}">${first ? 'Commencer' : 'Continuer'} : ${esc(started.title)}</a></div>
-  </div>${hi ? `<figure class="scope"><button data-zoom="${h.thumb}" aria-label="Agrandir l’image"><img src="${hi.src}" alt=""></button><figcaption>${esc(h.title)}</figcaption></figure>` : ''}</section>
-  ${D.parts.map(p => `<section class="part"><h2>${esc(p.name)}</h2>${p.groups.map(g => `<div class="group"><h3>${esc(g.name)}</h3><ol class="path">${g.courses.map(row).join('')}</ol></div>`).join('')}</section>`).join('')}
-  <p class="mut" style="margin-top:26px"><a href="#/credits">Sources et crédits des images</a></p>`;
+    ${first ? '' : `<div class="sum">${ring(seenC, Object.keys(card).length, 'cartes apprises')}${ring(okQ, Object.keys(quest).length, 'QCM réussis', 'e')}</div>`}
+  </div><div class="lenses">${f.map(lens).join('')}</div></section>
+  ${D.parts.map(p => `<section class="part"><h2>${esc(p.name)}</h2>${p.groups.map(g => `<div class="group ${g.courses[0].fam}"><h3>${esc(g.name)}</h3><ol class="tiles">${g.courses.map(row).join('')}</ol></div>`).join('')}</section>`).join('')}
+  <p class="mut" style="margin-top:40px"><a href="#/credits">Sources et crédits des images</a></p>`;
 }
+const ring = (v, t, l, e = '') => `<div class="ring ${e}"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18"/><circle cx="22" cy="22" r="18" pathLength="100" stroke-dasharray="${t ? 100 * v / t : 0} 100"/></svg><p><b class="num">${v}<small>/${t}</small></b>${l}</p></div>`;
 function row(c) {
-  const q = c.qcm.filter(q => S.qcm[q.id]?.ok).length, k = c.cards.filter(k => S.cards[k.id]).length;
-  const m = (l, v, t, e) => `<span class="meter"><span>${l}</span><span class="bar ${e}"><i style="width:${pct(v, t)}%"></i></span><span class="num">${v}/${t}</span></span>`;
-  return `<li><a href="#/cours/${c.id}">${disc(c)}<span><b>${c.n}. ${esc(c.title)}</b><small>${esc(c.sub)}</small></span><span class="meters">${m('QCM', q, c.qcm.length, '')}${m('Cartes', k, c.cards.length, 'e')}</span></a></li>`;
+  const q = c.qcm.filter(q => S.qcm[q.id]?.ok).length, k = c.cards.filter(k => S.cards[k.id]).length, d = dueCards(c.cards).length;
+  const m = (l, v, t) => `<span class="meter"><span>${l}</span><span class="bar"><i style="width:${pct(v, t)}%"></i></span><span class="num">${v}/${t}</span></span>`;
+  return `<li><a class="tile" href="#/cours/${c.id}"><span class="shot">${D.img[c.thumb] ? `<img src="${D.img[c.thumb].src}" alt="" loading="lazy">` : ''}${d ? `<em>${d} à réviser</em>` : ''}</span><span class="txt"><b>${c.n}. ${esc(c.title)}</b><small>${esc(c.sub)}</small><span class="meters">${m('QCM', q, c.qcm.length)}${m('Cartes', k, c.cards.length)}</span></span></a></li>`;
 }
 
 /* ---------- cours ---------- */
@@ -70,7 +73,8 @@ function course(id, tab = 'pdf', arg) {
   const c = byId[id]; if (!c) return go('#/');
   const t = (k, l) => `<a href="#/cours/${id}/${k}"${k === tab ? ' aria-current="page"' : ''}>${l}</a>`;
   const prev = C[c.n - 2], next = C[c.n];
-  main.innerHTML = `<div class="chead">${disc(c)}<div><p class="mut">${esc(c.part)} · ${esc(c.group)}</p><h1>${esc(c.title)}</h1></div></div>
+  document.body.dataset.fam = c.fam;
+  main.innerHTML = `<div class="chead">${D.img[c.thumb] ? `<img src="${D.img[c.thumb].src}" alt="">` : ''}<div><p>${esc(c.part)}, ${esc(c.group.toLowerCase())}</p><h1>${esc(c.title)}</h1><p>${esc(c.sub)}</p></div></div>
   <nav class="tabs" aria-label="Sections du cours">${t('pdf', c.fiche ? 'Fiche' : 'Cours')}${t('qcm', `QCM (${c.qcm.length})`)}${t('cartes', `Flashcards (${c.cards.length})`)}</nav>
   <div id="tab"></div>
   <div class="foot">${prev ? `<a class="btn sm" href="#/cours/${prev.id}">← ${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a class="btn sm" href="#/cours/${next.id}">${esc(next.title)} →</a>` : ''}</div>`;
@@ -196,11 +200,13 @@ function keys(f) { leave?.(); document.addEventListener('keydown', f); const off
 /* ---------- flashcards ---------- */
 const fmt = i => i < 0.9 ? (i * 1440 < 60 ? Math.max(1, Math.round(i * 1440)) + ' min' : Math.round(i * 24) + ' h') : i < 31 ? Math.round(i) + ' j' : i < 365 ? (i / 30.4).toFixed(1).replace('.0', '').replace('.', ',') + ' mois' : (i / 365).toFixed(1).replace('.0', '').replace('.', ',') + (i >= 730 ? ' ans' : ' an');
 function cardMenu(c, box) {
+  document.body.classList.remove('focus');
   const due = dueCards(c.cards), fresh = newCards(c.cards), n = due.length + fresh.length;
   const next = c.cards.map(k => S.cards[k.id]?.due).filter(Boolean).sort((a, b) => a - b)[0];
   box.innerHTML = `<div class="row">${n ? `<button class="btn go" id="st">Étudier ${pl(n, 'carte')}</button>` : `<p>Tout est à jour. Prochaine carte ${next ? when(next) : ''}.</p>`}
   <span class="mut">${pl(due.length, 'à réviser', 'à réviser')}, ${pl(fresh.length, 'nouvelle')}</span></div>
-  <h3 style="margin-top:30px">Toutes les cartes</h3><div class="gal">${c.cards.map(k => { const x = S.cards[k.id]; return `<details><summary>${k.fi ? `<img src="${D.img[k.fi].src}" alt="" loading="lazy">` : ''}${md(k.f)}</summary><p>${md(k.b)}</p>${k.bi ? pic(k.bi) : ''}<small>${x ? `Rappel estimé ${Math.round(100 * recall(Math.max(0, Date.now() - x.last) / DAY, x))} %, prochaine ${when(x.due)}` : 'Pas encore étudiée'}</small></details>`; }).join('')}</div>`;
+  <div class="galh"><h3>Toutes les cartes</h3><label class="row"><input type="checkbox" id="gi"> Avec image</label></div><div class="gal">${c.cards.map(k => { const x = S.cards[k.id]; return `<details${k.fi || k.bi ? '' : ' data-t'}><summary>${k.fi ? `<img src="${D.img[k.fi].src}" alt="" loading="lazy">` : ''}${md(k.f)}</summary><p>${md(k.b)}</p>${k.bi ? pic(k.bi) : ''}<small>${x ? `Rappel estimé ${Math.round(100 * recall(Math.max(0, Date.now() - x.last) / DAY, x))} %, prochaine ${when(x.due)}` : 'Pas encore étudiée'}</small></details>`; }).join('')}</div>`;
+  $('#gi', box).onchange = e => $$('.gal [data-t]', box).forEach(x => x.hidden = e.target.checked);
   if (n) $('#st', box).onclick = () => session([...due, ...fresh], box, () => cardMenu(c, box));
 }
 function when(t) {
@@ -213,7 +219,7 @@ function review() {
   session([...due, ...fresh], $('#tab'), null);
 }
 function session(queue, box, back) {
-  const total = queue.length; let learn = [], cur, open, P, undo = null, done = 0, good = 0, timer;
+  const total = queue.length; let learn = [], cur, open, shown = null, P, undo = null, done = 0, good = 0, timer;
   const pick = () => { const now = Date.now(); learn.sort((a, b) => a.due - b.due);
     if (learn[0]?.due <= now) return learn.shift().k; if (queue.length) return queue.shift();
     const j = learn.findIndex(x => x.again); return j < 0 ? null : learn.splice(j, 1)[0].k; };   // en fin de séance, seules les cartes ratées reviennent en avance
@@ -221,8 +227,9 @@ function session(queue, box, back) {
   const draw = () => {
     const k = cur, c = byId[k.c]; P = preview(S.cards[k.id], Date.now(), S.settings.ret);
     const cnt = `<span class="cnt num"><span><b>${queue.length + (learn.some(x => x.k === k) ? 0 : 1)}</b> à voir</span>${learn.length ? `<span><b>${learn.length}</b> à consolider</span>` : ''}</span>`;
-    box.innerHTML = `<div class="sess"><div class="shead">${cnt}<span class="row">${undo ? '<button class="btn sm" id="un">Annuler</button>' : ''}${back ? '<button class="btn sm" id="qt">Quitter</button>' : ''}</span></div>
-    <div class="fc"><p class="src">${esc(c.title)}${S.cards[k.id] ? '' : ' · nouvelle'}</p>${pic(k.fi, 'Image à identifier')}<p class="q">${md(k.f)}</p>${open ? `<div class="a" role="status"><p>${md(k.b)}</p>${pic(k.bi, 'Illustration de la réponse')}</div>` : ''}</div>
+    const left = queue.length + learn.length + (learn.some(x => x.k === k) ? 0 : 1), enter = shown !== k; shown = k;
+    box.innerHTML = `<div class="sess ${c.fam}"><div class="sbar" role="progressbar" aria-label="Avancement de la séance" aria-valuenow="${pct(done, done + left)}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct(done, done + left)}%"></i></div><div class="shead">${cnt}<span class="row">${undo ? '<button class="btn sm" id="un">Annuler</button>' : ''}${back ? '<button class="btn sm" id="qt">Quitter</button>' : ''}</span></div>
+    <div class="fc${k.fi ? ' pic' : ''}${enter ? ' enter' : ''}"><p class="src">${esc(c.title)}${S.cards[k.id] ? '' : ' · nouvelle'}</p>${pic(k.fi, 'Image à identifier')}<div class="tx"><p class="q">${md(k.f)}</p>${open ? `<div class="a" role="status"><p>${md(k.b)}</p>${k.bi !== k.fi ? pic(k.bi, 'Illustration de la réponse') : ''}</div>` : ''}</div></div>
     <div class="act">${open ? `<div class="grades">${['À revoir', 'Difficile', 'Correct', 'Facile'].map((l, i) => `<button class="g${i + 1}" data-g="${i + 1}">${l}<small class="num">${fmt(P[i].i)}</small></button>`).join('')}</div><p class="keys"><kbd>1</kbd> à <kbd>4</kbd> pour noter, <kbd>Z</kbd> pour annuler</p>`
       : '<button class="btn go show" id="sh">Voir la réponse</button><p class="keys"><kbd>Espace</kbd> pour retourner la carte</p>'}</div></div>`;
     if ($('#sh', box)) { $('#sh', box).onclick = flip; $('#sh', box).focus({ preventScroll: true }); }
@@ -259,7 +266,7 @@ function session(queue, box, back) {
     else if (open && /^[1-4]$/.test(e.key)) grade(+e.key);
     else if (open && e.key === ' ' && !e.target.closest('a,button')) { e.preventDefault(); if (!e.repeat) grade(3); }
   };
-  const off = keys(key); next();
+  const off = keys(key); document.body.classList.add('focus'); next();
 }
 
 /* ---------- examen blanc ---------- */
@@ -315,9 +322,11 @@ function progress() {
   const mem = seen.length ? seen.reduce((a, k) => a + recall(Math.max(0, now - S.cards[k].last) / DAY, S.cards[k]), 0) / seen.length : 0;
   let streak = 0; for (let t = now; ; t -= DAY) { const d = S.days[dayKey(t)]; if (d && d.rev + d.fresh + d.qcm) streak++; else if (t !== now) break; }
   const F = Array.from({ length: 8 }, (_, i) => { const k = dayKey(now + i * DAY); return [i ? new Date(now + i * DAY - 144e5).toLocaleDateString('fr-FR', { weekday: 'short' }) : 'auj.', seen.filter(x => { const q = dayKey(S.cards[x].due); return i ? q === k : q <= k; }).length]; });
+  const wd = (new Date(now - 144e5).getDay() + 6) % 7, heat = Array.from({ length: 105 + wd + 1 }, (_, i) => { const t = now - (105 + wd - i) * DAY, d = S.days[dayKey(t)], n = d ? d.rev + d.fresh + d.qcm : 0; return `<i data-v="${n ? n < 15 ? 1 : n < 40 ? 2 : n < 80 ? 3 : 4 : 0}" title="${new Date(t - 144e5).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })} : ${n}"></i>`; }).join('');
   const mx = Math.max(1, ...F.map(f => f[1])), s = S.settings;
   main.innerHTML = `<h1>Progrès</h1>
   <section class="sect"><div class="figs num"><div><b>${pl(streak, 'jour')}</b>d’affilée</div><div><b>${seen.length}/${Object.keys(card).length}</b>cartes apprises</div><div><b>${seen.length ? Math.round(mem * 100) + ' %' : '–'}</b>de rappel estimé</div><div><b>${sum('rev') ? pct(sum('ok'), sum('rev')) + ' %' : '–'}</b>de révisions réussies</div><div><b>${sum('qcm') ? pct(sum('qok'), sum('qcm')) + ' %' : '–'}</b>de QCM justes</div></div></section>
+  <section class="sect"><h2>Régularité</h2><div class="heat" role="img" aria-label="Activité des 16 dernières semaines">${heat}</div><p class="mut" style="margin-top:10px">16 dernières semaines, une case par jour. Plus elle est foncée, plus tu as travaillé.</p></section>
   <section class="sect"><h2>Révisions à venir</h2>${seen.length ? `<div class="chart">${F.map(([l, n]) => `<div><i style="height:${Math.round(82 * n / mx)}%"><span class="num">${n || ''}</span></i>${l}</div>`).join('')}</div>` : '<p class="mut">Le calendrier apparaîtra après tes premières flashcards.</p>'}</section>
   <section class="sect"><h2>Réglages</h2>
    <label class="field"><span>Date du concours<small>Pour afficher le compte à rebours</small></span><input type="date" data-s="exam" value="${esc(s.exam)}"></label>
@@ -348,7 +357,7 @@ function credits() {
 const go = h => { location.hash = h; };
 function route(e) {
   const [v = '', a, b, d] = location.hash.replace(/^#\/?/, '').split('/');
-  leave?.(); leave = null; document.title = 'Résidanat Pharmacie · Rayane';
+  leave?.(); leave = null; delete document.body.dataset.fam; document.body.classList.remove('focus'); document.title = 'Résidanat Pharmacie · Rayane';
   ({ cours: () => course(a, b, d), revision: review, examen: exam, progres: progress, credits }[v] || home)();
   $$('[data-nav]').forEach(n => { const on = n.dataset.nav === (v === 'cours' || v === '' ? 'home' : v); on ? n.setAttribute('aria-current', 'page') : n.removeAttribute('aria-current'); });
   badge(); if (!d) scrollTo({ top: 0 }); if (e) main.focus({ preventScroll: true });
@@ -358,7 +367,8 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-zoom
 Z.onclick = e => { if (!e.target.closest('a')) Z.close(); };
 
 try {
-  D = await (await fetch('data.json')).json();
-  D.parts.forEach(p => p.groups.forEach(g => g.courses.forEach(c => { c.n = C.push(c); c.part = p.name; c.group = g.name; byId[c.id] = c; c.qcm.forEach(q => { q.c = c.id; quest[q.id] = q; }); c.cards.forEach(k => { k.c = c.id; card[k.id] = k; }); })));
+  D = await (await fetch('data.json?v=2')).json();
+  let fam = 0;
+  D.parts.forEach(p => p.groups.forEach(g => { const fm = 'f' + (g.fam ?? fam++ % 5); g.courses.forEach(c => { c.fam = fm; c.n = C.push(c); c.part = p.name; c.group = g.name; byId[c.id] = c; c.qcm.forEach(q => { q.c = c.id; quest[q.id] = q; }); c.cards.forEach(k => { k.c = c.id; card[k.id] = k; }); }); }));
   addEventListener('hashchange', route); route();
 } catch (e) { console.error(e); main.innerHTML = '<p class="loading">Le contenu n’a pas pu se charger. Vérifie ta connexion, puis recharge la page.</p>'; }

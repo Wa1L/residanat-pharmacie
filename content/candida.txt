@@ -166,3 +166,59 @@
 = **Levures bourgeonnantes et pseudofilaments** : candidose vulvo-vaginale. Ovules antifongiques.
 @ Auxacolor et Api C : quel principe ?
 = L'**assimilation des sucres** (virage d'un indicateur de pH).
+
+@ Candida : taille, capsule, multiplication ?
+= **2 à 4 µm**, **non capsulée**, par **bourgeonnement**.
+@ Où vit Candida albicans chez l'homme sain ?
+= Commensal du **tube digestif** et des **cavités naturelles**. Pas de la peau saine.
+@ Quelle espèce a été isolée chez des sidéens et confondue avec C. albicans ?
+= ***C. dubliniensis***
+@ C. kefyr et C. krusei : quelle origine alimentaire ?
+= *C. kefyr* : **produits laitiers** fermentés.
+*C. krusei* : **jus de raisin**.
+@ Quelle forme de Candida signe le passage à l'infection ? {b:cand_morpho}
+= La forme **filamenteuse** : elle adhère et envahit les tissus.
+@ Candidose : cite deux facteurs généraux physiologiques et deux pathologiques.
+= **Physiologiques** : âges extrêmes, grossesse.
+**Pathologiques** : diabète, SIDA (hémopathies).
+@ Pourquoi les plongeurs et les pâtissiers font-ils des candidoses des mains ?
+= **Humidité**, macération et contact avec le **sucre**.
+@ Intertrigo candidosique des mains : dans quel espace débute-t-il ?
+= Le **3ᵉ espace** interdigital.
+@ Onyxis à Candida : par quoi commence-t-il ? {f:cand_onyxis}
+= Par un **périonyxis** (paronychie). L'ongle est atteint ensuite, en **proximal**.
+@ Onyxis à Candida : quel sexe et quel siège ?
+= Surtout la **femme**, aux **mains**.
+@ Candidose congénitale ou acquise du nouveau-né : quelle différence ?
+= **Congénitale** : présente à la naissance, infection **ascendante** depuis le vagin.
+**Acquise** : apparaît après, sur les **plis**.
+@ Fissures des commissures labiales : quel nom ?
+= La **perlèche**
+@ Langue rouge, lisse, douloureuse sous un dentier : quelle forme ?
+= Candidose **chronique atrophique**
+@ Muguet : quelles sensations décrit le malade ? {f:cand_muguet}
+= **Sécheresse**, goût **métallique**, sensation de **cuisson**.
+@ Vulvo-vaginite à Candida : quel moment de la grossesse ?
+= Le **3ᵉ trimestre**
+@ Comment prélève-t-on une lésion sèche ? Et une lésion suintante ?
+= Sèche : **grattage** (curette, vaccinostyle).
+Suintante : **écouvillon**.
+@ Squames et ongles : quel liquide pour l'examen direct ?
+= **Potasse à 30 %** avec **noir chlorazol**.
+@ Pourquoi ajouter un antibiotique et de l'actidione au Sabouraud ?
+= **Antibiotique** : bloque les bactéries.
+**Actidione** : bloque les moisissures saprophytes.
+@ Quelle espèce de Candida ne pousse pas sur actidione selon le cours ?
+= ***C. tropicalis***. *C. albicans* pousse.
+@ Test de blastèse : milieu, température, durée ? {f:cand_blast}
+= **Sérum**, **37 °C**, **4 h** au plus. Positif : *C. albicans*.
+@ Chlamydospores de C. albicans : taille et milieu ? {b:cand_chlam}
+= **6 à 12 µm**, sur **PCB** ou Rice cream, en 24 à 48 h.
+@ Quelle technique moderne identifie une levure en quelques minutes ?
+= Le **MALDI-TOF**
+@ Candidose vaginale : traitement et durée ?
+= **Ovules ou crème** (nystatine, miconazole), **3 à 6 jours**.
+@ Candidose vaginale récidivante : quelle molécule par voie orale ?
+= Le **fluconazole**
+@ Faut-il traiter le partenaire d'une femme atteinte ?
+= Seulement s'il a une **balanite** candidosique.

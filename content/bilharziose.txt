@@ -170,3 +170,54 @@
 = *Haematobium* : uro-génital, terminal, bulin.
 *Mansoni* : mésentérique inf., latéral, planorbe.
 *Japonicum* : mésentérique sup., latéral minime, *Oncomelania*.
+
+@ Schistosomes : quelle classe, et quelle particularité parmi les trématodes ?
+= **Trématodes** à **sexes séparés**.
+@ Canal gynécophore : qu'est-ce que c'est ? {f:bilh_couple}
+= Le repli du corps du **mâle**, où se loge la **femelle**.
+@ Schistosome mâle ou femelle : lequel est le plus long ?
+= La **femelle**, filiforme. Le **mâle** est plus court et aplati (10 à 15 mm).
+@ Réservoir de S. haematobium ?
+= Strictement **humain**.
+@ Quelle espèce de schistosome a un œuf Ziehl négatif ? {b:bilh_haem}
+= ***S. haematobium***. Les autres sont **Ziehl positif** (rouges).
+@ Œuf géant de 175 à 200 µm, long éperon terminal, dans les selles : quelle espèce ?
+= ***S. intercalatum***, de coloration **Ziehl positive**.
+@ S. intercalatum : hôte intermédiaire et maladie ?
+= Le **bulin**. Bilharziose **rectale**.
+@ Quel schistosome sévit en Asie du Sud-Est, et avec quelle atteinte ?
+= ***S. mekongi***, bilharziose **hépato-splénique**.
+@ Qu'est-ce qui fait éclore l'œuf de schistosome dans l'eau douce ?
+= L'**hypotonicité** du milieu. Il en sort un **miracidium** cilié.
+@ Miracidium ou furcocercaire : qui pénètre quoi ?
+= **Miracidium** : pénètre le **mollusque**.
+**Furcocercaire** : pénètre la **peau** de l'homme.
+@ Furcocercaire : d'où vient ce nom ? {b:bilh_cerc}
+= De sa **queue fourchue**. Elle mesure 300 à 800 µm.
+@ Trajet du schistosome après la peau ?
+= Veines, **cœur droit**, **poumons**, puis **système porte** intra-hépatique, où il devient adulte.
+@ Quand commence la ponte des schistosomes ?
+= Vers le **60ᵉ jour** après l'infestation.
+@ Où pondent S. mansoni et S. japonicum ?
+= *S. mansoni* : veine mésentérique **inférieure**.
+*S. japonicum* : veine mésentérique **supérieure**.
+@ Où vit S. haematobium ?
+= Dans les **plexus hypogastriques**, autour de la vessie.
+@ Dermatite des nageurs : durée ?
+= Elle disparaît en **1 à 2 jours**.
+@ Phase d'invasion de la bilharziose : quels signes ?
+= **Urticaire**, myalgies, œdèmes, toux, dyspnée, diarrhée, avec **hyperéosinophilie**.
+@ Phase d'invasion : pourquoi l'examen des urines est-il négatif ?
+= Les vers ne **pondent pas encore**. On fait la **sérologie**.
+@ Hématurie bilharzienne : quelle complication urinaire chercher à l'échographie ?
+= L'**urétéro-hydronéphrose**, par sténose des uretères.
+@ Atteinte génitale bilharzienne chez l'homme ?
+= **Orchite**, **épididymite**, **prostatite**.
+@ Quelles urines recueillir pour chercher S. haematobium ?
+= Les urines **des 24 heures**, avec test de vitalité et numération des œufs.
+@ Praziquantel : dose dans la bilharziose ?
+= **40 mg/kg** en **une prise** (Biltricide 600 mg).
+@ Comment les barrages favorisent-ils la bilharziose ?
+= Ils créent des **eaux douces calmes** où vit le mollusque. On les **assèche périodiquement**.
+@ Éperon latéral bien visible, œuf dans les selles : espèce et mollusque ? {f:bilh_mans}
+= ***S. mansoni***, transmis par ***Biomphalaria*** (planorbe).

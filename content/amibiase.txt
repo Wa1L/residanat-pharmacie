@@ -166,3 +166,53 @@
 = **Tiliquinol** (neuropathie périphérique, **nerf optique**) et paromomycine. Actifs sur les formes *minuta* et les kystes.
 @ Pourquoi donner un amœbicide de contact après le métronidazole ?
 = Pour éliminer les formes *minuta* et les **kystes** de la lumière colique, donc éviter **rechute** et portage.
+
+@ Entamœba histolytica ou E. dispar : pourquoi le microscope ne suffit-il pas ?
+= Elles sont **morphologiquement identiques**. Seule *E. histolytica* envahit les tissus : on tranche par les **copro-antigènes**.
+@ Forme histolytica ou minuta : taille, hématies, cycle ? {b:amib_troph}
+= **Histolytica** : 20 à 40 µm, **hématophage**, pathogène.
+**Minuta** : plus petite, **non hématophage**, reste dans la lumière du côlon.
+@ Laquelle des deux formes végétatives s'enkyste ?
+= La forme **minuta**. La forme histolytica ne donne **pas de kyste**.
+@ Noyau d'E. histolytica : où est le caryosome, comment est la chromatine ?
+= Caryosome **fin et central**, chromatine périphérique en **couronne régulière**.
+@ Corps chromatoïdes : que valent-ils pour le diagnostic ? {b:amib_kyste}
+= Bâtonnets **épais à bouts arrondis** dans le kyste d'*E. histolytica*. Ils sont plus rares et **plus fins** chez *E. coli*.
+@ Quelle amibe intestinale n'a pas de kyste et possède 2 noyaux ?
+= ***Dientamœba fragilis***, rattachée en fait aux **Mastigophora**.
+@ Kyste de 6 à 10 µm, ovoïde, 4 noyaux : quelle amibe ?
+= ***Endolimax nanus***
+@ Quelles amibes libres peuvent parasiter l'homme ?
+= ***Acanthamœba*** et ***Nægleria***.
+@ Quel est le réservoir de l'amœbose ?
+= L'**homme**, pratiquement seul. Les **porteurs sains** disséminent les kystes.
+@ Quelle enzyme digère la paroi du kyste ?
+= La **trypsine** pancréatique.
+@ Fièvre et déshydratation dans la dysenterie amibienne typique ?
+= **Non** : malade **apyrétique**, état général longtemps conservé.
+@ Amœbose colique maligne : quel terrain, quel risque ?
+= **Femmes enceintes**, accouchées, malnutris. Risque de **perforation** et de péritonite.
+@ Amœbome : définition ?
+= **Tumeur inflammatoire** du côlon, très rare, parfois à distance d'une amœbose aiguë.
+@ Côlon douloureux aux deux extrémités, diarrhée et constipation alternées après une amibiase : quel nom ?
+= **Colite chronique post-amibienne** (colite bipolaire).
+@ Y a-t-il un ictère dans l'amœbose hépatique ?
+= **Non**, en règle. Un ictère fait plutôt penser à une autre cause.
+@ Pourquoi l'amœbose pulmonaire touche-t-elle la base droite ?
+= Elle vient du **foie**, à travers le **diaphragme**.
+@ Abcès amibien du foie gauche : quelle complication brutale craindre ?
+= L'ouverture dans le **péricarde**, avec tamponnade.
+@ Combien d'examens de selles, et à quel intervalle ?
+= **3 examens**, espacés de **3 à 4 jours**.
+@ Selles à examiner plus tard : que faire ?
+= Les **fixer tout de suite** : formol à 10 %, MIF, Schaudinn ou alcool polyvinylique.
+@ Kystes : dans quelles selles les chercher, et avec quelle technique ?
+= Selles **dures ou molles**, après **concentration** (Bailenger, Ritchie modifié).
+@ Kystes à 4 noyaux chez un sujet sans symptômes : que demander ?
+= Les **copro-antigènes** d'*E. histolytica*, pour ne pas confondre avec *E. dispar*.
+@ Suspicion d'amibiase tissulaire, sérologie négative : conduite ?
+= **Traiter** et refaire la sérologie **7 jours** plus tard.
+@ Métronidazole dans l'amœbose intestinale aiguë : dose adulte et durée ?
+= **1,5 à 2 g/j** pendant **10 jours**, puis un amœbicide de contact.
+@ Tiliquinol : dose et durée chez l'adulte ?
+= **4 gélules/j** pendant **10 jours**.

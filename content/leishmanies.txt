@@ -169,3 +169,57 @@ Retrouvée : **amastigote** intracellulaire.
 2ᵉ : **antimoniate de méglumine** (Glucantime®) 20 mg SbV/kg/j IM, 28 j.
 @ Résume le cycle de Leishmania en 4 étapes. {b:leish_cycle}
 = Piqûre (promastigote métacyclique) → macrophage (**amastigote**, division binaire) → repas sanguin du phlébotome → **promastigotes** dans l'intestin, puis pièces buccales.
+
+@ Leishmania : quelle famille, quel ordre ?
+= Famille des **Trypanosomatidæ**, ordre des **Kinetoplastida** : flagellés à **kinétoplaste**.
+@ Sous-genres Leishmania et Viannia : où dominent-ils ?
+= ***Leishmania*** : **Ancien** Monde.
+***Viannia*** : **Nouveau** Monde.
+@ Amastigote : taille, mobilité, contenu ? {b:leish_amast}
+= **2 à 6 µm**, **immobile**, avec un **noyau** et un **kinétoplaste**.
+@ Promastigote : taille et position du flagelle ? {b:leish_promast}
+= **10 à 25 µm**, flagelle **antérieur**, mobile.
+@ Procyclique ou métacyclique : lequel est infectant ?
+= Le **métacyclique**. Le procyclique se multiplie dans l'intestin du phlébotome.
+@ Pourquoi seule la femelle phlébotome transmet-elle la maladie ? {f:leish_phleb}
+= Elle seule est **hématophage** : le sang est nécessaire à la **ponte**.
+@ Pourquoi une moustiquaire ordinaire ne suffit-elle pas contre le phlébotome ?
+= Il ne mesure que **2 à 3 mm**. Il faut des **mailles fines**, imprégnées d'insecticide.
+@ Comment Leishmania se multiplie-t-elle dans le macrophage ?
+= Par **division binaire**, dans la **vacuole parasitophore**.
+@ Quels modes de transmission sont rares ?
+= Le **sang** (transfusion, seringues) et la voie **materno-fœtale**, surtout pour la LV.
+@ L. major : quel zymodème en Algérie ?
+= **MON-25**
+@ L. killicki : quel zymodème, quel réservoir suspecté, quel vecteur ?
+= **MON-301**. Réservoir suspecté : le **gundi du Mzab**. Vecteur : ***P. sergenti***.
+@ LV en Algérie : cite trois foyers historiques.
+= **Kabylie**, Tizi-Ouzou, Boumerdès, Médéa, **Constantine**, **Jijel**, Mila.
+@ LCZ : cite trois foyers. {b:leish_cut}
+= **M'Sila**, **Boussaâda**, Tiaret, **Béchar** (climat aride et semi-aride).
+@ À quel âge la LV infantile frappe-t-elle surtout ?
+= Avant **5 ans**.
+@ LV et VIH : à partir de quel taux de CD4 le risque monte-t-il ?
+= Moins de **200/mm³** : formes disséminées, rechutes, échecs thérapeutiques.
+@ Leishmaniose cutanée : durée d'incubation ?
+= **1 à 4 mois** le plus souvent.
+@ Nodules nombreux, non ulcérés, disséminés : quelle forme, quels complexes ?
+= **LC diffuse** : complexes ***L. mexicana*** et ***L. tropica***.
+@ Leishmaniose cutanéomuqueuse : combien de temps après la lésion cutanée ?
+= De **1 à 40 ans**.
+@ Anémie de la LV : quel type ?
+= **Normocytaire, normochrome, arégénérative**.
+@ Protéines sériques dans la LV : deux anomalies ?
+= **Hypergammaglobulinémie polyclonale** et **hypoalbuminémie**.
+@ Sur quel milieu cultive-t-on Leishmania, et quelle forme pousse ?
+= Milieu **NNN**, forme **promastigote**.
+@ La sérologie est-elle utile dans toutes les leishmanioses ?
+= Surtout dans la **LV**. Dans la forme cutanée, on **prélève la lésion**.
+@ Amphotéricine B liposomale dans la LV : dose chez l'immunocompétent ?
+= **3 mg/kg/j** en perfusion, **4 jours** de suite.
+@ Glucantime en 2ᵉ intention dans la LV : dose et durée ?
+= **20 mg SbV/kg/j** en IM pendant **28 jours**.
+@ Lésion cutanée unique : quel traitement local ?
+= **Infiltrations** de Glucantime (2 à 3, une par semaine) avec **cryothérapie**.
+@ Quand peut-on s'abstenir de traiter une LC ?
+= Dans les formes **bénignes à *L. major***.

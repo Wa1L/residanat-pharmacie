@@ -167,3 +167,55 @@
 = ***Rhodotorula***
 @ Agent de la piedra blanche ?
 = ***Trichosporon***
+
+@ Malassezia : deux affinités qui expliquent son habitat ?
+= Levure **lipophile** et **kératinophile**, commensale de la **peau**.
+@ Combien d'espèces de Malassezia selon le cours ?
+= **13**, dont *M. furfur*, *M. globosa* et *M. restricta*.
+@ Quelle image évoque la levure Malassezia en bourgeonnement ? {f:malas_morpho}
+= Une **bouteille**, une **cacahuète** ou une **empreinte de patte**.
+@ Pityriasis versicolor : est-il contagieux ?
+= **Non**. Il est bénin mais **récidivant**.
+@ Pityriasis versicolor : cite trois facteurs favorisants.
+= **Chaleur et humidité**, **sueur**, peau grasse, **corticoïdes**, vêtements synthétiques.
+@ Forme typique du pityriasis versicolor : décris la macule. {b:malas_pv}
+= **Beige à brune**, arrondie, bien limitée, **non prurigineuse**, finement squameuse.
+@ Le pityriasis versicolor démange-t-il ? Et la dermatite séborrhéique ?
+= **Versicolor** : non.
+**Séborrhéique** : oui.
+@ Quel âge pour le pityriasis versicolor ?
+= L'**adulte jeune**, sans différence de sexe.
+@ Dermatite séborrhéique : quelles zones du visage ? {f:malas_seb}
+= **Sillons nasogéniens** et **sourcils**, riches en glandes sébacées.
+@ Croûtes grasses et jaunes du cuir chevelu dans le 1ᵉʳ mois de vie : quel nom ?
+= La **croûte de lait** (dermatite séborrhéique du nouveau-né).
+@ Pityriasis capitis : les cheveux tombent-ils ? {f:malas_capitis}
+= **Non**, en général. C'est un **état pelliculaire**, peu prurigineux.
+@ Pityriasis capitis : deux facteurs qui l'aggravent ?
+= Le **stress** et la **séborrhée**.
+@ Folliculite à Malassezia : quel siège ? {b:malas_folli}
+= Le **dos** et les **épaules**.
+@ Prématuré sous nutrition parentérale lipidique, fièvre, cathéter : quelle levure suspecter ?
+= ***Malassezia*** : elle colonise le **cathéter** et profite des **lipides**.
+@ Malasseziose systémique : deux gestes et un médicament ?
+= **Arrêter les lipides**, **retirer le cathéter**, puis **amphotéricine B**.
+@ Scotch-test cutané : dans quoi monte-t-on le scotch ?
+= Dans du **bleu lactophénol** ou un liquide **éclaircissant**.
+@ La culture est-elle nécessaire pour un pityriasis versicolor ?
+= **Non** : l'**examen direct** suffit. La culture sert à identifier l'**espèce**.
+@ Quel milieu est spécifique de Malassezia ?
+= Le milieu de **Dixon**
+@ Culture de Malassezia : température et durée ? {f:malas_cult}
+= **32 et 37 °C**, **1 semaine**. Colonies bombées, jaunâtres et ternes.
+@ Que recherche-t-on à la base du bourgeon de Malassezia ?
+= Une **collerette**, avec un bourgeonnement **unipolaire à base large**.
+@ Pityriasis versicolor peu étendu : quel traitement ?
+= **Kétoconazole** gel moussant à **2 %**, à renouveler **1 semaine** après.
+@ Pityriasis versicolor étendu ou récidivant : quelle voie ?
+= La voie **générale** (**fluconazole**).
+@ Comment prévenir les récidives du pityriasis versicolor ?
+= **Kétoconazole** topique **avant l'été** et correction des facteurs favorisants.
+@ Le traitement doit-il éradiquer Malassezia ?
+= **Non** : il **rétablit l'équilibre** de la flore commensale.
+@ Rhodotorula : où vit-elle, et quand est-elle dangereuse ?
+= Milieu **aquatique**. Dangereuse chez les **grands immunodéprimés**.

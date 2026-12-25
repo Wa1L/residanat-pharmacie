@@ -169,3 +169,62 @@
 = Le ***Cyclops***, hôte intermédiaire de ***Dracunculus medinensis***.
 @ Quelle est cette technique d'extraction ? {f:drac_extr}
 = L'**enroulement progressif sur un bâtonnet** (≈ 1 cm/jour) de la filaire de Médine.
+
+@ Nématodes : quatre caractères généraux ?
+= Vers **ronds**, **non segmentés**, tube digestif **complet**, **sexes séparés**.
+@ Quels nématodes sont vivipares ?
+= La **trichine** et les **filaires**.
+@ Ascaris : combien de temps entre l'ingestion de l'œuf et la ponte ?
+= Environ **2 mois**. Les selles sont négatives jusqu'au **60ᵉ jour**.
+@ Taille des Ascaris mâle et femelle ? {f:asc_adulte}
+= Femelle : **20 à 25 cm**.
+Mâle : **15 à 17 cm**.
+@ Éosinophilie de l'ascaridiose : quelle courbe ?
+= La **courbe de Lavier**, en coup d'archet : maximum vers **3 semaines**, puis baisse.
+@ Selles négatives malgré des Ascaris dans l'intestin : pourquoi ?
+= Il n'y a que des vers **mâles**, donc pas d'œufs.
+@ Deux complications graves de l'ascaridiose ?
+= **Occlusion** intestinale et atteinte **biliaire ou pancréatique** (angiocholite, pancréatite).
+@ Aspect zébré du grêle à la radiographie : quelle parasitose ?
+= Une **ascaridiose** massive, avec paquets de vers.
+@ Mébendazole dans l'ascaridiose : dose ?
+= **200 mg/j** pendant **3 jours**.
+@ Ascaridiose chez la femme enceinte : quel traitement ?
+= Le **pyrantel** (Combantrin), **11 mg/kg**.
+@ L'œuf d'Ascaris est-il infestant dès son émission ? Et celui de l'oxyure ? {b:asc_oeuf}
+= **Ascaris** : non, il doit s'embryonner dans le sol.
+**Oxyure** : **oui**, il est déjà embryonné.
+@ Oxyure : nom latin et habitat ? {f:oxy_femelle}
+= ***Enterobius vermicularis***, dans le **cæcum**.
+@ Où l'oxyure femelle pond-elle ?
+= Sur la **marge anale**, la nuit : d'où le prurit et l'auto-infestation.
+@ Petite fille avec vulvo-vaginite et prurit nocturne : quelle parasitose ?
+= L'**oxyurose**
+@ Oxyurose : quand répéter la prise unique ?
+= **21 jours** après la première, avec traitement de l'**entourage**.
+@ Trichuris trichiura : forme du corps ? {f:tricho_adulte}
+= Partie antérieure **filiforme** sur les **3/5** du corps, partie postérieure large.
+@ Trichocéphalose massive : quelle anémie ?
+= **Hypochrome microcytaire**, par carence en fer.
+@ Quelles viandes transmettent la trichinellose ?
+= **Porc**, **sanglier**, **cheval**, ours, phoque.
+@ Qu'est-ce qu'un cycle auto-hétéroxène ? {b:trichi_cycle}
+= Le même animal est **hôte définitif puis intermédiaire** (trichine).
+@ Trichinellose : quels examens biologiques orientent ?
+= Éosinophilie de **50 à 65 %** et **CPK, LDH** élevées.
+@ Biopsie musculaire dans la trichinellose : à partir de quand et dans quels muscles ? {f:trichi_larve}
+= Dès la **3ᵉ semaine** : **deltoïde**, triceps, quadriceps.
+@ Traitement de la trichinellose ?
+= **Albendazole 800 mg/j**, **10 jours**, avec **corticoïdes**.
+@ La congélation tue-t-elle toutes les trichines ?
+= **Non** : *T. nativa* résiste. La cuisson à **63 °C** tue aussitôt.
+@ Toxocarose : pourquoi l'examen des selles est-il inutile ?
+= L'homme est une **impasse** : les larves migrent sans devenir adultes, donc **pas d'œufs**.
+@ Toxocarose : quelle technique de dépistage et de confirmation ?
+= **ELISA**, puis **Western blot** (bandes de 24 à 35 kDa).
+@ Baisse de vision unilatérale chez un enfant et chiot à la maison : diagnostic ?
+= **Toxocarose oculaire**
+@ Anisakiase : comment rendre le poisson sûr ? {f:anis_larve}
+= Le **congeler** à –20 °C (**7 jours**) ou le chauffer à plus de **55 à 60 °C**.
+@ Dracunculose : comment se contamine-t-on, et où sort le ver ? {b:drac_extr}
+= En **buvant** de l'eau contenant des **Cyclops**. La femelle sort surtout à la **jambe**, environ **1 an** après.

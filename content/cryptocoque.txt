@@ -163,3 +163,52 @@
 = **Fluconazole** 400 mg/j pendant **2 mois**, puis 200 mg/j en entretien.
 @ Céphalée fébrile croissante chez un sidéen : premier réflexe au laboratoire ?
 = **Encre de Chine** sur culot de LCR + antigène + culture **sans actidione**.
+
+@ Cryptococcus neoformans : quel groupe de champignons ?
+= Levure **basidiomycète**, **encapsulée**.
+@ Taille et forme de C. neoformans ? {b:cryp_morpho}
+= Ronde ou ovale, **3 à 7 µm**, entourée d'une **capsule**.
+@ De quoi est faite la capsule du cryptocoque ?
+= De **mucopolysaccharides**.
+@ La capsule se voit-elle à l'état frais ?
+= **Non**. Elle apparaît en **halo clair** avec l'**encre de Chine**.
+@ Quel oiseau évoque le réservoir de C. neoformans ?
+= Le **pigeon** : le sol enrichi par ses **fientes**.
+@ Répartition : C. neoformans ou C. gattii ?
+= *C. neoformans* : **cosmopolite**.
+*C. gattii* : zones **tropicales et subtropicales**.
+@ Cite trois terrains de la cryptococcose.
+= **SIDA**, **greffe** d'organe, hémopathies, **corticothérapie**.
+@ La cryptococcose primaire pulmonaire : que ressent le malade ?
+= Souvent **rien**, ou un tableau **pseudo-grippal**. Guérison spontanée.
+@ Quelle est la localisation la plus grave de la cryptococcose ?
+= La **méningo-encéphalite**, **mortelle** sans traitement.
+@ Comment le cryptocoque passe-t-il du poumon aux méninges ?
+= Par voie **sanguine** et **lymphatique**.
+@ Encre de Chine : à quelle dilution, sur quoi ? {f:cryp_encre}
+= Au **1/3 ou 1/5**, sur le **culot de centrifugation** du LCR.
+@ Glucose et protéines du LCR dans la cryptococcose ?
+= **Hypoglycorachie**, protéinorachie **peu augmentée**.
+@ Culture du cryptocoque : température et délai ?
+= Sabouraud **sans actidione**, **30 °C**, **24 à 48 h**.
+@ Test à l'uréase : quel résultat et en combien de temps ?
+= **Positif** : virage au **rouge fuchsia** en moins de **4 h**.
+@ Quelle enzyme du cryptocoque donne des colonies brunes ? {b:cryp_cult}
+= La **phénoloxydase**
+@ Le cryptocoque fermente-t-il les sucres ?
+= **Non**. Il en **assimile** certains, dont l'**inositol**.
+@ Capsule trop fine pour être vue : que faire ?
+= **Repiquer** sur un milieu **maltosé**.
+@ Pourquoi la recherche d'anticorps est-elle inutile dans la cryptococcose ?
+= L'antigène est **peu immunogène** : taux d'anticorps faibles.
+@ Par quelle technique cherche-t-on l'antigène cryptococcique ?
+= **Agglutination au latex** ou **ELISA**.
+@ Mucicarmin ou MGG : lequel colore la capsule ? {b:cryp_mucic}
+= Le **mucicarmin**. Le MGG ne la colore pas.
+@ Amphotéricine B et 5-FC : doses de l'attaque ?
+= **Ampho B** : 0,7 à 1 mg/kg/j.
+**5-FC** : 100 mg/kg/j, pendant **14 jours**.
+@ Relais par fluconazole : doses ?
+= **400 mg/j** pendant **2 mois**, puis **200 mg/j** en entretien.
+@ Alternative au fluconazole en relais ?
+= L'**itraconazole**, 400 puis 200 mg/j.

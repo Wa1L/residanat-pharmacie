@@ -171,3 +171,57 @@
 @ Cyclophyllidés ou Pseudophyllidés : comment les distinguer ? {b:cest_class}
 = **Cyclophyllidés** : 4 ventouses, pore latéral, pas d'orifice de ponte.
 **Pseudophyllidés** : 2 bothridies, pore et orifice de ponte médio-ventraux.
+
+@ Plathelminthes ou Némathelminthes : quelle différence de forme ?
+= **Plathelminthes** : corps **aplati**, sans cavité générale.
+**Némathelminthes** : corps **cylindrique**, pseudo-cœlomate.
+@ Les trois parties du corps d'un cestode ?
+= **Scolex** (fixation), **cou** (croissance), **strobile** (chaîne d'anneaux).
+@ Les cestodes ont-ils un tube digestif ? Des sexes séparés ?
+= **Pas de tube digestif**. Ils sont **hermaphrodites**.
+@ Qu'est-ce qu'un proglottis ?
+= Un **anneau** du strobile, avec des organes **mâles et femelles**.
+@ Echinococcus granulosus adulte : combien d'œufs dans le dernier anneau ? {f:kh_adulte}
+= **400 à 800 œufs**. Seul le **dernier anneau** est gravide.
+@ E. granulosus adulte : où vit-il et combien de temps ?
+= Dans l'**intestin grêle du chien**, **2 à 3 ans**.
+@ Homme et hydatidose : quel type d'hôte ? {b:kh_cycle}
+= Hôte intermédiaire **accidentel** : **impasse parasitaire**.
+@ Quel cycle domestique entretient l'hydatidose en Algérie ?
+= **Chien et mouton**.
+@ Comment l'enfant attrape-t-il un kyste hydatique ?
+= Par **contact avec le chien** (caresses, léchage) ou des aliments souillés par ses déjections.
+@ Quelles professions sont exposées à l'hydatidose ?
+= **Bergers**, agriculteurs, **chasseurs**.
+@ Quelle membrane du kyste fabrique les protoscolex ? {b:kh_struct}
+= La membrane **proligère** (interne).
+@ Aspect du liquide hydatique ?
+= Clair, « **eau de roche** ». Il contient le **sable hydatique**.
+@ Kyste hydatique : quelle part des cas est asymptomatique ?
+= Environ **50 %**, avec une découverte souvent **fortuite**.
+@ Fréquence des atteintes du foie et du poumon ?
+= Foie : **2 fois sur 3**.
+Poumon : **1 fois sur 4**.
+@ Ictère chez un porteur de kyste hydatique du foie : mécanisme ?
+= La **compression des voies biliaires**.
+@ Rupture d'un kyste hydatique : quel danger immédiat ?
+= Le **choc anaphylactique**.
+@ Éosinophilie dans l'hydatidose : quand monte-t-elle ?
+= Modérée et **inconstante** (7 à 15 %). Forte en cas de **fissuration ou rupture**.
+@ Une sérologie négative exclut-elle une hydatidose ?
+= **Jamais**, surtout dans les formes **pulmonaires** et **cérébrales**.
+@ Western blot de l'hydatidose : quelles bandes ?
+= **7, 26 et 28** kDa.
+@ Que précise l'échographie d'un kyste hydatique ?
+= Le **diagnostic**, le **stade évolutif** (actif, dégénéré, calcifié) et les **complications**.
+@ Traitement de choix du kyste hydatique ?
+= La **chirurgie**, avec exérèse complète si possible.
+@ Quel antihelminthique dans l'hydatidose ?
+= L'**albendazole** (ou le mébendazole).
+@ Abattoirs et hydatidose : quelle mesure casse le cycle ?
+= **Détruire les viscères infestés**, pour que les chiens ne les mangent pas.
+@ Hydatidose ou échinococcose alvéolaire : quels agents ? {b:kh_alveo}
+= **Hydatidose** : *E. granulosus*.
+**Alvéolaire** : *E. multilocularis*, dans le **foie**.
+@ Cysticercose : où se loge la larve ? {b:cysticerque}
+= **Cerveau**, **œil**, tissu **sous-cutané**. Elle mesure environ 1 cm.

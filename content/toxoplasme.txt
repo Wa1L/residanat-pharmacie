@@ -170,3 +170,54 @@ HI : tous les **homéothermes**, dont l'homme.
 = **Spiramycine 3 g/j** sans interruption jusqu'à l'accouchement.
 @ La contamination humaine : cite les 4 voies. {b:toxo_conta}
 = **Kystes** (viande) · **oocystes** (crudités, litière) · **transplacentaire** · **greffe**
+
+@ D'où vient le nom Toxoplasma ? {f:toxo_tachy}
+= Du grec *toxon*, **arc** : le tachyzoïte est **arqué**, 5 à 8 µm sur 2 à 3.
+@ Tachyzoïte ou bradyzoïte : lequel se multiplie vite, et où sont-ils ?
+= **Tachyzoïte** : rapide, phase **aiguë**, sang et cellules.
+**Bradyzoïte** : lent, dans les **kystes**.
+@ Que sont les rhoptries ?
+= Des organites **en massue**, qui se rejoignent au pôle **apical** du parasite.
+@ Apicoplaste : quelle origine ?
+= Un **plaste** dérivé d'un ancien **chloroplaste**.
+@ Par quel mode le toxoplasme se multiplie-t-il dans la cellule ?
+= Par **endodyogénie**.
+@ Pourquoi les kystes se logent-ils dans le cerveau et les muscles ? {b:toxo_kyste}
+= Ces tissus sont **pauvres en immunoglobulines**. Les kystes y restent **toute la vie**.
+@ Où se déroule la phase sexuée ?
+= Dans l'**intestin du chat**, hôte définitif.
+@ L'oocyste est-il infestant dès son émission ? {b:toxo_oocyste}
+= **Non** : il doit **sporuler** au dehors, avec **oxygène** et **humidité**.
+@ Viande : quelles températures détruisent les kystes ?
+= **Cuisson à +70 °C** ou congélation à **–20 °C**. À **+4 °C**, ils survivent des mois.
+@ L'oocyste résiste-t-il à l'alcool et au formol ?
+= **Oui** : 1 h dans l'alcool absolu, 1 jour dans le formol à 10 %. Il craint la **chaleur** et la **dessiccation**.
+@ Quelle forme du parasite infeste le fœtus ?
+= Le **tachyzoïte** (trophozoïte), pendant la **septicémie** maternelle.
+@ Quand la mère peut-elle contaminer son fœtus ?
+= Seulement lors de la **primo-infection**.
+@ Quelle part des toxoplasmoses acquises est bénigne ?
+= Environ **95 %**.
+@ Adénopathies cervicales, fièvre, asthénie : quel syndrome de toxoplasmose ?
+= Un **syndrome mononucléosique** (forme acquise bénigne).
+@ Aspect des adénopathies de la toxoplasmose ?
+= **Fermes, indolores, mobiles**, surtout **cervicales**.
+@ Quel examen est systématique devant toute toxoplasmose ?
+= Le **fond d'œil**, à la recherche d'une **choriorétinite**.
+@ Quand apparaissent les IgM et les IgG ? {b:toxo_cinet}
+= **IgM** : vers le **10ᵉ jour**.
+**IgG** : vers la **2ᵉ semaine**.
+@ Une IgM isolément positive prouve-t-elle une infection récente ?
+= **Non** : les IgM peuvent persister **des années**.
+@ IgG de toxoplasmose : à quel moment commence la décroissance ?
+= Au **5ᵉ mois**, sur 3 à 4 mois. Un taux **résiduel protecteur** persiste.
+@ Quelle technique compare les profils d'anticorps de la mère et de l'enfant ? {b:toxo_wb}
+= Le **Western blot**.
+@ Quel est l'intérêt de la PCR dans la toxoplasmose ?
+= Elle détecte l'**ADN** du parasite. Technique **très sensible**.
+@ Spiramycine en cas de séroconversion : dose et durée ?
+= **3 g/j**, sans interruption, jusqu'à l'**accouchement**.
+@ Femme enceinte séronégative : quel rythme de sérologie ?
+= **Tous les mois**, jusqu'à l'accouchement.
+@ Conseils à une femme enceinte séronégative : cites-en quatre. {b:toxo_conta}
+= Viande **bien cuite**, crudités **bien lavées**, **mains** propres, éviter la **litière du chat** et le jardinage.
