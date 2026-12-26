@@ -143,29 +143,36 @@ function qcmMenu(c, box) {
   const done = c.qcm.filter(q => S.qcm[q.id]), bad = mistakes(c.qcm), rest = c.qcm.filter(q => !S.qcm[q.id]);
   const run = (l) => quiz(l, box, () => qcmMenu(c, box));
   if (!done.length) return run(c.qcm);
-  box.innerHTML = `<div class="quiz"><div class="figs"><div><b>${done.length - bad.length}/${c.qcm.length}</b>réussis à la dernière tentative</div></div>
+  box.innerHTML = `<div class="quiz"><div class="figs"><div><b class="num">${pts(total(done.map(last)))}/${done.length}</b>${done.length > 1 ? 'points' : 'point'} à la dernière tentative</div><div><b class="num">${done.length - bad.length}</b>QCM entièrement ${done.length - bad.length > 1 ? 'justes' : 'juste'}</div></div><p class="mut" style="margin-top:14px">${RULE}</p>
   <div class="row" style="margin-top:22px">${rest.length ? `<button class="btn go" data-r="rest">Continuer (${pl(rest.length, 'QCM', 'QCM')})</button>` : ''}
   ${bad.length ? `<button class="btn ${rest.length ? '' : 'go'}" data-r="bad">Revoir mes erreurs (${bad.length})</button>` : ''}
   <button class="btn" data-r="all">Refaire les ${c.qcm.length} QCM</button></div></div>`;
   $$('[data-r]', box).forEach(b => b.onclick = () => run({ rest, bad, all: c.qcm }[b.dataset.r]));
 }
-const right = (q, a) => q.p.every((p, i) => !!p[1] === a.has(i));
-function record(q, ok) { const x = S.qcm[q.id] || { n: 0 }; S.qcm[q.id] = { ok: +ok, n: x.n + 1, t: Date.now() }; const d = today(); d.qcm++; d.qok += +ok; }
+/* barème : 1 point par QCM, partagé entre les propositions justes ; une seule fausse cochée donne 0 */
+const score = (q, a) => q.p.some((p, i) => !p[1] && a.has(i)) ? 0 : a.size / q.p.filter(p => p[1]).length;
+const pts = x => (Math.round(x * 100) / 100).toLocaleString('fr-FR', { maximumFractionDigits: 2 });
+const total = l => l.reduce((a, b) => a + b, 0);
+const cls = x => x === 1 ? 'ok' : x ? 'half' : 'ko';
+const RULE = 'Chaque QCM vaut 1 point, partagé entre ses propositions justes : 1 trouvée sur 3 donne 0,33. Une seule proposition fausse cochée donne 0.';
+function record(q, s) { const x = S.qcm[q.id] || { n: 0 }; S.qcm[q.id] = { ok: +(s === 1), s, n: x.n + 1, t: Date.now() }; const d = today(); d.qcm++; d.qok += s; }
+const last = q => S.qcm[q.id].s ?? S.qcm[q.id].ok;   // les anciennes réponses n’ont que ok
 const optsDone = (q, a) => `<div class="opts">${q.p.map((p, i) => {
   const s = a.has(i), k = p[1] ? 't' : s ? 'bad' : '';
   const tag = p[1] ? (s ? 'Juste, bien vu' : 'Juste, tu l’as oubliée') : s ? 'Fausse, tu l’as cochée' : '';
   return `<div class="opt ${k}"><i>${LET[i]}</i><span>${md(p[0])}${p[2] ? `<small>${md(p[2])}</small>` : ''}${tag ? `<em class="tag">${tag}</em>` : ''}</span></div>`;
 }).join('')}</div>`;
+const why = (q, a, s) => { const n = q.p.filter(p => p[1]).length; return s === 1 ? 'Tout est juste.' : s ? `${a.size} ${a.size > 1 ? 'justes' : 'juste'} sur ${n}, aucune fausse.` : a.size ? 'Une proposition fausse cochée annule le point.' : 'Sans réponse.'; };
 const expl = q => `<div class="expl"><p>${md(q.e)}</p>${q.pg ? `<p style="margin-top:6px"><a href="#/cours/${q.c}/pdf/${q.pg}" target="_blank" rel="noopener">Voir la page ${q.pg} du cours</a></p>` : ''}</div>`;
 
 function quiz(list, box, back) {
   const R = list.map(() => ({ a: new Set(), ok: null })); let i = 0;
   const draw = (focus) => {
     const q = list[i], r = R[i], done = r.ok !== null, last = R.every(x => x.ok !== null);
-    box.innerHTML = `<div class="quiz"><div class="dots">${R.map((x, j) => `<button data-j="${j}" class="${x.ok === null ? '' : x.ok ? 'ok' : 'ko'}"${j === i ? ' aria-current="step"' : ''} aria-label="Question ${j + 1}${x.ok === null ? '' : x.ok ? ', réussie' : ', ratée'}">${j + 1}</button>`).join('')}</div>
+    box.innerHTML = `<div class="quiz"><div class="dots">${R.map((x, j) => `<button data-j="${j}" class="${x.ok === null ? '' : cls(x.ok)}"${j === i ? ' aria-current="step"' : ''} aria-label="Question ${j + 1}${x.ok === null ? '' : `, ${pts(x.ok)} point`}">${j + 1}</button>`).join('')}</div>
     <article class="q">${list.some(x => x.c !== q.c) ? `<p class="mut">${esc(byId[q.c].title)}</p>` : ''}<h2 tabindex="-1">${md(q.q)}</h2>${done ? '' : '<p class="mut">Une ou plusieurs réponses justes.</p>'}${pic(q.img, 'Image de la question')}
     ${done ? optsDone(q, r.a) : `<div class="opts">${q.p.map((p, k) => `<button class="opt" data-k="${k}" aria-pressed="${r.a.has(k)}"><i>${LET[k]}</i><span>${md(p[0])}</span></button>`).join('')}</div>`}
-    ${done ? `<p class="verdict ${r.ok ? 'ok' : 'ko'}" role="status">${r.ok ? 'Bonne réponse' : 'Réponse inexacte'} : ${q.p.map((p, k) => p[1] ? LET[k] : '').join('')}</p>${expl(q)}` : ''}</article>
+    ${done ? `<p class="verdict ${cls(r.ok)}" role="status"><b class="num">${pts(r.ok)}/1</b> : ${why(q, r.a, r.ok)} Réponse : ${q.p.map((p, k) => p[1] ? LET[k] : '').join('')}</p>${expl(q)}` : ''}</article>
     <div class="end"><button class="btn" id="pv"${i ? '' : ' disabled'}>Précédent</button>
     ${done ? `<button class="btn go" id="nx">${last ? 'Voir le résultat' : 'Suivant'}</button>` : `<span class="row"><button class="btn" id="sk">Passer</button><button class="btn go" id="ck"${r.a.size ? '' : ' disabled'}>Valider</button></span>`}</div>
     <p class="keys"><kbd>A</kbd>–<kbd>E</kbd> pour cocher, <kbd>Entrée</kbd> pour valider</p></div>`;
@@ -176,14 +183,14 @@ function quiz(list, box, back) {
     if (focus) { $('.q h2', box).focus({ preventScroll: true }); const y = box.getBoundingClientRect().top + scrollY - 90; if (scrollY > y) scrollTo({ top: y }); }
   };
   const tick = k => { const a = R[i].a; if (R[i].ok !== null || k >= list[i].p.length) return; a.has(k) ? a.delete(k) : a.add(k); $$('button.opt', box)[k].setAttribute('aria-pressed', a.has(k)); $('#ck', box).disabled = !a.size; };
-  const check = () => { const r = R[i]; if (!r.a.size || r.ok !== null) return; r.ok = right(list[i], r.a); record(list[i], r.ok); save(); draw(); $('.verdict', box).scrollIntoView({ block: 'nearest' }); };
+  const check = () => { const r = R[i]; if (!r.a.size || r.ok !== null) return; r.ok = score(list[i], r.a); record(list[i], r.ok); save(); draw(); $('.verdict', box).scrollIntoView({ block: 'nearest' }); };
   const nextQ = () => {
     if (R.every(x => x.ok !== null)) return finish();
     for (let k = 1; k <= R.length; k++) { const j = (i + k) % R.length; if (R[j].ok === null) { i = j; break; } } draw(1);
   };
   const finish = () => {
-    off(); const n = R.filter(x => x.ok).length, bad = list.filter((q, j) => !R[j].ok);
-    box.innerHTML = `<div class="quiz"><p class="score num">${n}/${list.length}</p><p class="mut" style="margin:10px 0 22px">${bad.length ? `${pl(bad.length, 'QCM', 'QCM')} à revoir. Relis les explications, puis refais-les.` : 'Tout est juste.'}</p>
+    off(); const n = total(R.map(x => x.ok)), bad = list.filter((q, j) => R[j].ok < 1);
+    box.innerHTML = `<div class="quiz"><p class="score num">${pts(n)}/${list.length}</p><p class="mut" style="margin:10px 0 22px">${bad.length ? `${pl(bad.length, 'QCM incomplet ou faux', 'QCM incomplets ou faux')}. Relis les explications, puis refais-les.` : 'Tout est juste.'}</p>
     <div class="row">${bad.length ? '<button class="btn go" id="rb">Refaire mes erreurs</button>' : ''}<button class="btn" id="bk">Terminer</button></div></div>`;
     if (bad.length) $('#rb', box).onclick = () => quiz(bad, box, back); $('#bk', box).onclick = back; scrollTo({ top: 0 });
   };
@@ -272,13 +279,13 @@ function session(queue, box, back) {
 /* ---------- examen blanc ---------- */
 function exam() {
   const bad = mistakes().length;
-  main.innerHTML = `<h1>Examen blanc</h1><p class="mut" style="margin:12px 0 26px;max-width:40em">QCM tirés au hasard, sans correction pendant l’épreuve. Un QCM compte seulement si toutes tes réponses sont exactes.</p>
+  main.innerHTML = `<h1>Examen blanc</h1><p class="mut" style="margin:12px 0 26px;max-width:40em">QCM tirés au hasard, sans correction pendant l’épreuve. ${RULE}</p>
   <form id="ef"><h3>Cours au programme</h3><div class="checks">${C.map(c => `<label><input type="checkbox" name="c" value="${c.id}" checked>${esc(c.title)}</label>`).join('')}</div>
   <div class="row" style="margin-bottom:24px"><label>Questions <select name="n"><option>20</option><option selected>40</option><option>60</option><option>100</option></select></label>
   <label>Temps par question <select name="t"><option value="60">1 min</option><option value="90" selected>1 min 30</option><option value="120">2 min</option><option value="0">sans limite</option></select></label></div>
   <div class="row"><button class="btn go">Commencer</button><button type="button" class="btn" id="al">Tout décocher</button></div></form>
-  ${bad ? `<section class="sect"><h2>Mes erreurs</h2><p class="mut">${pl(bad, 'QCM raté', 'QCM ratés')} à la dernière tentative, tous cours confondus.</p><p style="margin-top:14px"><button class="btn" id="er">Les refaire</button></p></section>` : ''}
-  ${S.exams.length ? `<section class="sect"><h2>Résultats</h2><ul>${S.exams.slice(-8).reverse().map(e => `<li>${new Date(e.t).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })} : <b class="num">${e.ok}/${e.n}</b> (${pct(e.ok, e.n)} %) en ${Math.max(1, Math.round(e.s / 60))} min</li>`).join('')}</ul></section>` : ''}`;
+  ${bad ? `<section class="sect"><h2>Mes erreurs</h2><p class="mut">${pl(bad, 'QCM incomplet ou faux', 'QCM incomplets ou faux')} à la dernière tentative, tous cours confondus.</p><p style="margin-top:14px"><button class="btn" id="er">Les refaire</button></p></section>` : ''}
+  ${S.exams.length ? `<section class="sect"><h2>Résultats</h2><ul>${S.exams.slice(-8).reverse().map(e => `<li>${new Date(e.t).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })} : <b class="num">${pts(e.ok)}/${e.n}</b> (${pct(e.ok, e.n)} %) en ${Math.max(1, Math.round(e.s / 60))} min</li>`).join('')}</ul></section>` : ''}`;
   $('#al').onclick = e => { const b = $$('[name=c]'), on = !b.some(x => x.checked); b.forEach(x => x.checked = on); e.target.textContent = on ? 'Tout décocher' : 'Tout cocher'; };
   if (bad) $('#er').onclick = () => { main.innerHTML = '<div id="tab"></div>'; quiz(shuffle(mistakes()), $('#tab'), exam); };
   $('#ef').onsubmit = e => {
@@ -302,13 +309,13 @@ function sit(L, secs) {
   const tk = k => { const a = A[i]; a.has(k) ? a.delete(k) : a.add(k); $$('button.opt')[k].setAttribute('aria-pressed', a.has(k)); $$('.dots button')[i].classList.toggle('sel', a.size > 0); const n = A.filter(a => !a.size).length; $('.shead span').textContent = n ? pl(n, 'question') + ' sans réponse' : 'Tout est rempli'; };
   const clock = () => { const s = secs ? Math.max(0, Math.round(secs - (Date.now() - t0) / 1000)) : Math.round((Date.now() - t0) / 1000), e = $('#tm'); if (e) { e.textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; e.classList.toggle('low', !!secs && s < 60); } if (secs && !s) { toast('Temps écoulé.'); finish(); } };
   const finish = () => {
-    leave?.(); leave = null; const ok = L.map((q, j) => right(q, A[j])), n = ok.filter(Boolean).length;
+    leave?.(); leave = null; const ok = L.map((q, j) => score(q, A[j])), n = total(ok);
     L.forEach((q, j) => { if (A[j].size) record(q, ok[j]); }); S.exams.push({ t: Date.now(), n: L.length, ok: n, s: Math.min(secs || 1e9, Math.round((Date.now() - t0) / 1000)) }); save();
-    const per = C.map(c => [c, L.map((q, j) => q.c === c.id ? ok[j] : null).filter(x => x !== null)]).filter(x => x[1].length).map(([c, r]) => [c, r.filter(Boolean).length, r.length]).sort((a, b) => a[1] / a[2] - b[1] / b[2]);
-    main.innerHTML = `<div class="quiz"><p class="score num">${n}/${L.length}</p><p class="mut" style="margin:10px 0 20px">${pct(n, L.length)} % en ${Math.max(1, Math.round((Date.now() - t0) / 6e4))} min</p>
+    const per = C.map(c => [c, L.map((q, j) => q.c === c.id ? ok[j] : null).filter(x => x !== null)]).filter(x => x[1].length).map(([c, r]) => [c, total(r), r.length]).sort((a, b) => a[1] / a[2] - b[1] / b[2]);
+    main.innerHTML = `<div class="quiz"><p class="score num">${pts(n)}/${L.length}</p><p class="mut" style="margin:10px 0 20px">${pct(n, L.length)} % en ${Math.max(1, Math.round((Date.now() - t0) / 6e4))} min</p>
     <div class="row"><a class="btn go" href="#/examen" id="ag">Nouvel examen</a><label class="row" style="margin-left:6px"><input type="checkbox" id="ob"> Erreurs seulement</label></div>
-    <section class="sect"><h2>Par cours</h2>${per.map(([c, a, b]) => `<div class="meter" style="grid-template-columns:minmax(120px,210px) 1fr 50px;margin:7px 0"><a href="#/cours/${c.id}">${esc(c.title)}</a><span class="bar"><i style="width:${pct(a, b)}%"></i></span><span class="num">${a}/${b}</span></div>`).join('')}</section>
-    <section class="sect"><h2>Correction</h2>${L.map((q, j) => `<article class="q cor" data-ok="${+ok[j]}" style="margin:26px 0"><p class="verdict ${ok[j] ? 'ok' : 'ko'}">${j + 1}. ${ok[j] ? 'Juste' : A[j].size ? 'Inexacte' : 'Sans réponse'}</p><h2>${md(q.q)}</h2>${pic(q.img, 'Image de la question')}${optsDone(q, A[j])}${expl(q)}</article>`).join('')}</section></div>`;
+    <section class="sect"><h2>Par cours</h2>${per.map(([c, a, b]) => `<div class="meter" style="grid-template-columns:minmax(120px,210px) 1fr 66px;margin:7px 0"><a href="#/cours/${c.id}">${esc(c.title)}</a><span class="bar"><i style="width:${pct(a, b)}%"></i></span><span class="num">${pts(a)}/${b}</span></div>`).join('')}</section>
+    <section class="sect"><h2>Correction</h2>${L.map((q, j) => `<article class="q cor" data-ok="${+(ok[j] === 1)}" style="margin:26px 0"><p class="verdict ${cls(ok[j])}">${j + 1}. <b class="num">${pts(ok[j])}/1</b> : ${why(q, A[j], ok[j])}</p><h2>${md(q.q)}</h2>${pic(q.img, 'Image de la question')}${optsDone(q, A[j])}${expl(q)}</article>`).join('')}</section></div>`;
     $('#ag').onclick = e => { e.preventDefault(); exam(); scrollTo({ top: 0 }); }; $('#ob').onchange = e => $$('.cor').forEach(x => x.hidden = e.target.checked && x.dataset.ok === '1'); scrollTo({ top: 0 });
   };
   const off = keys(e => { if (skipKey(e)) return; const k = LET.indexOf(e.key.toUpperCase()); if (k >= 0 && e.key.length === 1) tk(k); else if (e.key === 'ArrowRight') mv(i + 1); else if (e.key === 'ArrowLeft') mv(i - 1); });
@@ -325,7 +332,7 @@ function progress() {
   const wd = (new Date(now - 144e5).getDay() + 6) % 7, heat = Array.from({ length: 105 + wd + 1 }, (_, i) => { const t = now - (105 + wd - i) * DAY, d = S.days[dayKey(t)], n = d ? d.rev + d.fresh + d.qcm : 0; return `<i data-v="${n ? n < 15 ? 1 : n < 40 ? 2 : n < 80 ? 3 : 4 : 0}" title="${new Date(t - 144e5).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })} : ${n}"></i>`; }).join('');
   const mx = Math.max(1, ...F.map(f => f[1])), s = S.settings;
   main.innerHTML = `<h1>Progrès</h1>
-  <section class="sect"><div class="figs num"><div><b>${pl(streak, 'jour')}</b>d’affilée</div><div><b>${seen.length}/${Object.keys(card).length}</b>cartes apprises</div><div><b>${seen.length ? Math.round(mem * 100) + ' %' : '–'}</b>de rappel estimé</div><div><b>${sum('rev') ? pct(sum('ok'), sum('rev')) + ' %' : '–'}</b>de révisions réussies</div><div><b>${sum('qcm') ? pct(sum('qok'), sum('qcm')) + ' %' : '–'}</b>de QCM justes</div></div></section>
+  <section class="sect"><div class="figs num"><div><b>${pl(streak, 'jour')}</b>d’affilée</div><div><b>${seen.length}/${Object.keys(card).length}</b>cartes apprises</div><div><b>${seen.length ? Math.round(mem * 100) + ' %' : '–'}</b>de rappel estimé</div><div><b>${sum('rev') ? pct(sum('ok'), sum('rev')) + ' %' : '–'}</b>de révisions réussies</div><div><b>${sum('qcm') ? pct(sum('qok'), sum('qcm')) + ' %' : '–'}</b>des points aux QCM</div></div></section>
   <section class="sect"><h2>Régularité</h2><div class="heat" role="img" aria-label="Activité des 16 dernières semaines">${heat}</div><p class="mut" style="margin-top:10px">16 dernières semaines, une case par jour. Plus elle est foncée, plus tu as travaillé.</p></section>
   <section class="sect"><h2>Révisions à venir</h2>${seen.length ? `<div class="chart">${F.map(([l, n]) => `<div><i style="height:${Math.round(82 * n / mx)}%"><span class="num">${n || ''}</span></i>${l}</div>`).join('')}</div>` : '<p class="mut">Le calendrier apparaîtra après tes premières flashcards.</p>'}</section>
   <section class="sect"><h2>Réglages</h2>
@@ -367,7 +374,7 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-zoom
 Z.onclick = e => { if (!e.target.closest('a')) Z.close(); };
 
 try {
-  D = await (await fetch('data.json?v=2')).json();
+  D = await (await fetch('data.json?v=3')).json();
   let fam = 0;
   D.parts.forEach(p => p.groups.forEach(g => { const fm = 'f' + (g.fam ?? fam++ % 5); g.courses.forEach(c => { c.fam = fm; c.n = C.push(c); c.part = p.name; c.group = g.name; byId[c.id] = c; c.qcm.forEach(q => { q.c = c.id; quest[q.id] = q; }); c.cards.forEach(k => { k.c = c.id; card[k.id] = k; }); }); }));
   addEventListener('hashchange', route); route();
